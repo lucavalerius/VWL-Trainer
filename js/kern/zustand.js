@@ -7,14 +7,14 @@ const pct=x=>Math.round(x*100)+" %";
 const LETTERS="ABCD";
 
 /* ---------- Zustand ---------- */
-let S={v:1,st:{},custom:[],answered:0,scope:[1,2,3,4,5,6,7],sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null};
+let S={v:1,st:{},custom:[],answered:0,scope:[1,2,3,4,5,6,7],sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null,wg:{}};
 let view="home", T=null, E=null, notice="";
 const allQ=()=>FRAGEN.concat(S.custom);
 const byId=()=>{const m={};allQ().forEach(q=>m[q.id]=q);return m};
 const tkey=q=>q.lektion+"|"+q.thema;
 
 function normalize(o){
-  const r={v:1,st:{},custom:[],answered:0,scope:[1,2,3,4,5,6,7],sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null};
+  const r={v:1,st:{},custom:[],answered:0,scope:[1,2,3,4,5,6,7],sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null,wg:{}};
   if(!o||typeof o!=="object")return r;
   try{o=JSON.parse(JSON.stringify(o))}catch(e){return r}
   if(Number.isFinite(o.t))r.t=o.t;
@@ -31,6 +31,7 @@ function normalize(o){
   if(o.fs&&typeof o.fs==="object")r.fs=o.fs;
   if(o.pk&&typeof o.pk==="object")r.pk=o.pk;
   if(o.re&&typeof o.re==="object")r.re=o.re;
+  if(o.wg&&typeof o.wg==="object")r.wg=o.wg;
   if(o.nd&&typeof o.nd==="object"&&typeof o.nd.day==="string")r.nd={day:o.nd.day,n:+o.nd.n||0};
   return r;
 }
@@ -55,7 +56,7 @@ function mergeEntries(a,b){
 function mergeStates(a,b){
   a=normalize(a);b=normalize(b);
   const newer=(b.t||0)>(a.t||0)?b:a, r=normalize(newer);
-  r.st=mergeEntries(a.st,b.st);r.rd=Object.assign({},a.rd,b.rd);r.fc=mergeEntries(a.fc,b.fc);
+  r.st=mergeEntries(a.st,b.st);r.rd=Object.assign({},a.rd,b.rd);r.wg={};[a.wg,b.wg].forEach(w=>Object.keys(w||{}).forEach(l=>{r.wg[l]=Object.assign({},r.wg[l],w[l])}));r.fc=mergeEntries(a.fc,b.fc);
   r.star=Object.assign({},a.star);Object.keys(b.star||{}).forEach(k=>{const x=r.star[k],y=b.star[k];if(y&&(!x||(y.t||0)>(x.t||0)))r.star[k]=y});
   r.answered=Math.max(a.answered,b.answered);
   r.fs=Object.assign({},a.fs);Object.keys(b.fs||{}).forEach(k=>{const x=r.fs[k],y=b.fs[k];if(!y||typeof y!=="object")return;if(!x)r.fs[k]=Object.assign({},y);else r.fs[k]={g:Math.max(x.g||0,y.g||0),r:newer===b?(y.r||0):(x.r||0)}});

@@ -24,6 +24,17 @@ function heuteBlock(){
   const nxBtn=nx?`<button class="btn${cs.due?"":" primary"}" data-a="pk" data-p="${nx.id}">${cs.due?"Neues lernen":"Paket lernen"}</button>`:"";
   const pruefBtn=`<button class="btn" data-a="go" data-v="examhome">Prüfungstraining</button>`;
   let satz, haupt, neben;
+  const sx=naechsterSchritt();
+  if(sx){
+    const fertig=schritteFertig(), anteil=fertig/sx.gesamt*100;
+    satz=`Als Nächstes: <b>Lektion ${sx.l}, ${esc(sx.name)}</b>`;
+    haupt=`<button class="btn primary" data-a="weiter">${fertig?"Weiter":"Los geht’s"}</button>`;
+    neben=(cs.due?`<button class="btn" data-a="cards" data-m="due">${cs.due} ${cs.due===1?"Karte":"Karten"} wiederholen</button>`:"")+`<button class="btn" data-a="weg" data-l="${sx.l}">Lernweg Lektion ${sx.l}</button>`;
+    return `<section class="heute" aria-label="Heute dran"><p class="aufgabe">${satz}</p>
+    <div class="fortschritt" role="img" aria-label="${fertig} von ${sx.gesamt} Schritten geschafft"><i style="width:${anteil}%"></i></div>
+    <p class="small muted">${fertig} von ${sx.gesamt} Schritten geschafft · 7 Lektionen mit je 4 Schritten${cs.due?` · Wiederhole fällige Karten zwischendurch, das dauert nur ein paar Minuten`:""}</p>
+    ${haupt}<div class="neben">${neben}</div>${notice?`<p class="hinweis">${esc(notice)}</p>`:""}</section>`;
+  }
   if(cs.due){
     satz=`Heute ${cs.due===1?"ist":"sind"} <b>${cs.due} ${cs.due===1?"Karte":"Karten"}</b> zur Wiederholung fällig.`;
     haupt=`<button class="btn primary" data-a="cards" data-m="due">${cs.due} ${cs.due===1?"Karte":"Karten"} wiederholen</button>`;
