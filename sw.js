@@ -27,6 +27,7 @@ const DATEIEN = [
   "js/daten/sammeln.js",
   "js/daten/grafiken.js",
   "js/daten/zuordnungen.js",
+  "js/daten/lernweg.js",
   "js/kern/zustand.js",
   "js/kern/statistik.js",
   "js/kern/bewertung.js",
@@ -36,6 +37,8 @@ const DATEIEN = [
   "js/ansichten/pruefen.js",
   "js/ansichten/erklaert.js",
   "js/ansichten/daten.js",
+  "js/ansichten/lernweg.js",
+  "js/ansichten/rechnen.js",
   "js/app.js"
 ];
 

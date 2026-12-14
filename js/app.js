@@ -11,17 +11,19 @@ function render(){
   else if(view==="examhome")h=examHomeView();
   else if(view==="simplehome")h=simpleHomeView();
   else if(view==="simple")h=simpleView();
+  else if(view==="weg")h=wegView();
+  else if(view==="rechnen")h=rechnenView();
   else h=homeView();
   $("#app").innerHTML=h;
   // Leiste unten: aktiven Bereich markieren; beim Lernen selbst ausblenden (Fokus)
-  const tab={home:"home",settings:"home",cardshome:"cards",lesson:"cards",cards:"cards",examhome:"exam",train:"exam",exam:"exam",simplehome:"simple",simple:"simple"}[view]||"home";
+  const tab={home:"home",settings:"home",cardshome:"cards",lesson:"cards",cards:"cards",examhome:"exam",train:"exam",exam:"exam",simplehome:"simple",simple:"simple",weg:"home",rechnen:"exam"}[view]||"home";
   document.querySelectorAll(".tab").forEach(t=>{if(t.dataset.tab===tab)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current")});
-  document.body.classList.toggle("fokus",view==="cards"||view==="train"||view==="exam");
+  document.body.classList.toggle("fokus",view==="cards"||view==="train"||view==="exam"||view==="rechnen");
 }
 function leave(v){
   if(view==="train"&&T){commitOpen()}
   saveExamOpen();
-  view=v;T=null;E=null;C=null;notice="";render();window.scrollTo(0,0);
+  view=v;T=null;E=null;C=null;if(v!=="rechnen")R=null;notice="";render();window.scrollTo(0,0);
 }
 document.addEventListener("click",ev=>{
   const b=ev.target.closest("[data-a]");if(!b||b.tagName==="TEXTAREA"||b.disabled)return;
@@ -34,6 +36,12 @@ document.addEventListener("click",ev=>{
     case"scope":{const key=b.dataset.k,l=+b.dataset.l,arr=S[key],k=arr.indexOf(l);if(k>=0){if(arr.length>1)arr.splice(k,1)}else arr.push(l);notice="";save();render();break}
     case"scopeall":S[b.dataset.k]=[1,2,3,4,5,6,7];notice="";save();render();break;
     case"lesson":case"simple":curL=+b.dataset.l;view="simple";render();window.scrollTo(0,0);break;
+    case"weg":curL=+b.dataset.l;leave("weg");break;
+    case"wtop":startTopKarten(+b.dataset.l);break;
+    case"wtrain":startWegTraining(+b.dataset.l,b.dataset.w);break;
+    case"rechnen":startRechnen(b.dataset.v||(view==="weg"?"weg":"examhome"));window.scrollTo(0,0);break;
+    case"rnext":R.a=neueRechnung();R.ein="";R.fertig=false;R.ok=null;render();{const f=$("#rein");if(f)f.focus()}break;
+    case"rzeigen":R.ein="";R.fertig=true;R.ok=false;R.n++;{const re=S.re||(S.re={}),z=re[R.a.typ]||(re[R.a.typ]={n:0,ok:0});z.n++;save()}render();break;
     case"read":S.rd[curL]=!S.rd[curL];save();render();break;
     case"jump":ev.preventDefault();{const el=document.getElementById("s"+b.dataset.i);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}break;
     case"cards":startCards(b.dataset.m,+b.dataset.l);window.scrollTo(0,0);break;
@@ -52,7 +60,8 @@ document.addEventListener("click",ev=>{
     case"skip":checkOpen(true);break;
     case"tov":T.ov=b.dataset.ov==="1";render();break;
     case"next":commitOpen();nextQ();render();window.scrollTo(0,0);break;
-    case"end":commitOpen();if(T.done>0){T.end=true;render();window.scrollTo(0,0)}else leave("examhome");break;
+    case"end":commitOpen();if(T.done>0){T.end=true;render();window.scrollTo(0,0)}else leave(T.from||"examhome");break;
+    case"wnochmal":startWegTraining(T.spec.l,T.spec.art);break;
     case"exam":saveExamOpen();startExam();window.scrollTo(0,0);break;
     case"eopt":E.qs[E.idx].a=i;render();break;
     case"goto":E.idx=i;E.confirm=false;render();break;
@@ -76,6 +85,7 @@ document.addEventListener("click",ev=>{
     case"reset2":S.st={};S.fc={};S.fs={};S.pk={};S.nd=null;S.answered=0;S.t=Date.now();flush();leave("home");break;
   }
 });
+document.addEventListener("submit",ev=>{if(ev.target.dataset.f==="rechnen"){ev.preventDefault();pruefeRechnung()}});
 document.addEventListener("input",ev=>{if(ev.target.dataset&&ev.target.dataset.a==="etext")E.qs[E.idx].a=ev.target.value});
 addEventListener("keydown",ev=>{
   if(/TEXTAREA|INPUT/.test((ev.target||{}).tagName))return;

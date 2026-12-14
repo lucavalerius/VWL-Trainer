@@ -1408,6 +1408,367 @@ VWL.lektion({
         "Anbieter weiten ihre Menge aus",
         "reduzieren Nachfrager die nachgefragte Menge"
       ]
+    },
+    {
+      "id": "L2-S01",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Der Preis für Butter steigt deutlich. Was passiert ceteris paribus auf dem Markt für Margarine?",
+      "optionen": [
+        "Die Nachfragekurve für Margarine verschiebt sich nach rechts, Preis und Menge steigen",
+        "Die Nachfragekurve für Margarine verschiebt sich nach links, Preis und Menge sinken",
+        "Man bewegt sich entlang der Nachfragekurve für Margarine, die Kurve bleibt, wo sie ist",
+        "Die Angebotskurve für Margarine verschiebt sich nach rechts, der Preis sinkt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Butter und Margarine sind Substitute. Wird Butter teurer, kaufen mehr Leute Margarine, und zwar bei jedem Margarinepreis. Die Nachfrage nach Margarine verschiebt sich also nach rechts. Im neuen Gleichgewicht sind Preis und Menge höher. Das Angebot an Margarine ändert sich nicht.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S02",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Kinokarten werden deutlich teurer. Was passiert ceteris paribus auf dem Markt für Popcorn im Kino?",
+      "optionen": [
+        "Die Nachfrage nach Popcorn verschiebt sich nach links, Preis und Menge sinken",
+        "Die Nachfrage nach Popcorn verschiebt sich nach rechts, Preis und Menge steigen",
+        "Das Angebot an Popcorn verschiebt sich nach links, der Preis steigt",
+        "Nichts, denn Popcorn und Kinokarten sind unterschiedliche Güter"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kinokarten und Popcorn sind Komplemente: Man kauft sie zusammen. Gehen weniger Leute ins Kino, wird auch weniger Popcorn gekauft. Die Nachfragekurve für Popcorn verschiebt sich nach links, Preis und Menge sinken. Das Angebot bleibt unverändert.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S03",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Der Benzinpreis steigt und Autofahrer tanken weniger. Wie stellt man das im Diagramm für den Benzinmarkt aus Sicht der Nachfrage dar?",
+      "optionen": [
+        "Als Bewegung entlang der Nachfragekurve nach links oben",
+        "Als Verschiebung der Nachfragekurve nach links",
+        "Als Verschiebung der Nachfragekurve nach rechts",
+        "Als Drehung der Nachfragekurve um den Prohibitivpreis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ändert sich der Preis des Gutes selbst, bewegt man sich auf der Kurve. Die Kurve verschiebt sich nur, wenn sich etwas anderes ändert, zum Beispiel Einkommen, Präferenzen oder Preise verwandter Güter.",
+      "afb": 1
+    },
+    {
+      "id": "L2-S04",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein später Frost vernichtet einen großen Teil der Orangenernte. Was passiert ceteris paribus auf dem Orangenmarkt?",
+      "optionen": [
+        "Das Angebot verschiebt sich nach links, der Preis steigt und die Menge sinkt",
+        "Die Nachfrage verschiebt sich nach links, Preis und Menge sinken",
+        "Das Angebot verschiebt sich nach rechts, der Preis sinkt und die Menge steigt",
+        "Man bewegt sich entlang der Angebotskurve nach unten"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Missernte ist ein typischer Grund für eine Verschiebung des Angebots nach links: Bei jedem Preis wird weniger angeboten. Im neuen Gleichgewicht ist der Preis höher und die Menge kleiner. Die Nachfragekurve bleibt, wo sie ist.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S05",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine neue Abfüllanlage senkt die Produktionskosten der Safthersteller. Was passiert ceteris paribus auf dem Saftmarkt?",
+      "optionen": [
+        "Das Angebot verschiebt sich nach rechts, der Preis sinkt und die Menge steigt",
+        "Das Angebot verschiebt sich nach links, der Preis steigt und die Menge sinkt",
+        "Die Nachfrage verschiebt sich nach rechts, Preis und Menge steigen",
+        "Es ändert sich nichts, weil Käufer die Anlage nicht sehen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Technischer Fortschritt senkt die Kosten. Dann wird bei jedem Preis mehr angeboten, das Angebot verschiebt sich nach rechts. Der Gleichgewichtspreis sinkt, die Menge steigt.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S06",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Auf dem Fahrradmarkt verschieben sich Angebots- und Nachfragekurve gleichzeitig und gleich stark nach links. Was folgt daraus?",
+      "optionen": [
+        "Der Preis bleibt gleich, die Menge sinkt",
+        "Der Preis steigt, die Menge bleibt gleich",
+        "Preis und Menge sinken beide",
+        "Der Preis sinkt, die Menge steigt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beide Kurven rücken um dasselbe Stück nach links. Der neue Schnittpunkt liegt genau links vom alten: gleiche Höhe, also gleicher Preis, aber kleinere Menge. Am besten zeichnest du es dir einmal auf.",
+      "afb": 3
+    },
+    {
+      "id": "L2-S07",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Gleichzeitig steigt die Nachfrage nach Kaffee (Verschiebung nach rechts) und eine Dürre senkt das Angebot (Verschiebung nach links). Was lässt sich ohne Angaben zur Stärke sicher sagen?",
+      "optionen": [
+        "Der Preis steigt, die Wirkung auf die Menge ist unklar",
+        "Die Menge steigt, die Wirkung auf den Preis ist unklar",
+        "Preis und Menge steigen beide",
+        "Preis und Menge sinken beide"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beide Verschiebungen treiben den Preis nach oben, deshalb steigt er sicher. Bei der Menge ziehen sie in entgegengesetzte Richtungen: Mehr Nachfrage erhöht sie, weniger Angebot senkt sie. Was überwiegt, hängt davon ab, welche Kurve sich stärker verschiebt.",
+      "afb": 3
+    },
+    {
+      "id": "L2-S08",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Mehr Menschen ziehen in eine Stadt (Nachfrage nach Brötchen steigt) und gleichzeitig eröffnen neue Bäckereien (Angebot steigt). Was lässt sich ohne Angaben zur Stärke sicher sagen?",
+      "optionen": [
+        "Die Menge steigt, die Wirkung auf den Preis ist unklar",
+        "Der Preis steigt, die Wirkung auf die Menge ist unklar",
+        "Der Preis sinkt, die Menge bleibt gleich",
+        "Preis und Menge sinken beide"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beide Kurven verschieben sich nach rechts. Beide Verschiebungen erhöhen die Menge, die steigt also sicher. Beim Preis wirken sie gegeneinander: Mehr Nachfrage hebt ihn, mehr Angebot drückt ihn. Wie er sich ändert, hängt von der Stärke der Verschiebungen ab.",
+      "afb": 3
+    },
+    {
+      "id": "L2-S09",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Viele Käufer erwarten, dass ein neues Smartphone in zwei Monaten deutlich billiger wird. Was passiert heute mit der Nachfrage nach diesem Smartphone?",
+      "optionen": [
+        "Sie verschiebt sich nach links, weil viele mit dem Kauf warten",
+        "Sie verschiebt sich nach rechts, weil viele schnell noch kaufen wollen",
+        "Man bewegt sich entlang der Nachfragekurve nach unten",
+        "Sie bleibt gleich, weil sich der heutige Preis nicht ändert"
+      ],
+      "richtig": 0,
+      "erklaerung": "Erwartungen verschieben die Kurve. Erwartete Preissenkungen senken die heutige Nachfrage: Wer günstiger kaufen kann, wenn er wartet, wartet. Die Nachfragekurve verschiebt sich nach links, obwohl sich der heutige Preis nicht geändert hat.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S10",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Nach einer Gehaltserhöhung kauft Jonas weniger Billig-Nudeln und mehr Markennudeln. Was sind die Billig-Nudeln für ihn?",
+      "optionen": [
+        "Ein inferiores Gut mit negativer Einkommenselastizität",
+        "Ein normales Gut mit positiver Einkommenselastizität",
+        "Ein Komplement zu den Markennudeln",
+        "Ein Luxusgut mit hoher Einkommenselastizität"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sinkt der Konsum, wenn das Einkommen steigt, ist das Gut inferior. Die Einkommenselastizität ist dann negativ. Das Skript nennt als Beispiel den öffentlichen Nahverkehr.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S11",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Bustickets werden um 10 % teurer. Daraufhin werden 4 % mehr Leihfahrräder gebucht. Was lässt sich daraus schließen?",
+      "optionen": [
+        "Die Kreuzpreiselastizität beträgt +0,4, die Güter sind Substitute",
+        "Die Kreuzpreiselastizität beträgt −0,4, die Güter sind Komplemente",
+        "Die Preiselastizität der Nachfrage nach Bustickets beträgt 0,4",
+        "Die Kreuzpreiselastizität beträgt 2,5, die Güter sind Substitute"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kreuzpreiselastizität = %-Änderung der Menge des einen Gutes ÷ %-Änderung des Preises des anderen Gutes = +4 % ÷ +10 % = +0,4. Positiv bedeutet: Substitute. Bei Komplementen wäre sie negativ.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S12",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Für ein lebenswichtiges Medikament gibt es keinen Ersatz. Wie reagiert die Nachfrage auf Preisänderungen?",
+      "optionen": [
+        "Sehr unelastisch: Der Betrag der Preiselastizität ist kleiner als 1, die Kurve ist steil",
+        "Sehr elastisch: Der Betrag der Preiselastizität ist größer als 1, die Kurve ist flach",
+        "Völlig elastisch: Die Nachfragekurve verläuft waagerecht",
+        "Die Preiselastizität ist positiv, weil Kranke bei höherem Preis mehr kaufen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wie elastisch die Nachfrage ist, hängt vor allem davon ab, ob es Substitute gibt. Ohne Ersatz kaufen die Leute fast gleich viel, auch wenn der Preis steigt. Die Nachfrage ist unelastisch, die Kurve steil. Im Extremfall (Elastizität 0) verläuft sie senkrecht.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S13",
+      "lektion": 2,
+      "thema": "Elastizitäten rechnen",
+      "typ": "mc",
+      "frage": "Die Preiselastizität der Nachfrage nach Zigaretten beträgt −0,4. Der Staat will den Konsum um 12 % senken. Um wie viel Prozent muss der Preis steigen?",
+      "optionen": [
+        "Um 30 %",
+        "Um 4,8 %",
+        "Um 12 %",
+        "Um 3 %"
+      ],
+      "richtig": 0,
+      "erklaerung": "Formel umstellen: %-Änderung Preis = %-Änderung Menge ÷ Elastizität = 12 % ÷ 0,4 = 30 %. Wer 12 × 0,4 = 4,8 rechnet, hat multipliziert statt geteilt. Probe: 0,4 × 30 % = 12 %.",
+      "afb": 3
+    },
+    {
+      "id": "L2-S14",
+      "lektion": 2,
+      "thema": "Elastizitäten rechnen",
+      "typ": "mc",
+      "frage": "Eine Stunde Parken in der Innenstadt kostet 2,00 €. Die Preiselastizität der Nachfrage beträgt −0,8. Die Stadt will 20 % weniger Autos in der Innenstadt. Welcher Preis ist nötig?",
+      "optionen": [
+        "2,50 €",
+        "2,32 €",
+        "2,40 €",
+        "1,60 €"
+      ],
+      "richtig": 0,
+      "erklaerung": "Erst die nötige Preisänderung: 20 % ÷ 0,8 = 25 %. Dann den neuen Preis: 2,00 € × 1,25 = 2,50 €. 2,32 € entsteht, wenn man 20 × 0,8 = 16 % rechnet. 2,40 € entsteht, wenn man die Elastizität vergisst.",
+      "afb": 3
+    },
+    {
+      "id": "L2-S15",
+      "lektion": 2,
+      "thema": "Elastizitäten rechnen",
+      "typ": "mc",
+      "frage": "Kurzfristig beträgt die Preiselastizität des Angebots an Mietwohnungen 0,2. Die Mieten steigen um 10 %. Die Politik wünscht sich 5 % mehr Wohnungen. Reicht der Mietanstieg?",
+      "optionen": [
+        "Nein: Das Angebot steigt nur um 2 %, für 5 % müssten die Mieten um 25 % steigen",
+        "Ja: Das Angebot steigt um 50 %",
+        "Nein: Das Angebot steigt um 2 %, für 5 % müssten die Mieten um 12,5 % steigen",
+        "Ja: Das Angebot steigt genau um 5 %"
+      ],
+      "richtig": 0,
+      "erklaerung": "Mengenänderung = Elastizität × Preisänderung = 0,2 × 10 % = 2 %. Das ist weniger als 5 %. Nötig wäre: 5 % ÷ 0,2 = 25 %. Das Angebot ist kurzfristig unelastisch, weil neue Wohnungen nicht so schnell gebaut werden können.",
+      "afb": 3
+    },
+    {
+      "id": "L2-S16",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Veranstalter verlangt 150 € pro Konzertticket. Bei diesem Preis bleiben 2.000 Plätze leer. Wie beschreibt man die Lage?",
+      "optionen": [
+        "Angebotsüberschuss: Der Preis liegt über dem Gleichgewichtspreis und wird sinken",
+        "Nachfrageüberschuss: Der Preis liegt unter dem Gleichgewichtspreis und wird steigen",
+        "Marktgleichgewicht: Der Markt ist geräumt",
+        "Stationärer Zustand: Es gibt keinen Grund für eine Preisänderung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Es wird mehr angeboten (Plätze) als nachgefragt (verkaufte Tickets). Das ist ein Angebotsüberschuss, der Preis liegt über dem Gleichgewichtspreis. Der Marktmechanismus drückt den Preis nach unten, bis der Markt geräumt ist.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S17",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Tickets für ein Fußballspiel sind in Minuten ausverkauft und werden danach weit über dem Originalpreis weiterverkauft. Wie beschreibt man das?",
+      "optionen": [
+        "Nachfrageüberschuss: Der Originalpreis lag unter dem Gleichgewichtspreis",
+        "Angebotsüberschuss: Der Originalpreis lag über dem Gleichgewichtspreis",
+        "Marktgleichgewicht: Alle Tickets wurden verkauft",
+        "Das Angebot ist völlig elastisch"
+      ],
+      "richtig": 0,
+      "erklaerung": "Zum Originalpreis wollen mehr Leute Tickets kaufen, als es gibt. Das ist ein Nachfrageüberschuss, der Preis war zu niedrig. Die hohen Preise beim Weiterverkauf zeigen, wo der Preis auf einem freien Markt läge.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S18",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Weil Erdbeeren auf dem Markt teurer geworden sind, ernten Bauern auch die Randflächen ab und bieten mehr an. Wie stellt man das dar?",
+      "optionen": [
+        "Als Bewegung entlang der Angebotskurve nach rechts oben",
+        "Als Verschiebung der Angebotskurve nach rechts",
+        "Als Verschiebung der Nachfragekurve nach rechts",
+        "Als Verschiebung der Angebotskurve nach links"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Bauern reagieren auf den Preis des Gutes selbst. Das ist eine Bewegung entlang der Angebotskurve (Gesetz des Angebots). Verschieben würde sich die Kurve nur durch andere Gründe, etwa Kosten, Technik oder Markteintritte.",
+      "afb": 2
+    },
+    {
+      "id": "L2-S19",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "offen",
+      "frage": "Der Weltmarktpreis für Kaffeebohnen steigt stark. Nennen Sie zwei konkrete Gründe auf der Angebotsseite, die dazu führen können, und erläutern Sie die Wirkung auf Gleichgewichtspreis und Gleichgewichtsmenge.",
+      "stichworte": [
+        "Dürre oder Schädlinge in den Anbauländern",
+        "steigende Kosten für Löhne, Dünger oder Transport",
+        "Angebotskurve verschiebt sich nach links",
+        "Preis steigt",
+        "Menge sinkt",
+        "Nachfrage bleibt unverändert"
+      ],
+      "musterantwort": "Eine Dürre oder Schädlinge vernichten in den Anbauländern einen Teil der Ernte. Außerdem können steigende Kosten für Löhne, Dünger oder Transport den Anbau verteuern. In beiden Fällen wird bei jedem Preis weniger angeboten: Die Angebotskurve verschiebt sich nach links. Die Nachfrage bleibt unverändert, man bewegt sich auf ihr nach oben. Im neuen Gleichgewicht ist der Preis höher und die Menge kleiner.",
+      "afb": 2,
+      "punkte": 6,
+      "fett": [
+        "Dürre",
+        "Kosten",
+        "nach links",
+        "Nachfrage bleibt unverändert",
+        "Preis höher",
+        "Menge kleiner"
+      ]
+    },
+    {
+      "id": "L2-S20",
+      "lektion": 2,
+      "thema": "Situationen erkennen",
+      "typ": "offen",
+      "frage": "Kaffeekapseln und Kapselmaschinen werden zusammen genutzt. Die Preise für Kapselmaschinen steigen stark. Erläutern Sie, was ceteris paribus auf dem Markt für Kaffeekapseln mit Nachfrage, Angebot, Preis und Menge passiert.",
+      "stichworte": [
+        "Komplemente",
+        "weniger Kapselmaschinen gekauft",
+        "Nachfrage nach Kapseln verschiebt sich nach links",
+        "Angebot bleibt unverändert",
+        "Preis sinkt",
+        "Menge sinkt"
+      ],
+      "musterantwort": "Kapseln und Kapselmaschinen sind Komplemente. Werden die Maschinen teurer, werden weniger Kapselmaschinen gekauft und damit auch weniger Kapseln gebraucht. Die Nachfrage nach Kapseln verschiebt sich bei jedem Preis nach links. Das Angebot bleibt unverändert. Im neuen Gleichgewicht sinken Preis und Menge der Kapseln.",
+      "afb": 2,
+      "punkte": 6,
+      "fett": [
+        "Komplemente",
+        "verschiebt sich",
+        "nach links",
+        "Angebot bleibt unverändert",
+        "sinken Preis und Menge"
+      ]
+    },
+    {
+      "id": "L2-S21",
+      "lektion": 2,
+      "thema": "Elastizitäten rechnen",
+      "typ": "offen",
+      "frage": "Die Preiselastizität der Stromnachfrage beträgt −0,2. Eine Kilowattstunde kostet 0,40 €. Der Staat will den Stromverbrauch um 6 % senken. Berechnen Sie, um wie viel Prozent und auf welchen Preis der Strompreis steigen muss. Geben Sie den Rechenweg an.",
+      "stichworte": [
+        "Preiselastizität = %-Änderung Menge / %-Änderung Preis",
+        "%-Änderung Preis = %-Änderung Menge / Elastizität",
+        "6 % / 0,2 = 30 %",
+        "0,40 € × 1,3",
+        "0,52 €"
+      ],
+      "musterantwort": "Preiselastizität = %-Änderung Menge / %-Änderung Preis. Umgestellt: %-Änderung Preis = %-Änderung Menge / Elastizität = 6 % / 0,2 = 30 %. Der Strompreis muss um 30 % steigen. Neuer Preis: 0,40 € × 1,3 = 0,52 € pro Kilowattstunde. Die Nachfrage ist sehr unelastisch, deshalb braucht es einen großen Preisanstieg für einen kleinen Rückgang des Verbrauchs.",
+      "afb": 3,
+      "punkte": 8,
+      "fett": [
+        "%-Änderung Preis = %-Änderung Menge / Elastizität",
+        "30 %",
+        "0,52 €"
+      ]
     }
   ],
   "kernbegriffe": [
