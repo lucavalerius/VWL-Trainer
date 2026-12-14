@@ -20,6 +20,7 @@ function examHomeView(){
    <button class="mode empfohlen" data-a="train" data-m="ee" ${ee?"":"disabled"}><span class="eyebrow">Laut Professor besonders klausurrelevant</span><h3>Folienfragen „Einfach erklären“</h3><span class="tp">Die ${ee} Fragen von den Folien „Einfach erklären“, mit Musterantworten im Skript-Wortlaut aus deinen Lernblättern. Bewertung wie bei den offenen Fragen, mit Blick darauf, ob die Kernbegriffe der Definition stimmen.</span><span class="go">Starten</span></button>
    <button class="mode" data-a="train" data-m="kern" ${kb?"":"disabled"}><span class="eyebrow">Grundlage für alles andere</span><h3>Kernbegriffe: verstehen, dann definieren</h3><span class="tp">Die 10 wichtigsten Begriffe je Lektion (${kb} im gewählten Umfang). Erst Erklärung, Skript-Beispiel und Grafik, dann schreibst du die Definition aus dem Kopf. Bewertung gegen den Skript-Wortlaut. Begriffe, die schon sitzen, fragt der Trainer direkt ab.</span><span class="go">Starten</span></button>
    <details class="card" style="margin:0"><summary><b>Welche Kernbegriffe?</b> <span class="small muted">grün = sitzt, orange = 1–2× richtig, rot = zuletzt falsch, grau = neu</span></summary>${kernList(S.scope.filter(l=>l>=1&&l<=7).sort((a,b)=>a-b))}</details>
+   <button class="mode" data-a="rechnen" data-v="examhome"><h3>Elastizitäten rechnen</h3><span class="tp">Rechenaufgaben mit immer neuen Zahlen: Elastizität ausrechnen, nötige Preisänderung, neuer Preis in Euro, Mengenänderung. Mit Rechenweg Schritt für Schritt.</span><span class="go">Starten</span></button>
    <button class="mode" data-a="exam" ${mc?"":"disabled"}><h3>Probeklausur</h3><span class="tp">${Math.min(20,mc)} Multiple-Choice-Fragen, ${Math.min(2,op)} offene Fragen und ${Math.min(2,ee)} Folienfragen am Stück, ohne Zwischenfeedback. Auswertung am Ende.</span><span class="go">Starten</span></button>
   </div>
   <details class="card"><summary><h2 style="display:inline">Fehlerquote je Thema</h2></summary>`;
@@ -102,10 +103,11 @@ function trainView(){
 }
 function summaryView(){
   const m=Object.entries(T.missed).sort((a,b)=>b[1]-a[1]).slice(0,4);
-  return topbar("Runde beendet","examhome","Prüfungstraining")+`<div class="card"><span class="eyebrow">${T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen „Einfach erklären“":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"}</span>
+  const w=T.from==="weg";
+  return topbar("Runde beendet",w?"weg":"examhome",w?"Lernweg":"Prüfungstraining")+`<div class="card"><span class="eyebrow">${T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen „Einfach erklären“":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"}</span>
   <div class="big" style="margin:8px 0">${T.done?pct(T.ok/T.done):"–"}</div><p>${T.ok} von ${T.done} Fragen richtig.</p>
   ${m.length?`<p class="small muted" style="margin-top:10px">Meiste Fehler: ${m.map(([t,n])=>esc(t)+" ("+n+")").join(", ")}</p>`:""}
-  <div class="row" style="margin-top:16px"><button class="btn primary" data-a="train" data-m="${T.mode}">Noch eine Runde</button><button class="btn" data-a="go" data-v="examhome">Zum Prüfungstraining</button></div></div>`;
+  <div class="row" style="margin-top:16px">${w?`<button class="btn primary" data-a="wnochmal">Noch eine Runde</button><button class="btn" data-a="go" data-v="weg">Zurück zum Lernweg</button>`:`<button class="btn primary" data-a="train" data-m="${T.mode}">Noch eine Runde</button><button class="btn" data-a="go" data-v="examhome">Zum Prüfungstraining</button>`}</div></div>`;
 }
 
 /* Probeklausur */

@@ -29,7 +29,7 @@ function simpleView(){
   <div class="card"><h2>Die Begriffe dieser Lektion</h2><p class="small muted" style="margin:4px 0 8px">Gleicher Wortlaut wie auf den Karteikarten.</p>
   ${cs.map(c=>`<details class="term"><summary>${esc(c.t)}</summary>${c.f?fml(esc(c.t),[c.f]):""}<p>${merkHtml(c)}</p>${c.m?`<p class="small muted">Skript: ${esc(c.d)}</p>`:""}</details>`).join("")}</div>
   <div class="card"><div class="row"><button class="btn ${S.rd[curL]?"":"primary"}" data-a="read">${S.rd[curL]?"✓ Als gelesen markiert":"Als gelesen markieren"}</button>
-  <button class="btn" data-a="cards" data-m="lesson" data-l="${curL}">Karteikarten dazu</button></div>
+  <button class="btn" data-a="cards" data-m="lesson" data-l="${curL}">Karteikarten dazu</button><button class="btn" data-a="weg" data-l="${curL}">Zum Lernweg</button></div>
   <div class="row" style="margin-top:12px;justify-content:space-between">${curL>1?`<button class="lnk" data-a="simple" data-l="${curL-1}">‹ Lektion ${curL-1}</button>`:"<span></span>"}${curL<7?`<button class="lnk" data-a="simple" data-l="${curL+1}">Lektion ${curL+1} ›</button>`:""}</div></div>`;
   return h;
 }

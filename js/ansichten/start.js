@@ -93,7 +93,7 @@ function homeView(){
   LEKTIONEN.forEach(x=>{
     const c=cardStats(CARDS.filter(k=>k.l===x.l)), q=qStats(FRAGEN.filter(f=>f.lektion===x.l));
     const kp=c.n?c.sure/c.n*100:0, qp=q.rate==null?0:q.rate*100;
-    h+=`<button class="lekt" data-a="simple" data-l="${x.l}" aria-label="Lektion ${x.l}: ${esc(x.titel)}. ${c.sure} von ${c.n} Karten sicher, ${q.rate==null?"Prüfungsfragen noch nicht geübt":pct(q.rate)+" der Prüfungsfragen richtig"}.">
+    h+=`<button class="lekt" data-a="weg" data-l="${x.l}" aria-label="Lektion ${x.l}: ${esc(x.titel)}. ${c.sure} von ${c.n} Karten sicher, ${q.rate==null?"Prüfungsfragen noch nicht geübt":pct(q.rate)+" der Prüfungsfragen richtig"}.">
       <span class="nr">${x.l}</span><span class="lt">${esc(x.titel)}</span><span class="chev" aria-hidden="true">›</span>
       <span class="doppel" aria-hidden="true"><span class="k"><i style="width:${kp}%"></i></span><span class="p"><i style="width:${qp}%"></i></span></span></button>`;
   });

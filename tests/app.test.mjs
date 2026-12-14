@@ -115,3 +115,41 @@ test("Sicherung aus dem alten Artefakt lässt sich laden", async () => {
   assert.deepEqual(fehler, []);
   await page.close();
 });
+
+test("Lernweg einer Lektion: Überblick, Definitionen, Anwenden", async () => {
+  const { page, fehler } = await neueSeite();
+  await page.click('.lekt[data-l="2"]');
+  assert.equal(await page.locator(".stufe").count(), 4);
+  assert.equal(await page.locator(".top10 .def").count(), 10);
+  assert.ok(await page.locator(".fallen li").count() > 0);
+  // die 10 wichtigsten Karten abfragen und zurück
+  await page.click('[data-a="wtop"]');
+  assert.match(await page.textContent(".top"), /Karte 1 von 10/);
+  await page.click('.top [data-a="go"]');
+  // Situationen erkennen starten und beenden
+  await page.click('[data-a="wtrain"][data-w="sit"]');
+  await page.click('[data-a="end"]');
+  assert.equal(await page.locator(".stufe").count(), 4, "Beenden sollte zum Lernweg zurückführen");
+  // jede Lektion hat einen Lernweg
+  for (let l = 1; l <= 7; l++) {
+    await page.evaluate(n => { curL = n; leave("weg"); }, l);
+    assert.equal(await page.locator(".stufe").count(), 4, `Lektion ${l}`);
+  }
+  assert.deepEqual(fehler, []);
+  await page.close();
+});
+
+test("Rechenübung: richtige Lösung wird erkannt, Rechenweg erscheint", async () => {
+  const { page, fehler } = await neueSeite();
+  await page.evaluate(() => startRechnen("home"));
+  for (let i = 0; i < 20; i++) {
+    const soll = await page.evaluate(() => R.a.soll);
+    await page.fill("#rein", String(soll).replace(".", ","));
+    await page.click('.rform button[type="submit"]');
+    assert.match(await page.textContent(".rerg"), /Richtig/, `Aufgabe ${i + 1}: ${await page.evaluate(() => R.a.text)}`);
+    assert.ok(await page.locator(".rweg li").count() >= 3);
+    await page.click('[data-a="rnext"]');
+  }
+  assert.deepEqual(fehler, []);
+  await page.close();
+});

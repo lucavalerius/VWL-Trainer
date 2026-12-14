@@ -6,14 +6,14 @@ function startPacket(pid){
   const neu=p.cards.filter(isNewCard).length;
   if(neu&&newToday()>=NEW_PER_DAY){
     notice=`Tageslimit erreicht: Heute hast du schon ${newToday()} neue Karten gelernt (höchstens ${NEW_PER_DAY} pro Tag, damit sie sich setzen). Wiederhole fällige Karten oder mach morgen mit „${p.name}“ weiter.`;
-    const fr=C&&C.from;C=null;view=fr==="simple"?"simple":"cardshome";render();window.scrollTo(0,0);return}
+    const fr=C&&C.from;C=null;view=fr==="simple"||fr==="weg"?fr:"cardshome";render();window.scrollTo(0,0);return}
   if(neu)S.nd={day:today(),n:newToday()+neu};
   const todo=p.cards.filter(id=>!cardDone(id)), set=todo.length?todo:p.cards.slice(), steps=[];
   set.filter(id=>fsOf(id).g<1).forEach(id=>steps.push({id,k:"view"}));
   shuffle(set.filter(id=>fsOf(id).g<2)).forEach(id=>steps.push({id,k:"rec"}));
   shuffle(set).forEach(id=>steps.push({id,k:"free"}));
   if(!todo.length)set.forEach(id=>{const x=S.fs[id];if(x&&x.r>=2)x.r=1});
-  const from=(C&&C.from)||(view==="simple"?"simple":"cardshome");
+  const from=(C&&C.from)||(view==="simple"||view==="weg"?view:"cardshome");
   C={pk:p.id,steps,i:0,flip:false,pick:null,from,ok:0,done:0,miss:{},seen:{},review:!todo.length};
   notice="";view="cards";save();render();window.scrollTo(0,0);
 }
@@ -74,7 +74,7 @@ function pkView(){
 }
 function pkEndView(p){
   const st=pkStat(p), nx=nextPk(p.l), m=Object.keys(C.miss);
-  return topbar("Paket beendet",C.from,C.from==="simple"?"Lektion":"Karteikarten")+`<div class="card"><span class="eyebrow">Lektion ${p.l} · Paket ${p.n}: ${esc(p.name)}</span>
+  return topbar("Paket beendet",C.from,C.from==="simple"?"Lektion":C.from==="weg"?"Lernweg":"Karteikarten")+`<div class="card"><span class="eyebrow">Lektion ${p.l} · Paket ${p.n}: ${esc(p.name)}</span>
   <div class="big" style="margin:8px 0">${st.full?"Geschafft ✓":st.done+" von "+st.n}</div>
   <p>${st.full?"Jede Karte in diesem Paket hast du 2-mal hintereinander frei gewusst.":"Noch nicht alle Karten sitzen. Mach die Runde gern noch einmal."}${C.done?` Beim ersten freien Abfragen wusstest du ${C.ok} von ${C.done}.`:""}</p>
   ${m.length?`<p class="small muted" style="margin-top:10px">Waren wackelig: ${m.map(id=>esc(CARDS.find(c=>c.id===id).t)).join(", ")}</p>`:""}
@@ -129,14 +129,14 @@ function startCards(mode,l){
   else if(mode==="all")pool=shuffle(pool.filter(c=>S.fc[c.id]&&S.fc[c.id].s));
   else pool=shuffle(pool);
   if(!pool.length){notice="Gerade sind keine Karten fällig.";render();return}
-  C={deck:pool.map(c=>c.id),i:0,flip:false,ok:0,done:0,from:view==="simple"?"simple":"cardshome",miss:{},seen:{}};
+  C={deck:pool.map(c=>c.id),i:0,flip:false,ok:0,done:0,from:view==="simple"||view==="weg"?view:"cardshome",miss:{},seen:{}};
   notice="";view="cards";render();
 }
 function cardsView(){
   if(C.pk)return pkView();
   if(C.i>=C.deck.length){
     const m=Object.keys(C.miss);
-    return topbar("Karteikarten",C.from,C.from==="simple"?"Lektion":"Karteikarten")+`<div class="card"><span class="eyebrow">Runde beendet</span><div class="big" style="margin:8px 0">${C.done?pct(C.ok/C.done):"–"}</div><p>${C.ok} von ${C.done} Karten auf Anhieb gewusst.</p>
+    return topbar("Karteikarten",C.from,C.from==="simple"?"Lektion":C.from==="weg"?"Lernweg":"Karteikarten")+`<div class="card"><span class="eyebrow">Runde beendet</span><div class="big" style="margin:8px 0">${C.done?pct(C.ok/C.done):"–"}</div><p>${C.ok} von ${C.done} Karten auf Anhieb gewusst.</p>
     ${m.length?`<p class="small muted" style="margin-top:10px">Noch unsicher: ${m.map(id=>esc(CARDS.find(c=>c.id===id).t)).join(", ")}</p>`:""}
     <div class="row" style="margin-top:16px"><button class="btn primary" data-a="go" data-v="${C.from}">Fertig</button></div></div>`;
   }

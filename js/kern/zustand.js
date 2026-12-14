@@ -30,6 +30,7 @@ function normalize(o){
   if(o.star&&typeof o.star==="object")r.star=o.star;
   if(o.fs&&typeof o.fs==="object")r.fs=o.fs;
   if(o.pk&&typeof o.pk==="object")r.pk=o.pk;
+  if(o.re&&typeof o.re==="object")r.re=o.re;
   if(o.nd&&typeof o.nd==="object"&&typeof o.nd.day==="string")r.nd={day:o.nd.day,n:+o.nd.n||0};
   return r;
 }
