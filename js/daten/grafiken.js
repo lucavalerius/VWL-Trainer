@@ -46,6 +46,9 @@ const SVGS={
 };
 
 const MTX={
+  "s_dilemma": {"kopf": ["", "B: links", "B: rechts"], "zeilen": [["A: oben", "3 , 3", "0 , 5"], ["A: unten", "5 , 0", "1 , 1"]], "cap": "Eigenes Übungsbeispiel (erste Zahl: A, zweite: B)"},
+  "s_hochniedrig": {"kopf": ["", "B: hoch", "B: niedrig"], "zeilen": [["A: hoch", "6 , 4", "2 , 5"], ["A: niedrig", "4 , 2", "3 , 3"]], "cap": "Eigenes Übungsbeispiel (erste Zahl: A, zweite: B)"},
+  "s_koord": {"kopf": ["", "B: links", "B: rechts"], "zeilen": [["A: oben", "2 , 2", "0 , 0"], ["A: unten", "0 , 0", "1 , 1"]], "cap": "Eigenes Übungsbeispiel (erste Zahl: A, zweite: B)"},
   "werbe": {
     "kopf": [
       "",

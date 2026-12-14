@@ -78,9 +78,9 @@ function commitOpen(){
 function trainView(){
   if(T.end)return summaryView();
   const q=T.cur;
-  let h=`<div class="top"><button class="btn ghost sm" data-a="end">‹ Beenden</button><span class="ttl">${T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"} · Frage ${T.n} · ${T.ok}/${T.done} richtig · ${mastery(T.pool).sitzt}/${T.pool.length} sitzen</span></div>
+  let h=`<div class="top"><button class="btn ghost sm" data-a="end">‹ Beenden</button><span class="ttl">${T.spec&&T.spec.art==="sit"?"Situationen erkennen":T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"} · Frage ${T.n} · ${T.ok}/${T.done} richtig · ${mastery(T.pool).sitzt}/${T.pool.length} sitzen</span></div>
   <div class="card"><div class="row" style="justify-content:space-between"><span class="eyebrow">Lektion ${q.lektion} · ${esc(q.thema)}</span><span class="row" style="gap:8px">${q.typ==="mc"?starBtn(q):""}<span class="pill ${q.typ!=="mc"?"warn":""}">${q.typ!=="mc"?maxPts(q)+" Punkte":AFB[q.afb]||""}</span></span></div>
-  <div class="qtext">${q.typ==="kern"?`<span class="kterm">${esc(q.begriff)}</span>`:esc(q.frage)}</div>`;
+  <div class="qtext">${q.typ==="kern"?`<span class="kterm">${esc(q.begriff)}</span>`:esc(q.frage)}</div>`+(q.matrix&&MTX[q.matrix]?mtxHtml(MTX[q.matrix]):"");
   if(q.typ==="mc"){
     h+=`<div class="opts">`+T.opts.map((o,i)=>{let c="opt";if(T.phase==="fb"){if(o.c)c+=" right";else if(i===T.sel)c+=" wrong"}
       return `<button class="${c}" data-a="opt" data-i="${i}" ${T.phase==="fb"?"disabled":""}><span class="k">${LETTERS[i]}</span><span class="t">${esc(o.t)}</span></button>`}).join("")+`</div>`;
@@ -104,7 +104,7 @@ function trainView(){
 function summaryView(){
   const m=Object.entries(T.missed).sort((a,b)=>b[1]-a[1]).slice(0,4);
   const w=T.from==="weg";
-  return topbar("Runde beendet",w?"weg":"examhome",w?"Lernweg":"Prüfungstraining")+`<div class="card"><span class="eyebrow">${T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen „Einfach erklären“":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"}</span>
+  return topbar("Runde beendet",w?"weg":"examhome",w?"Lernweg":"Prüfungstraining")+`<div class="card"><span class="eyebrow">${T.spec&&T.spec.art==="sit"?"Situationen erkennen":T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen „Einfach erklären“":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"}</span>
   <div class="big" style="margin:8px 0">${T.done?pct(T.ok/T.done):"–"}</div><p>${T.ok} von ${T.done} Fragen richtig.</p>
   ${m.length?`<p class="small muted" style="margin-top:10px">Meiste Fehler: ${m.map(([t,n])=>esc(t)+" ("+n+")").join(", ")}</p>`:""}
   <div class="row" style="margin-top:16px">${w?`<button class="btn primary" data-a="wnochmal">Noch eine Runde</button><button class="btn" data-a="go" data-v="weg">Zurück zum Lernweg</button>`:`<button class="btn primary" data-a="train" data-m="${T.mode}">Noch eine Runde</button><button class="btn" data-a="go" data-v="examhome">Zum Prüfungstraining</button>`}</div></div>`;
@@ -128,7 +128,7 @@ function examView(){
   <div class="prog"><i style="width:${(E.idx+1)/n*100}%"></i></div>
   <div class="nav">${E.qs.map((x,i)=>`<button class="dot ${(x.q.typ==="mc"?x.a!==null:!!(x.a&&x.a.trim()))?"done":""} ${i===E.idx?"cur":""} ${x.q.typ!=="mc"?"op":""}" data-a="goto" data-i="${i}" aria-label="Aufgabe ${i+1}">${i+1}</button>`).join("")}</div>
   <div class="card"><div class="row" style="justify-content:space-between"><span class="eyebrow">Aufgabe ${E.idx+1} von ${n}</span>${q.typ==="mc"?starBtn(q):""}<span class="pill ${q.typ!=="mc"?"warn":""}">${q.typ==="ee"?"Folienfrage · "+maxPts(q)+" Punkte":q.typ!=="mc"?"Offene Frage · "+maxPts(q)+" Punkte":"Multiple Choice"}</span></div>
-  <div class="qtext">${esc(q.frage)}</div>`;
+  <div class="qtext">${esc(q.frage)}</div>`+(q.matrix&&MTX[q.matrix]?mtxHtml(MTX[q.matrix]):"");
   if(q.typ==="mc")h+=`<div class="opts">`+it.opts.map((o,i)=>`<button class="opt ${it.a===i?"sel":""}" data-a="eopt" data-i="${i}"><span class="k">${LETTERS[i]}</span><span class="t">${esc(o.t)}</span></button>`).join("")+`</div>`;
   else h+=`<textarea data-a="etext" placeholder="Deine Antwort …">${esc(it.a||"")}</textarea>`;
   h+=`<div class="row" style="margin-top:14px;justify-content:space-between"><button class="btn" data-a="eprev" ${E.idx===0?"disabled":""}>Zurück</button>

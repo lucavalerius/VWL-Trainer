@@ -1264,6 +1264,186 @@ VWL.lektion({
         "sequenziellen Spiel zuerst handeln",
         "feststehende Tatsache"
       ]
+    },
+    {
+      "id": "L6-S01",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Zwei Tankstellen an einer Kreuzung legen jeden Morgen gleichzeitig ihre Preise fest, ohne die Entscheidung der anderen zu kennen. Was für ein Spiel ist das?",
+      "optionen": [
+        "Ein simultanes Spiel, darstellbar als Auszahlungsmatrix",
+        "Ein sequenzielles Spiel, darstellbar als Entscheidungsbaum",
+        "Ein kooperatives Spiel",
+        "Gar kein Spiel, weil es um Preise geht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Simultan heißt: Keiner kennt den Zug des anderen vorher. Man stellt das in einer Auszahlungsmatrix dar.",
+      "afb": 1
+    },
+    {
+      "id": "L6-S02",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Discounter eröffnet zuerst eine Filiale. Ein Konkurrent sieht das und entscheidet danach, ob er nebenan eröffnet. Was für ein Spiel ist das?",
+      "optionen": [
+        "Ein sequenzielles Spiel, gelöst durch Rückwärtsinduktion",
+        "Ein simultanes Spiel",
+        "Ein Gefangenendilemma",
+        "Ein kooperatives Spiel mit bindendem Vertrag"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sequenziell heißt: nacheinander, der Zweite kennt den Zug des Ersten. Dargestellt als Entscheidungsbaum, gelöst von hinten nach vorn.",
+      "afb": 1
+    },
+    {
+      "id": "L6-S03",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Wo liegt in dieser Auszahlungsmatrix das Nash-Gleichgewicht?",
+      "matrix": "s_dilemma",
+      "optionen": [
+        "A unten, B rechts",
+        "A oben, B links",
+        "A oben, B rechts",
+        "Es gibt keines"
+      ],
+      "richtig": 0,
+      "erklaerung": "Prüfe jedes Feld: Bei (unten, rechts) verliert A durch Wechsel nach oben (0 statt 1), B durch Wechsel nach links (0 statt 1). Keiner will abweichen. Bei (oben, links) würde jeder abweichen, um 5 zu bekommen.",
+      "afb": 3
+    },
+    {
+      "id": "L6-S04",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "In diesem Spiel landen beide bei (1 , 1). Wie nennt man diese Lage?",
+      "matrix": "s_dilemma",
+      "optionen": [
+        "Gefangenendilemma: stabil, aber für beide schlechter als (3, 3)",
+        "Pareto-Optimum",
+        "Vorteil des ersten Zugs",
+        "Leere Drohung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Für jeden ist „unten“ bzw. „rechts“ dominant, also landen beide bei (1, 1), obwohl (3, 3) für beide besser wäre. Individuelle und kollektive Rationalität fallen auseinander.",
+      "afb": 3
+    },
+    {
+      "id": "L6-S05",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Wo liegt in dieser Auszahlungsmatrix das Nash-Gleichgewicht?",
+      "matrix": "s_hochniedrig",
+      "optionen": [
+        "A niedrig, B niedrig",
+        "A hoch, B hoch",
+        "A hoch, B niedrig",
+        "A niedrig, B hoch"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei (niedrig, niedrig) bekäme A mit „hoch“ nur 2 statt 3, B mit „hoch“ nur 2 statt 3. Keiner weicht ab. In jedem anderen Feld hat einer einen Grund zu wechseln, z. B. bei (hoch, hoch) B nach „niedrig“ (5 statt 4).",
+      "afb": 3
+    },
+    {
+      "id": "L6-S06",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Wie viele Nash-Gleichgewichte hat dieses Spiel?",
+      "matrix": "s_koord",
+      "optionen": [
+        "Zwei: (oben, links) und (unten, rechts)",
+        "Eines: (oben, links)",
+        "Keines",
+        "Vier"
+      ],
+      "richtig": 0,
+      "erklaerung": "In beiden Feldern auf der Diagonale würde jeder durch Abweichen 0 bekommen. Ein Spiel kann mehrere Nash-Gleichgewichte haben, wie das Produktwahlspiel im Skript.",
+      "afb": 3
+    },
+    {
+      "id": "L6-S07",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Für Firma A ist Werbung immer besser als keine Werbung, egal ob Firma B wirbt oder nicht. Was hat A?",
+      "optionen": [
+        "Eine dominante Strategie",
+        "Ein Gefangenendilemma",
+        "Einen Vorteil des ersten Zugs",
+        "Eine leere Drohung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Strategie, die unabhängig vom Verhalten des anderen immer die beste ist, heißt dominante Strategie.",
+      "afb": 1
+    },
+    {
+      "id": "L6-S08",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Zwei Länder rüsten auf, obwohl beide besser dastünden, wenn keines aufrüsten würde. Welches Spiel steckt dahinter?",
+      "optionen": [
+        "Ein Gefangenendilemma",
+        "Ein kooperatives Spiel",
+        "Ein Spiel ohne Nash-Gleichgewicht",
+        "Ein sequenzielles Spiel mit Vorteil des ersten Zugs"
+      ],
+      "richtig": 0,
+      "erklaerung": "Aufrüsten ist für jedes Land dominant, gemeinsam landen sie schlechter. Das Skript nennt das Wettrüsten im Kalten Krieg (Gleichgewicht des Schreckens) als Beispiel.",
+      "afb": 2
+    },
+    {
+      "id": "L6-S09",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein etablierter Anbieter droht einen Preiskrieg an, falls ein Neuer in den Markt eintritt. Ein Preiskrieg würde ihm selbst aber mehr schaden als das Hinnehmen. Was ist die Drohung?",
+      "optionen": [
+        "Eine leere Drohung, weil sie sich im Ernstfall nicht lohnt",
+        "Eine glaubwürdige Verpflichtung",
+        "Eine dominante Strategie",
+        "Ein Nash-Gleichgewicht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Glaubwürdig ist eine Drohung nur, wenn es sich lohnt, sie im Ernstfall umzusetzen. Wer rückwärts rechnet, erkennt das und tritt trotzdem ein.",
+      "afb": 2
+    },
+    {
+      "id": "L6-S10",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Unternehmen unterschreibt vorab Verträge mit hohen Strafzahlungen, falls es nicht in einen Markt eintritt. Was erreicht es damit?",
+      "optionen": [
+        "Eine glaubwürdige Verpflichtung: Der Eintritt lohnt sich jetzt immer",
+        "Eine leere Drohung",
+        "Ein Kartell",
+        "Nichts, weil es seine Optionen nur einschränkt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Durch die Selbstbindung lohnt sich der Eintritt in jedem Fall. Das schreckt den Konkurrenten ab. Paradox: Weniger eigene Optionen können ein Vorteil sein.",
+      "afb": 3
+    },
+    {
+      "id": "L6-S11",
+      "lektion": 6,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Wer zuerst ein neues Produkt mit einer bestimmten Ausrichtung auf den Markt bringt, zwingt den Konkurrenten, die weniger lukrative Ausrichtung zu wählen. Wie heißt das?",
+      "optionen": [
+        "Vorteil des ersten Zugs",
+        "Gefangenendilemma",
+        "Gemeinsames Wissen",
+        "Kollusion"
+      ],
+      "richtig": 0,
+      "erklaerung": "In sequenziellen Spielen schafft der Erste Tatsachen, auf die der Zweite nur reagieren kann, wie beim sequenziellen Produktwahlspiel im Skript.",
+      "afb": 2
     }
   ],
   "kernbegriffe": [

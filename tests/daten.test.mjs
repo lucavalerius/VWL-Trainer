@@ -88,3 +88,7 @@ test("Merksätze sind kurz und sauber fett markiert", () => {
     assert.ok(ohne.length <= c.d.length + 10, `${c.id}: Merksatz ist länger als die Skript-Definition`);
   }
 });
+
+test("Fragen mit Matrix verweisen auf eine vorhandene Matrix", () => {
+  for (const q of D.FRAGEN.filter(q => q.matrix)) assert.ok(D.MTX[q.matrix], `${q.id}: Matrix ${q.matrix} fehlt`);
+});

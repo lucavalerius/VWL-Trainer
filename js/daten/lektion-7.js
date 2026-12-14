@@ -1355,6 +1355,198 @@ VWL.lektion({
         "Ex ante:",
         "Ex post:"
       ]
+    },
+    {
+      "id": "L7-S01",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Nachdem Ben sein Fahrrad versichert hat, schließt er es seltener ab. Was ist das?",
+      "optionen": [
+        "Ex-ante Moral Hazard: weniger Vorsorge, bevor ein Schaden eintritt",
+        "Ex-post Moral Hazard",
+        "Adverse Selektion",
+        "Screening"
+      ],
+      "richtig": 0,
+      "erklaerung": "Verborgene Handlung nach Vertragsabschluss = Moral Hazard. Ex ante heißt: vor dem Schadensfall wird weniger vorgebeugt.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S02",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Nina hat eine Vollkaskoversicherung. Nach einem kleinen Kratzer lässt sie gleich die ganze Autotür neu lackieren. Was ist das?",
+      "optionen": [
+        "Ex-post Moral Hazard: nach dem Schaden mehr Leistung in Anspruch nehmen",
+        "Ex-ante Moral Hazard",
+        "Adverse Selektion",
+        "Signalling"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ex post heißt: Nach Eintritt des Schadens wird mehr Leistung genutzt, als nötig wäre, weil die Versicherung zahlt.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S03",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Versicherung verlangt von allen denselben Beitrag. Gesunde Kunden finden ihn zu teuer und kündigen, die Kranken bleiben. Was passiert hier?",
+      "optionen": [
+        "Adverse Selektion durch verborgene Eigenschaften",
+        "Moral Hazard durch verborgene Handlungen",
+        "Screening durch die Versicherung",
+        "Besitztumseffekt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Versicherung kennt das Risiko der Kunden vor Vertragsabschluss nicht (verborgene Eigenschaft). Die guten Risiken steigen aus, am Ende bleiben die schlechten: adverse Selektion.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S04",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Auf einem Online-Markt für gebrauchte Smartphones können Käufer die Qualität nicht erkennen und zahlen nur wenig. Verkäufer guter Geräte ziehen sich zurück. Was beschreibt das?",
+      "optionen": [
+        "Adverse Selektion wie bei Akerlofs Gebrauchtwagenmarkt",
+        "Moral Hazard",
+        "Verlustaversion",
+        "Framing"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wegen asymmetrischer Information verdrängen schlechte Qualitäten die guten. Akerlof hat das am Gebrauchtwagenmarkt gezeigt.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S05",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Gebrauchtwagenhändler gibt auf jedes Auto 3 Jahre Garantie. Was ist das?",
+      "optionen": [
+        "Signalling: Die informierte Seite zeigt ihre Qualität",
+        "Screening: Die uninformierte Seite prüft",
+        "Moral Hazard",
+        "Adverse Selektion"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Händler kennt die Qualität und signalisiert sie. Wirksam ist das, weil eine Garantie für schlechte Autos teuer wäre.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S06",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Krankenversicherung bietet Tarife mit hoher und mit niedriger Selbstbeteiligung an. Was ist das?",
+      "optionen": [
+        "Screening: Kunden ordnen sich über die Tarifwahl selbst einer Risikogruppe zu",
+        "Signalling durch die Kunden",
+        "Adverse Selektion",
+        "Ex-post Moral Hazard"
+      ],
+      "richtig": 0,
+      "erklaerung": "Screening geht von der uninformierten Seite aus. Gute Risiken wählen eher die hohe Selbstbeteiligung. Nebenbei steigt das Kostenbewusstsein, was auch gegen Moral Hazard hilft.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S07",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Arbeitgeber lässt Bewerberinnen einen Probetag machen, um ihre Fähigkeiten zu sehen. Was ist das?",
+      "optionen": [
+        "Screening durch die uninformierte Seite",
+        "Signalling durch die informierte Seite",
+        "Moral Hazard",
+        "Prinzipal-Agenten-Verhältnis ohne Informationsproblem"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Arbeitgeber weiß weniger und versucht selbst, die verborgene Eigenschaft herauszufinden. Das ist Screening. Ein Zeugnis vorzulegen wäre dagegen Signalling.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S08",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Marie würde ihr altes Fahrrad nicht unter 200 € verkaufen. Für genau dasselbe Rad würde sie aber nur 120 € bezahlen. Was zeigt sich?",
+      "optionen": [
+        "Besitztumseffekt, erklärt durch Verlustaversion",
+        "Framing",
+        "Satisfizierer-Verhalten",
+        "Adverse Selektion"
+      ],
+      "richtig": 0,
+      "erklaerung": "Was wir besitzen, bewerten wir höher. Das hängt mit der Verlustaversion zusammen: Das Rad abzugeben fühlt sich wie ein Verlust an.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S09",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Joghurt mit der Aufschrift „90 % fettfrei“ verkauft sich besser als derselbe Joghurt mit „10 % Fett“. Was zeigt sich?",
+      "optionen": [
+        "Framing: Die Darstellung beeinflusst die Entscheidung",
+        "Besitztumseffekt",
+        "Signalling",
+        "Referenzpunkt-Verhalten beim Preis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beide Angaben bedeuten dasselbe. Dass die Formulierung die Wahl ändert, heißt Framing.",
+      "afb": 1
+    },
+    {
+      "id": "L7-S10",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Leon sucht eine Wohnung und nimmt die erste, die ihm gut genug erscheint, ohne weiter zu vergleichen. Wie nennt man ihn?",
+      "optionen": [
+        "Satisfizierer, ein Zeichen begrenzter Rationalität",
+        "Homo oeconomicus",
+        "Prinzipal",
+        "Trittbrettfahrer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ein Satisfizierer hört auf zu suchen, sobald etwas gut genug ist. Das passt zur begrenzten Rationalität: Menschen können nicht alle Informationen verarbeiten.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S11",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Im Ultimatumspiel bekommt Spieler 2 von 10 € nur 1 € angeboten und lehnt ab. Dann bekommen beide nichts. Was zeigt das?",
+      "optionen": [
+        "Fairness zählt: Der Homo oeconomicus würde annehmen",
+        "Spieler 2 ist ein Satisfizierer",
+        "Adverse Selektion",
+        "Framing"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Standardtheorie sagt: 1 € ist besser als nichts, also annehmen. Viele lehnen trotzdem ab, um Unfairness zu bestrafen.",
+      "afb": 2
+    },
+    {
+      "id": "L7-S12",
+      "lektion": 7,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Forschende messen mit einem fMRT, welche Hirnregionen bei Kaufentscheidungen aktiv sind. Zu welchem Gebiet gehört das?",
+      "optionen": [
+        "Neuroökonomie",
+        "Informationsökonomie",
+        "Makroökonomie",
+        "Spieltheorie"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Neuroökonomie untersucht mit Methoden wie fMRT, was im Gehirn bei Entscheidungen passiert.",
+      "afb": 1
     }
   ],
   "kernbegriffe": [
