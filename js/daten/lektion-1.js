@@ -1430,6 +1430,198 @@ VWL.lektion({
         "Lohneinkünfte der Haushalte sinken",
         "weniger Vermögen"
       ]
+    },
+    {
+      "id": "L1-S01",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Bäckerei kauft einen neuen Backofen. Zu welchem Produktionsfaktor gehört er?",
+      "optionen": [
+        "Kapital, gemeint ist Realkapital wie Maschinen und Anlagen",
+        "Boden, weil er in der Backstube steht",
+        "Arbeit, weil er die Arbeit der Bäcker erleichtert",
+        "Zu keinem, denn Produktionsfaktor ist nur das Geld für den Kauf"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kapital meint im Skript Realkapital: Maschinen und Anlagen, nicht Geld. Der Ofen ist also Kapital.",
+      "afb": 1
+    },
+    {
+      "id": "L1-S02",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Landwirt nutzt einen Acker und Grundwasser für seine Felder. Zu welchem Produktionsfaktor gehört das?",
+      "optionen": [
+        "Boden, einschließlich aller natürlichen Ressourcen",
+        "Kapital, weil der Acker Geld wert ist",
+        "Arbeit, weil der Landwirt den Acker bestellt",
+        "Zu keinem, natürliche Ressourcen zählen nicht dazu"
+      ],
+      "richtig": 0,
+      "erklaerung": "Boden umfasst laut Skript alle natürlichen Ressourcen, also auch Wasser und Rohstoffe.",
+      "afb": 1
+    },
+    {
+      "id": "L1-S03",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Lea lernt am Samstag für die Klausur, statt für 80 € in einem Café zu kellnern. Was sind ihre Opportunitätskosten?",
+      "optionen": [
+        "Die 80 €, auf die sie verzichtet",
+        "Die bessere Note, die sie dadurch bekommt",
+        "Nur die Kosten für ihre Lernbücher",
+        "Keine, weil sie an diesem Tag kein Geld ausgibt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Opportunitätskosten sind das, was man aufgeben muss, um etwas anderes zu erlangen. Lea verzichtet auf 80 € Lohn. Die bessere Note ist Nutzen, keine Kosten.",
+      "afb": 2
+    },
+    {
+      "id": "L1-S04",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Forschungsinstitut untersucht, wie sich Inflation und Arbeitslosigkeit in Deutschland entwickeln. Zu welchem Teilgebiet gehört das?",
+      "optionen": [
+        "Makroökonomie",
+        "Mikroökonomie",
+        "Betriebswirtschaftslehre",
+        "Verhaltensökonomie"
+      ],
+      "richtig": 0,
+      "erklaerung": "Inflation und Arbeitslosigkeit sind Gesamtgrößen einer Volkswirtschaft. Damit beschäftigt sich die Makroökonomie.",
+      "afb": 1
+    },
+    {
+      "id": "L1-S05",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Ökonomin untersucht, wie ein Kino seine Ticketpreise festlegt und wie Besucher darauf reagieren. Zu welchem Teilgebiet gehört das?",
+      "optionen": [
+        "Mikroökonomie",
+        "Makroökonomie",
+        "Zentralverwaltungswirtschaft",
+        "Finanzwissenschaft"
+      ],
+      "richtig": 0,
+      "erklaerung": "Es geht um einzelne Unternehmen und Haushalte und ihr Zusammenspiel auf einem Markt. Das ist Mikroökonomie.",
+      "afb": 1
+    },
+    {
+      "id": "L1-S06",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "In einer Krise sparen alle Haushalte mehr. Die Unternehmen verkaufen weniger, Einkommen sinken, und am Ende haben alle weniger Vermögen. Wie heißt dieses Phänomen?",
+      "optionen": [
+        "Sparparadoxon",
+        "Opportunitätskosten",
+        "Kannibalisierungseffekt",
+        "Falsifikation"
+      ],
+      "richtig": 0,
+      "erklaerung": "Was für den Einzelnen klug ist (mehr sparen), schadet allen, wenn es alle tun. Das Sparparadoxon zeigt, dass man Einzelentscheidungen nicht einfach zur Gesamtwirtschaft aufaddieren kann.",
+      "afb": 2
+    },
+    {
+      "id": "L1-S07",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Forscherin beobachtet in 40 Städten, dass die Mieten steigen, nachdem eine Hochschule eröffnet hat. Daraus leitet sie eine allgemeine Regel ab. Wie geht sie vor?",
+      "optionen": [
+        "Induktiv: von Einzelbeobachtungen zur allgemeinen Regel",
+        "Deduktiv: von der Theorie zur Hypothese",
+        "Normativ: Sie bewertet, was sein sollte",
+        "Experimentell: Sie kontrolliert alle Einflüsse im Labor"
+      ],
+      "richtig": 0,
+      "erklaerung": "Von vielen einzelnen Beobachtungen auf eine allgemeine Regel zu schließen, ist das induktive Verfahren.",
+      "afb": 2
+    },
+    {
+      "id": "L1-S08",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Ökonom leitet aus der Nachfragetheorie ab, dass höhere Zigarettenpreise den Konsum senken, und prüft das mit Daten. Wie geht er vor?",
+      "optionen": [
+        "Deduktiv: aus einer Theorie eine Hypothese ableiten und prüfen",
+        "Induktiv: aus Einzelbeobachtungen eine Regel bilden",
+        "Normativ: Er sagt, was sein sollte",
+        "Gar nicht wissenschaftlich, weil er schon eine Erwartung hat"
+      ],
+      "richtig": 0,
+      "erklaerung": "Deduktiv heißt: Man startet bei der Theorie, leitet eine Hypothese ab und prüft sie. Eine einzige widersprechende Beobachtung kann sie falsifizieren.",
+      "afb": 2
+    },
+    {
+      "id": "L1-S09",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "„Die Regierung sollte den Mindestlohn erhöhen.“ Was für eine Aussage ist das?",
+      "optionen": [
+        "Eine normative Aussage, weil sie ein Werturteil enthält",
+        "Eine positive Aussage, weil sie überprüfbar ist",
+        "Eine induktive Aussage",
+        "Eine makroökonomische Gesetzmäßigkeit"
+      ],
+      "richtig": 0,
+      "erklaerung": "„Sollte“ zeigt ein Werturteil: Die Aussage sagt, was sein soll. Das ist normativ.",
+      "afb": 1
+    },
+    {
+      "id": "L1-S10",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "„Eine Erhöhung des Mindestlohns erhöht die Lohnkosten von Restaurants.“ Was für eine Aussage ist das?",
+      "optionen": [
+        "Eine positive Aussage, weil sie beschreibt und überprüfbar ist",
+        "Eine normative Aussage, weil sie Politik betrifft",
+        "Ein Werturteil über Restaurants",
+        "Eine Hypothese, die man nicht prüfen kann"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Aussage beschreibt, wie die Welt ist, und lässt sich mit Daten prüfen. Das ist positiv, auch wenn das Thema politisch ist.",
+      "afb": 2
+    },
+    {
+      "id": "L1-S11",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "In einem Land legt eine staatliche Behörde fest, wie viele Autos produziert werden und wer sie bekommt. Welche Wirtschaftsordnung ist das?",
+      "optionen": [
+        "Zentralverwaltungswirtschaft",
+        "Marktwirtschaft",
+        "Plattformökonomie",
+        "Wettbewerbsmarkt"
+      ],
+      "richtig": 0,
+      "erklaerung": "In der Zentralverwaltungswirtschaft beantwortet eine staatliche Planungsinstanz die Grundfragen (was, wie viel, für wen). In der Marktwirtschaft tun das viele Haushalte und Unternehmen dezentral.",
+      "afb": 1
+    },
+    {
+      "id": "L1-S12",
+      "lektion": 1,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Studie zeigt: In Städten mit mehr Eisdielen gibt es mehr Sonnenbrände. Welches Problem steckt in dem Schluss „Eisdielen verursachen Sonnenbrände“?",
+      "optionen": [
+        "Eine ausgelassene Variable: Sonnige Tage erklären beides",
+        "Umgekehrte Kausalität: Sonnenbrände verursachen Eisdielen",
+        "Falsifikation: Die Theorie ist widerlegt",
+        "Ein normatives Werturteil"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sonnenschein erhöht sowohl den Eiskonsum als auch die Sonnenbrände. Wer diese Variable weglässt, hält einen Zusammenhang fälschlich für Ursache und Wirkung.",
+      "afb": 3
     }
   ],
   "kernbegriffe": [

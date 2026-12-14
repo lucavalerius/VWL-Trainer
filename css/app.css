@@ -474,3 +474,4 @@ textarea.code{font:.82rem/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monosp
 .rweg li span{font-weight:700;color:var(--leise)}
 @media (max-width:420px){.rweg li{grid-template-columns:1fr;gap:0}}
 .rweg .nw{white-space:nowrap;font-weight:inherit;color:inherit}
+.vertiefen{margin-top:4px}.vertiefen summary{font-weight:700;color:var(--blau);padding:6px 0}.vertiefen .modes{margin-top:8px}

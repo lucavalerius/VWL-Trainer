@@ -1394,6 +1394,198 @@ VWL.lektion({
         "GRS = 1",
         "nicht konstant"
       ]
+    },
+    {
+      "id": "L3-S01",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Tim würde 3 Pizzen immer 2 Pizzen vorziehen und 4 immer 3. Welche Annahme rationalen Verhaltens zeigt sich hier?",
+      "optionen": [
+        "Nichtsättigung: Mehr ist besser",
+        "Transitivität",
+        "Vollständigkeit",
+        "Abnehmende Grenzrate der Substitution"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nichtsättigung heißt: Von einem Gut wird mehr immer weniger vorgezogen. Das gilt hier für jede zusätzliche Pizza.",
+      "afb": 1
+    },
+    {
+      "id": "L3-S02",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Mia zieht Tee dem Kaffee vor und Kaffee dem Saft. Was folgt daraus, wenn sie rational handelt?",
+      "optionen": [
+        "Sie zieht auch Tee dem Saft vor (Transitivität)",
+        "Sie zieht Saft dem Tee vor",
+        "Über Tee und Saft lässt sich nichts sagen",
+        "Sie ist zwischen allen drei Getränken indifferent"
+      ],
+      "richtig": 0,
+      "erklaerung": "Transitivität: Wer A vor B und B vor C setzt, setzt auch A vor C.",
+      "afb": 1
+    },
+    {
+      "id": "L3-S03",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Jonas sagt: „Kino oder Konzert, das kann ich einfach nicht vergleichen.“ Welche Annahme ist verletzt?",
+      "optionen": [
+        "Vollständigkeit: Alle Bündel lassen sich vergleichen",
+        "Transitivität",
+        "Nichtsättigung",
+        "Budgetbeschränkung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Vollständigkeit verlangt, dass man zwei Bündel immer vergleichen kann: A lieber, B lieber oder beide gleich gut.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S04",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Lisa ist es egal, ob sie 2 Äpfel und 4 Birnen oder 3 Äpfel und 2 Birnen bekommt. Was heißt das grafisch?",
+      "optionen": [
+        "Beide Bündel liegen auf derselben Indifferenzkurve",
+        "Beide Bündel liegen auf derselben Budgetgeraden",
+        "Das erste Bündel liegt auf einer höheren Indifferenzkurve",
+        "Lisa verletzt die Nichtsättigung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Indifferenzkurve verbindet alle Bündel, die den gleichen Nutzen stiften. Bei Gleichgültigkeit liegen sie auf derselben Kurve.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S05",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Paul bekommt mehr BAföG, die Preise bleiben gleich. Was passiert mit seiner Budgetgeraden?",
+      "optionen": [
+        "Sie verschiebt sich parallel nach außen",
+        "Sie dreht sich nach außen",
+        "Sie wird steiler",
+        "Sie bleibt gleich, nur die Indifferenzkurven verschieben sich"
+      ],
+      "richtig": 0,
+      "erklaerung": "Mehr Einkommen bei gleichen Preisen: Die Budgetgerade verschiebt sich parallel. Die Steigung (Preisverhältnis) bleibt.",
+      "afb": 1
+    },
+    {
+      "id": "L3-S06",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Kinokarten werden teurer, Einkommen und andere Preise bleiben gleich. Was passiert mit der Budgetgeraden?",
+      "optionen": [
+        "Sie dreht sich nach innen: Auf der Kino-Achse sind weniger Karten möglich",
+        "Sie verschiebt sich parallel nach innen",
+        "Sie verschiebt sich parallel nach außen",
+        "Sie bleibt unverändert"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Preisänderung dreht die Budgetgerade. Der Achsenabschnitt des teureren Gutes wandert nach innen, der des anderen Gutes bleibt.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S07",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Anna hat 50 € Budget und kauft ein Bündel für 30 €. Wo liegt dieses Bündel?",
+      "optionen": [
+        "In der Budgetmenge, unterhalb der Budgetgeraden",
+        "Genau auf der Budgetgeraden",
+        "Außerhalb der Budgetmenge",
+        "Im Haushaltsoptimum"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Budgetmenge umfasst alles, was man sich leisten kann: auf oder unter der Budgetgeraden. Wegen der Nichtsättigung wäre ein Bündel auf der Geraden besser.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S08",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Für Paul sind zwei Mineralwassermarken im Verhältnis 1:1 völlig austauschbar. Wie sehen seine Indifferenzkurven aus?",
+      "optionen": [
+        "Gerade Linien: vollkommene Substitute",
+        "Rechte Winkel: vollkommene Komplemente",
+        "Konvex gekrümmt wie üblich",
+        "Waagerechte Linien"
+      ],
+      "richtig": 0,
+      "erklaerung": "Vollkommene Substitute lassen sich in festem Verhältnis tauschen, die Indifferenzkurven sind Geraden.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S09",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Linke und rechte Schuhe nützen nur zusammen. Wie sehen die Indifferenzkurven aus?",
+      "optionen": [
+        "Rechte Winkel: vollkommene Komplemente",
+        "Gerade Linien: vollkommene Substitute",
+        "Sie schneiden sich",
+        "Senkrechte Linien"
+      ],
+      "richtig": 0,
+      "erklaerung": "Vollkommene Komplemente werden nur in festem Verhältnis zusammen genutzt. Ein zusätzlicher linker Schuh allein bringt nichts, daher der rechte Winkel.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S10",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Bahntickets werden billiger. Max fährt öfter Bahn, weil sie im Vergleich zum Auto günstiger geworden ist. Welcher Effekt ist das?",
+      "optionen": [
+        "Substitutionseffekt: Die relativen Preise haben sich geändert",
+        "Einkommenseffekt: Seine Kaufkraft ist gestiegen",
+        "Besitztumseffekt",
+        "Eine Parallelverschiebung der Budgetgeraden"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Substitutionseffekt entsteht, weil sich das Preisverhältnis ändert: Das billiger gewordene Gut ersetzt teilweise das andere.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S11",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Bahntickets werden billiger. Max kann sich mit dem gesparten Geld insgesamt mehr leisten und kauft auch mehr von anderen Gütern. Welcher Effekt ist das?",
+      "optionen": [
+        "Einkommenseffekt: Seine Kaufkraft (Realeinkommen) ist gestiegen",
+        "Substitutionseffekt",
+        "Nichtsättigung",
+        "Transitivität"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Einkommenseffekt entsteht, weil eine Preissenkung die Kaufkraft erhöht, obwohl das Geldeinkommen gleich bleibt.",
+      "afb": 2
+    },
+    {
+      "id": "L3-S12",
+      "lektion": 3,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Im Bündel A schneidet die Budgetgerade eine Indifferenzkurve. Was lässt sich sagen?",
+      "optionen": [
+        "A ist nicht optimal: Durch Umschichten erreicht man eine höhere Indifferenzkurve",
+        "A ist das Haushaltsoptimum",
+        "A ist nicht bezahlbar",
+        "In A gilt GRS = Preisverhältnis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Optimum ist der Tangentialpunkt, wo die Budgetgerade die höchste erreichbare Indifferenzkurve nur berührt. Beim Schneiden geht noch mehr, ohne mehr auszugeben.",
+      "afb": 3
     }
   ],
   "kernbegriffe": [

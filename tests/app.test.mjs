@@ -134,6 +134,7 @@ test("Lernweg einer Lektion: Überblick, Definitionen, Anwenden", async () => {
   for (let l = 1; l <= 7; l++) {
     await page.evaluate(n => { curL = n; leave("weg"); }, l);
     assert.equal(await page.locator(".stufe").count(), 4, `Lektion ${l}`);
+    assert.equal(await page.locator('.mode.empfohlen[data-w="sit"]').count(), 1, `Lektion ${l}: Situationen erkennen fehlt`);
   }
   assert.deepEqual(fehler, []);
   await page.close();

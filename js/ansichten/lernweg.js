@@ -57,14 +57,16 @@ function wegView(){
     `<p class="small muted">Erst die 10 wichtigsten, frei aus dem Kopf aufsagen. Danach die übrigen Karten in Paketen.</p>
     <div class="row"><button class="btn primary" data-a="wtop" data-l="${l}">Die 10 wichtigsten abfragen</button><button class="btn" data-a="cards" data-m="lesson" data-l="${l}">Alle Karten in Paketen</button></div>`);
 
-  // 4 Anwenden
-  const zeile=(a,titel,text,n)=>`<button class="mode" data-a="wtrain" data-l="${l}" data-w="${a}" ${n?"":"disabled"}><h3>${titel}</h3><span class="tp">${text}</span></button>`;
-  h+=stufe(4,"Anwenden",`${m.sitzt} von ${m.n} Multiple-Choice-Fragen sitzen`,
-    `<p class="small muted">So wird in der Klausur gefragt: Begriffe in einem neuen Beispiel erkennen, erklären, manchmal rechnen.</p><div class="modes">
-    ${sit.length?zeile("sit","Situationen erkennen",`${sit.length} Aufgaben: Welcher Begriff, welche Kurve, welche Richtung?`,sit.length):""}
+  // 4 Anwenden: Situationen erkennen ist der Hauptweg, der Rest zum Vertiefen
+  const ms=mastery(sit.filter(q=>q.typ==="mc"));
+  const zeile=(a,titel,text,n,haupt)=>`<button class="mode${haupt?" empfohlen":""}" data-a="wtrain" data-l="${l}" data-w="${a}" ${n?"":"disabled"}><h3>${titel}</h3><span class="tp">${text}</span>${haupt?`<span class="go">Starten</span>`:""}</button>`;
+  h+=stufe(4,"Anwenden",sit.length?`${ms.sitzt} von ${ms.n} Situationen sitzen`:`${m.sitzt} von ${m.n} Multiple-Choice-Fragen sitzen`,
+    `<p class="small muted">So fragt die Klausur meistens: Du bekommst ein neues Beispiel und erkennst, welcher Begriff dahintersteckt.</p><div class="modes">
+    ${sit.length?zeile("sit","Situationen erkennen",`${sit.length} Aufgaben zu den wichtigsten Begriffen. Das reicht für den ersten Durchgang.`,sit.length,true):""}
+    </div><details class="more vertiefen"><summary>Zum Vertiefen, wenn Zeit ist</summary><div class="modes">
     ${zeile("mc","Multiple Choice zur Lektion",`${mc.length} Fragen, schwache kommen öfter.`,mc.length)}
     ${zeile("offen","Offene Fragen zur Lektion",`${op.length} Fragen frei beantworten, mit Musterlösung.`,op.length)}
-    ${d.rechnen?`<button class="mode" data-a="rechnen" data-v="weg"><h3>Elastizitäten rechnen</h3><span class="tp">Immer neue Zahlen. Die Formel in alle Richtungen: Elastizität, Preisänderung, neuer Preis, Mengenänderung.</span></button>`:""}</div>`);
+    ${d.rechnen?`<button class="mode" data-a="rechnen" data-v="weg"><h3>Elastizitäten rechnen</h3><span class="tp">Immer neue Zahlen. Die Formel in alle Richtungen: Elastizität, Preisänderung, neuer Preis, Mengenänderung.</span></button>`:""}</div></details>`);
 
   h+=`<div class="row" style="justify-content:space-between;margin-top:4px">${l>1?`<button class="lnk" data-a="weg" data-l="${l-1}">‹ Lektion ${l-1}</button>`:"<span></span>"}${l<7?`<button class="lnk" data-a="weg" data-l="${l+1}">Lektion ${l+1} ›</button>`:""}</div>`;
   return h;

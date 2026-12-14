@@ -1231,6 +1231,182 @@ VWL.lektion({
         "einvernehmlich (per Kollusion)",
         "einseitig mehr zu produzieren"
       ]
+    },
+    {
+      "id": "L5-S01",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "In einer Stadt gibt es viele Friseure. Jeder hat seinen eigenen Stil und Stammkunden, und neue Salons können leicht eröffnen. Welche Marktform ist das?",
+      "optionen": [
+        "Monopolistische Konkurrenz",
+        "Oligopol",
+        "Monopol",
+        "Vollständige Konkurrenz mit homogenen Gütern"
+      ],
+      "richtig": 0,
+      "erklaerung": "Viele Anbieter, ähnliche aber unterschiedliche Produkte und freier Marktzutritt: Das sind die Merkmale der monopolistischen Konkurrenz.",
+      "afb": 2
+    },
+    {
+      "id": "L5-S02",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Drei große Mobilfunkanbieter teilen sich den Markt und beobachten die Preise der anderen genau. Welche Marktform ist das?",
+      "optionen": [
+        "Oligopol",
+        "Monopolistische Konkurrenz",
+        "Monopol",
+        "Vollständige Konkurrenz"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wenige große Anbieter, die sich gegenseitig beeinflussen: ein Oligopol.",
+      "afb": 1
+    },
+    {
+      "id": "L5-S03",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Nur ein Unternehmen betreibt das Stromnetz einer Region, weil ein zweites Netz viel teurer wäre. Was liegt vor?",
+      "optionen": [
+        "Ein natürliches Monopol",
+        "Ein Kartell",
+        "Monopolistische Konkurrenz",
+        "Ein Duopol"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei einem natürlichen Monopol kann ein Anbieter den Markt immer günstiger versorgen als mehrere, typisch bei Netzen.",
+      "afb": 2
+    },
+    {
+      "id": "L5-S04",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Pharmaunternehmen darf ein neu entwickeltes Medikament viele Jahre allein verkaufen. Was steckt dahinter?",
+      "optionen": [
+        "Ein Patent als Markteintrittsbarriere",
+        "Kollusion mit anderen Herstellern",
+        "Monopolistische Konkurrenz",
+        "Ein natürliches Monopol"
+      ],
+      "richtig": 0,
+      "erklaerung": "Patente (meist 20 Jahre) belohnen Forschung, indem sie Konkurrenten fernhalten. Sie sind eine Markteintrittsbarriere und führen zu einem Monopol.",
+      "afb": 1
+    },
+    {
+      "id": "L5-S05",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Zwei Zementhersteller sprechen heimlich ab, wie viel jeder liefert und zu welchem Preis. Was ist das?",
+      "optionen": [
+        "Kollusion: Die beiden bilden ein Kartell",
+        "Monopolistische Konkurrenz",
+        "Ein Nash-Gleichgewicht ohne Absprache",
+        "Ein natürliches Monopol"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine Absprache zwischen Anbietern heißt Kollusion, die Gruppe ein Kartell. In Deutschland verfolgt das Bundeskartellamt solche Absprachen.",
+      "afb": 1
+    },
+    {
+      "id": "L5-S06",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Monopolist will eine Einheit mehr verkaufen. Warum liegt sein Grenzerlös unter dem Preis?",
+      "optionen": [
+        "Er muss den Preis für alle Einheiten senken, nicht nur für die zusätzliche",
+        "Weil seine Grenzkosten steigen",
+        "Weil der Staat den Preis festlegt",
+        "Das stimmt nicht, der Grenzerlös ist gleich dem Preis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Monopolist hat die fallende Marktnachfrage vor sich. Mehr verkaufen geht nur mit niedrigerem Preis für alle Einheiten. Deshalb ist der Grenzerlös kleiner als der Preis.",
+      "afb": 2
+    },
+    {
+      "id": "L5-S07",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Wie bestimmt ein Monopolist seine gewinnmaximale Menge und seinen Preis?",
+      "optionen": [
+        "Menge bei Grenzerlös = Grenzkosten, den Preis liest er an der Nachfragekurve ab",
+        "Menge bei Preis = Grenzkosten",
+        "Menge im Minimum der Durchschnittskosten",
+        "Er wählt den höchstmöglichen Preis"
+      ],
+      "richtig": 0,
+      "erklaerung": "Gewinnmaximum: Grenzerlös = Grenzkosten. Zu dieser Menge zeigt die Nachfragekurve, welchen Preis die Käufer zahlen. Der Preis liegt über den Grenzkosten.",
+      "afb": 2
+    },
+    {
+      "id": "L5-S08",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein neues Burger-Restaurant macht in einer Stadt hohe Gewinne. Es herrscht monopolistische Konkurrenz. Was passiert langfristig?",
+      "optionen": [
+        "Neue Restaurants kommen hinzu, bis der Gewinn null ist, der Preis bleibt über den Grenzkosten",
+        "Die Gewinne bleiben dauerhaft, weil das Restaurant ein Monopol hat",
+        "Der Preis sinkt auf die Grenzkosten wie im vollständigen Wettbewerb",
+        "Das Restaurant wird zum natürlichen Monopol"
+      ],
+      "richtig": 0,
+      "erklaerung": "Gewinne locken Konkurrenten an, die Nachfragekurve des Einzelnen verschiebt sich nach links. Langfristig: Preis = Durchschnittskosten (Gewinn null), aber Preis > Grenzkosten.",
+      "afb": 3
+    },
+    {
+      "id": "L5-S09",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Auf einem Markt gibt es genau zwei Anbieter. Wie heißt diese Marktform?",
+      "optionen": [
+        "Duopol",
+        "Monopol",
+        "Kartell",
+        "Monopolistische Konkurrenz"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ein Oligopol mit genau zwei Anbietern heißt Duopol.",
+      "afb": 1
+    },
+    {
+      "id": "L5-S10",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Kartellmitglied liefert heimlich mehr als abgesprochen. Was zeigt das?",
+      "optionen": [
+        "Kartelle sind instabil, weil jeder einen Anreiz hat abzuweichen",
+        "Das Kartell wird dadurch stabiler",
+        "Das Mitglied verhält sich irrational",
+        "Das ist ein natürliches Monopol"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wer heimlich mehr verkauft, verdient kurzfristig mehr. Weil das für jeden gilt, halten Kartelle oft nicht. Dazu kommt, dass sie meist verboten sind.",
+      "afb": 2
+    },
+    {
+      "id": "L5-S11",
+      "lektion": 5,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Behörde legt fest, welche Entgelte ein Unternehmen mit natürlichem Monopol verlangen darf, etwa beim Briefporto. Welche Behörde ist das in Deutschland?",
+      "optionen": [
+        "Die Bundesnetzagentur",
+        "Das Bundeskartellamt",
+        "Der Sachverständigenrat",
+        "Die Europäische Zentralbank"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei natürlichen Monopolen wie der Post reguliert die Bundesnetzagentur die Entgelte. Das Bundeskartellamt schützt den Wettbewerb, etwa durch Zusammenschlusskontrolle.",
+      "afb": 2
     }
   ],
   "kernbegriffe": [

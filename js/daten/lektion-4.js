@@ -1387,6 +1387,182 @@ VWL.lektion({
         "waagerechte Linie",
         "Grenzerlös"
       ]
+    },
+    {
+      "id": "L4-S01",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Café stellt bei gleicher Zahl an Kaffeemaschinen immer mehr Baristas ein. Jeder weitere schafft weniger zusätzliche Kaffees. Was zeigt sich?",
+      "optionen": [
+        "Abnehmender Grenzertrag",
+        "Abnehmende Skalenerträge",
+        "Zunehmende Skalenerträge",
+        "Steigende Durchschnittserlöse"
+      ],
+      "richtig": 0,
+      "erklaerung": "Steigt nur ein Faktor (Arbeit), bringt jede weitere Einheit weniger zusätzlichen Output. Das ist der abnehmende Grenzertrag. Skalenerträge betreffen dagegen die Erhöhung aller Faktoren.",
+      "afb": 2
+    },
+    {
+      "id": "L4-S02",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Unternehmen erhöht alle Produktionsfaktoren um 50 %. Der Output steigt von 200 auf 350 Stück. Welche Skalenerträge liegen vor?",
+      "optionen": [
+        "Zunehmende: Der Output steigt um 75 %, also stärker als die Faktoren",
+        "Konstante: Der Output steigt genauso stark",
+        "Abnehmende: Der Output steigt um 150 Stück, also weniger als 50 %",
+        "Abnehmende Grenzerträge"
+      ],
+      "richtig": 0,
+      "erklaerung": "Output-Änderung in Prozent: 150 ÷ 200 = 75 %. Das ist mehr als die 50 % mehr Input. Also zunehmende Skalenerträge.",
+      "afb": 3
+    },
+    {
+      "id": "L4-S03",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Unternehmen verdoppelt alle Produktionsfaktoren. Der Output steigt um 60 %. Welche Skalenerträge liegen vor?",
+      "optionen": [
+        "Abnehmende Skalenerträge",
+        "Zunehmende Skalenerträge",
+        "Konstante Skalenerträge",
+        "Das lässt sich ohne Preise nicht sagen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Verdopplung heißt +100 % Input. Der Output steigt nur um 60 %, also weniger als proportional: abnehmende Skalenerträge.",
+      "afb": 2
+    },
+    {
+      "id": "L4-S04",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Alle Faktoren steigen um 20 %, der Output steigt ebenfalls um 20 %. Welche Skalenerträge liegen vor?",
+      "optionen": [
+        "Konstante Skalenerträge",
+        "Zunehmende Skalenerträge",
+        "Abnehmende Skalenerträge",
+        "Abnehmende Grenzerträge"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wächst der Output im gleichen Verhältnis wie alle Faktoren, sind die Skalenerträge konstant.",
+      "afb": 1
+    },
+    {
+      "id": "L4-S05",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein doppelt so großer Lkw transportiert doppelt so viel Ladung, kostet aber nur 50 % mehr. Was zeigt das?",
+      "optionen": [
+        "Größenvorteile: Die Kosten pro Einheit sinken mit der Größe",
+        "Größennachteile",
+        "Abnehmende Grenzerträge",
+        "Ein natürliches Monopol"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wächst die Kapazität stärker als die Kosten, sinken die Durchschnittskosten. Das sind Größenvorteile, ähnlich wie bei den Containerschiffen im Skript.",
+      "afb": 2
+    },
+    {
+      "id": "L4-S06",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Weizenbäuerin verkauft auf einem Wettbewerbsmarkt zu 250 € je Tonne. Die nächste Tonne kostet sie 230 € zusätzlich. Was sollte sie tun?",
+      "optionen": [
+        "Die Tonne produzieren, weil der Preis über den Grenzkosten liegt",
+        "Nicht produzieren, weil sie sonst den Marktpreis senkt",
+        "Den Preis auf 230 € senken",
+        "Die Produktion einstellen, weil die Kosten steigen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Im Wettbewerb ist jede weitere Tonne genau den Marktpreis wert (Grenzerlös = Preis). Solange der Preis über den Grenzkosten liegt, steigt der Gewinn. Sie produziert, bis Grenzkosten = Preis.",
+      "afb": 2
+    },
+    {
+      "id": "L4-S07",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Eine Erdbeerbäuerin auf einem großen Markt kann den Preis nicht beeinflussen, egal wie viel sie verkauft. Wie nennt man sie?",
+      "optionen": [
+        "Preisnehmerin: Ihr Grenzerlös ist gleich dem Marktpreis",
+        "Monopolistin",
+        "Preissetzerin mit fallender Nachfragekurve",
+        "Oligopolistin"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei vollständiger Konkurrenz ist jeder Anbieter Preisnehmer. Jede weitere Einheit bringt genau den Marktpreis, also ist der Grenzerlös gleich dem Preis.",
+      "afb": 1
+    },
+    {
+      "id": "L4-S08",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "In einer Branche mit vollständiger Konkurrenz machen alle Unternehmen hohe Gewinne. Was passiert langfristig?",
+      "optionen": [
+        "Neue Anbieter treten ein, der Preis sinkt, bis der Gewinn null ist",
+        "Die Gewinne bleiben, weil die Unternehmen Preisnehmer sind",
+        "Die Unternehmen erhöhen gemeinsam den Preis",
+        "Die Nachfrage verschiebt sich nach links"
+      ],
+      "richtig": 0,
+      "erklaerung": "Freier Marktzutritt: Gewinne locken neue Anbieter an, das Angebot steigt und der Preis sinkt. Am Ende gilt Preis = Grenzkosten = minimale Durchschnittskosten, Gewinn null.",
+      "afb": 2
+    },
+    {
+      "id": "L4-S09",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Der Marktpreis liegt dauerhaft unter den Durchschnittskosten eines Unternehmens. Was passiert?",
+      "optionen": [
+        "Es macht Verluste und scheidet langfristig aus dem Markt aus",
+        "Es macht weiter Gewinn, solange Preis über null liegt",
+        "Es erhöht einfach seinen Preis",
+        "Es produziert mehr, um die Verluste auszugleichen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Gewinn = (Preis − Durchschnittskosten) × Menge. Liegt der Preis darunter, ist der Gewinn negativ. Auf Dauer verlässt das Unternehmen den Markt.",
+      "afb": 2
+    },
+    {
+      "id": "L4-S10",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Ein Unternehmen hat Gesamtkosten von 50.000 € und produziert 10.000 Stück. Wie hoch sind die Durchschnittskosten?",
+      "optionen": [
+        "5 € pro Stück",
+        "0,20 € pro Stück",
+        "50.000 €",
+        "Das lässt sich nur mit den Grenzkosten berechnen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Durchschnittskosten = Gesamtkosten ÷ Menge = 50.000 € ÷ 10.000 = 5 €.",
+      "afb": 1
+    },
+    {
+      "id": "L4-S11",
+      "lektion": 4,
+      "thema": "Situationen erkennen",
+      "typ": "mc",
+      "frage": "Die Löhne steigen stark, das Kostenbudget des Unternehmens bleibt gleich. Was passiert mit der Isokostengeraden?",
+      "optionen": [
+        "Sie dreht sich nach innen, es ist nur noch eine niedrigere Isoquante erreichbar",
+        "Sie verschiebt sich parallel nach außen",
+        "Sie bleibt gleich, nur die Isoquanten verschieben sich",
+        "Sie wird zur Angebotskurve"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ein höherer Preis für Arbeit dreht die Isokostengerade auf der Arbeits-Achse nach innen. Mit gleichem Budget ist weniger Output erreichbar (im Skript: 550.000 statt 900.000 Paar Schuhe).",
+      "afb": 3
     }
   ],
   "kernbegriffe": [
