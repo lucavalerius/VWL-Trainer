@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K2-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -366,6 +366,7 @@ VWL.lektion({
       "id": "K2-prohibitivpreis",
       "begriff": "Prohibitivpreis",
       "definition": "Preis, bei dem die nachgefragte Menge gleich null ist.",
+      "merksatz": "**Preis**, bei dem die **Nachfrage null** ist.",
       "fett": [
         "nachgefragte Menge gleich null"
       ]
@@ -374,6 +375,7 @@ VWL.lektion({
       "id": "K2-saettigungsmenge",
       "begriff": "Sättigungsmenge",
       "definition": "Nachgefragte Menge eines Gutes bei einem Preis von null.",
+      "merksatz": "**Nachgefragte Menge** bei einem **Preis von null**.",
       "fett": [
         "Nachgefragte Menge",
         "Preis von null"
@@ -382,12 +384,14 @@ VWL.lektion({
     {
       "id": "K2-gesetz-der-nachfrage",
       "begriff": "Gesetz der Nachfrage",
-      "definition": "Das Gesetz der Nachfrage besagt, dass unter sonst gleichen Bedingungen (Ceteris-paribus-Annahme) die nachgefragte Menge eines Gutes bei sinkendem Preis steigt und umgekehrt."
+      "definition": "Das Gesetz der Nachfrage besagt, dass unter sonst gleichen Bedingungen (Ceteris-paribus-Annahme) die nachgefragte Menge eines Gutes bei sinkendem Preis steigt und umgekehrt.",
+      "merksatz": "Ceteris paribus: **Preis sinkt → nachgefragte Menge steigt** (und umgekehrt)."
     },
     {
       "id": "K2-ceteris-paribus-annahme",
       "begriff": "Ceteris-paribus-Annahme",
       "definition": "Der lateinische Ausdruck „ceteris paribus“ bedeutet sinngemäß „unter sonst gleichen Bedingungen“ und wird in vereinfachten Modellen der Wirklichkeit häufig unterstellt.",
+      "merksatz": "„**Unter sonst gleichen Bedingungen**“: Alles andere bleibt konstant.",
       "fett": [
         "unter sonst gleichen Bedingungen",
         "vereinfachten Modellen"
@@ -397,6 +401,7 @@ VWL.lektion({
       "id": "K2-nachfragekurve",
       "begriff": "Nachfragekurve",
       "definition": "Grafische Darstellung des Zusammenhangs zwischen Preisen und nachgefragter Menge eines Gutes auf einem Markt.",
+      "merksatz": "**Grafik**: Zusammenhang von **Preis und nachgefragter Menge**.",
       "fett": [
         "Grafische Darstellung",
         "Preisen und nachgefragter Menge"
@@ -406,6 +411,7 @@ VWL.lektion({
       "id": "K2-gesetz-des-angebots",
       "begriff": "Gesetz des Angebots",
       "definition": "Dem Gesetz des Angebots zufolge steigt unter sonst gleichen Bedingungen (Ceteris-paribus-Annahme) die angebotene Menge eines Gutes bei steigendem Preis des Gutes und umgekehrt.",
+      "merksatz": "Ceteris paribus: **Preis steigt → angebotene Menge steigt** (und umgekehrt).",
       "fett": [
         "angebotene Menge",
         "bei steigendem Preis",
@@ -416,6 +422,7 @@ VWL.lektion({
       "id": "K2-angebotskurve",
       "begriff": "Angebotskurve",
       "definition": "Stellt den Zusammenhang zwischen Preisen und angebotener Menge eines Gutes auf einem Markt grafisch dar.",
+      "merksatz": "**Grafik**: Zusammenhang von **Preis und angebotener Menge**.",
       "fett": [
         "Preisen und angebotener Menge",
         "grafisch"
@@ -424,22 +431,26 @@ VWL.lektion({
     {
       "id": "K2-substitutionsgueter",
       "begriff": "Substitutionsgüter",
-      "definition": "Zwei Güter, bei denen es anlässlich einer Preiserhöhung des einen Gutes zu einer Zunahme der Nachfrage nach dem anderen Gut kommt, nennt man Substitutionsgüter."
+      "definition": "Zwei Güter, bei denen es anlässlich einer Preiserhöhung des einen Gutes zu einer Zunahme der Nachfrage nach dem anderen Gut kommt, nennt man Substitutionsgüter.",
+      "merksatz": "Preis des einen **steigt** → Nachfrage nach dem anderen **steigt**."
     },
     {
       "id": "K2-komplementaergueter",
       "begriff": "Komplementärgüter",
-      "definition": "Zwei Güter, bei denen es bei einer Preiserhöhung eines Gutes zu einer Abnahme der Nachfrage nach dem anderen Gut kommt, nennt man Komplementärgüter."
+      "definition": "Zwei Güter, bei denen es bei einer Preiserhöhung eines Gutes zu einer Abnahme der Nachfrage nach dem anderen Gut kommt, nennt man Komplementärgüter.",
+      "merksatz": "Preis des einen **steigt** → Nachfrage nach dem anderen **sinkt**."
     },
     {
       "id": "K2-marktgleichgewicht",
       "begriff": "Marktgleichgewicht",
-      "definition": "Marktsituation, in der die Angebotsmenge der Nachfragemenge entspricht."
+      "definition": "Marktsituation, in der die Angebotsmenge der Nachfragemenge entspricht.",
+      "merksatz": "**Angebotsmenge = Nachfragemenge**."
     },
     {
       "id": "K2-stationaerer-zustand",
       "begriff": "Stationärer Zustand",
       "definition": "Zustand eines Systems, bei dem ein stabiles Gleichgewicht vorliegt und die einwirkenden Kräfte keine weitere Veränderung bewirken.",
+      "merksatz": "**Stabiles Gleichgewicht**: Die Kräfte bewirken **keine Veränderung mehr**.",
       "fett": [
         "stabiles Gleichgewicht",
         "keine weitere Veränderung"
@@ -449,6 +460,7 @@ VWL.lektion({
       "id": "K2-marktmechanismus",
       "begriff": "Marktmechanismus",
       "definition": "Tendenz auf einem (Wettbewerbs-)Markt, dass sich die Preise ändern, bis der Markt geräumt ist.",
+      "merksatz": "**Preise ändern sich**, bis der **Markt geräumt** ist.",
       "fett": [
         "Preise ändern",
         "bis der Markt geräumt ist"
@@ -458,6 +470,7 @@ VWL.lektion({
       "id": "K2-wettbewerbsmarkt",
       "begriff": "Wettbewerbsmarkt",
       "definition": "Markt mit sehr vielen Käufern und Verkäufern, wobei der Einzelne den Marktpreis nur geringfügig und nicht zielgerichtet beeinflussen kann.",
+      "merksatz": "**Sehr viele Käufer und Verkäufer**, der Einzelne kann den **Preis kaum beeinflussen**.",
       "fett": [
         "sehr vielen Käufern und Verkäufern",
         "nur geringfügig und nicht zielgerichtet"
@@ -467,6 +480,7 @@ VWL.lektion({
       "id": "K2-allokation",
       "begriff": "Allokation",
       "definition": "Zuordnung knapper Ressourcen auf verschiedene Verwendungsmöglichkeiten in einer Volkswirtschaft.",
+      "merksatz": "**Zuordnung knapper Ressourcen** auf verschiedene **Verwendungen**.",
       "fett": [
         "Zuordnung knapper Ressourcen",
         "Verwendungsmöglichkeiten"
@@ -475,12 +489,14 @@ VWL.lektion({
     {
       "id": "K2-pareto-optimum",
       "begriff": "Pareto-Optimum",
-      "definition": "Situation, in der es nicht möglich ist, eine Person besserzustellen, ohne zugleich eine andere schlechterzustellen."
+      "definition": "Situation, in der es nicht möglich ist, eine Person besserzustellen, ohne zugleich eine andere schlechterzustellen.",
+      "merksatz": "**Niemand** kann **bessergestellt** werden, **ohne einen anderen schlechterzustellen**."
     },
     {
       "id": "K2-elastizitaet",
       "begriff": "Elastizität",
       "definition": "Zahl, die als Maß der prozentualen Veränderung einer Variablen infolge einer Änderung einer anderen Variablen um ein Prozent dient.",
+      "merksatz": "**Prozentuale Änderung** einer Variablen, wenn sich eine andere um **1 %** ändert.",
       "fett": [
         "prozentualen Veränderung einer Variablen",
         "um ein Prozent"
@@ -490,6 +506,7 @@ VWL.lektion({
       "id": "K2-normales-gut",
       "begriff": "Normales Gut",
       "definition": "Gut, von dem absolut mehr konsumiert wird, wenn das Einkommen steigt.",
+      "merksatz": "**Einkommen steigt → mehr** Konsum.",
       "fett": [
         "absolut mehr konsumiert",
         "Einkommen steigt"
@@ -498,18 +515,21 @@ VWL.lektion({
     {
       "id": "K2-inferiores-gut",
       "begriff": "Inferiores Gut",
-      "definition": "Gut, von dem absolut weniger konsumiert wird, wenn das Einkommen steigt."
+      "definition": "Gut, von dem absolut weniger konsumiert wird, wenn das Einkommen steigt.",
+      "merksatz": "**Einkommen steigt → weniger** Konsum."
     },
     {
       "id": "K2-angebotsueberschuss",
       "begriff": "Angebotsüberschuss",
       "definition": "Liegt bei einem Preis oberhalb des Gleichgewichtspreises vor. Zu diesem Preis gibt es mehr Produzenten, die ihre Waren anbieten möchten, als Nachfrager, die die Waren erwerben wollen.",
+      "merksatz": "**Preis über dem Gleichgewichtspreis**: **Mehr angeboten als nachgefragt**.",
       "fliesstext": true
     },
     {
       "id": "K2-nachfrageueberschuss",
       "begriff": "Nachfrageüberschuss",
       "definition": "Liegt bei einem Preis unterhalb des Gleichgewichtspreises vor. Die angebotene Menge ist bei diesem Preis zu gering, sodass die Käufer nicht in der Lage sind, die Menge zu kaufen, die sie gerne kaufen möchten.",
+      "merksatz": "**Preis unter dem Gleichgewichtspreis**: Käufer wollen **mehr kaufen, als angeboten** wird.",
       "fliesstext": true
     },
     {

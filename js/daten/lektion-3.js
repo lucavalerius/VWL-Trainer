@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K3-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -358,12 +358,14 @@ VWL.lektion({
     {
       "id": "K3-nutzen",
       "begriff": "Nutzen",
-      "definition": "Maß der Befriedigung oder der Zufriedenheit, die Verbraucher aus dem Konsum einer bestimmten Menge eines Gutes erzielen."
+      "definition": "Maß der Befriedigung oder der Zufriedenheit, die Verbraucher aus dem Konsum einer bestimmten Menge eines Gutes erzielen.",
+      "merksatz": "**Maß der Befriedigung** aus dem **Konsum** eines Gutes."
     },
     {
       "id": "K3-gueterbuendel-warenkorb",
       "begriff": "Güterbündel/Warenkorb",
       "definition": "Zusammenstellung bestimmter Mengen eines oder mehrerer Güter.",
+      "merksatz": "**Zusammenstellung** bestimmter **Mengen von Gütern**.",
       "fett": [
         "Zusammenstellung bestimmter Mengen",
         "eines oder mehrerer Güter"
@@ -372,17 +374,20 @@ VWL.lektion({
     {
       "id": "K3-indifferenzkurve",
       "begriff": "Indifferenzkurve",
-      "definition": "Grafische Darstellung aller Kombinationen von Güterbündeln, die einem Konsumenten den gleichen Grad an Bedürfnisbefriedigung stiften."
+      "definition": "Grafische Darstellung aller Kombinationen von Güterbündeln, die einem Konsumenten den gleichen Grad an Bedürfnisbefriedigung stiften.",
+      "merksatz": "Alle **Güterbündel mit gleichem Nutzen** (gleiche Bedürfnisbefriedigung)."
     },
     {
       "id": "K3-grenzrate-der-substitution-grs",
       "begriff": "Grenzrate der Substitution",
-      "definition": "Verhältnis, zu dem ein Konsument gewillt ist, ein Gut gegen ein anderes einzutauschen."
+      "definition": "Verhältnis, zu dem ein Konsument gewillt ist, ein Gut gegen ein anderes einzutauschen.",
+      "merksatz": "**Tauschverhältnis**, zu dem ein Konsument **ein Gut gegen ein anderes** tauschen will."
     },
     {
       "id": "K3-grenznutzen",
       "begriff": "Grenznutzen",
       "definition": "Nutzenzuwachs, den ein Konsument durch den Konsum einer zusätzlichen Einheit eines Gutes erlangt.",
+      "merksatz": "**Nutzenzuwachs** durch **eine zusätzliche Einheit**.",
       "fett": [
         "Nutzenzuwachs",
         "zusätzlichen Einheit"
@@ -392,6 +397,7 @@ VWL.lektion({
       "id": "K3-vollkommene-substitute",
       "begriff": "Vollkommene Substitute",
       "definition": "Zwei Güter, deren Indifferenzkurven linear verlaufen.",
+      "merksatz": "Indifferenzkurven verlaufen **linear**.",
       "fett": [
         "Indifferenzkurven linear"
       ]
@@ -400,6 +406,7 @@ VWL.lektion({
       "id": "K3-vollkommene-komplemente",
       "begriff": "Vollkommene Komplemente",
       "definition": "Zwei Güter, deren Indifferenzkurven rechtwinklig verlaufen.",
+      "merksatz": "Indifferenzkurven verlaufen **rechtwinklig**.",
       "fett": [
         "Indifferenzkurven rechtwinklig"
       ]
@@ -408,6 +415,7 @@ VWL.lektion({
       "id": "K3-budgetbeschraenkung",
       "begriff": "Budgetbeschränkung",
       "definition": "Geldbetrag, der dem Konsumenten zum Erwerb von Konsumgüterbündeln zur Verfügung steht.",
+      "merksatz": "**Geld**, das für **Konsum zur Verfügung** steht.",
       "fett": [
         "Geldbetrag",
         "zur Verfügung steht"
@@ -416,12 +424,14 @@ VWL.lektion({
     {
       "id": "K3-budgetgerade",
       "begriff": "Budgetgerade",
-      "definition": "Alle Kombinationen von Gütern, bei denen die ausgegebene Gesamtsumme gleich der Budgetbeschränkung ist, ergeben in der grafischen Darstellung zusammen die Budgetgerade."
+      "definition": "Alle Kombinationen von Gütern, bei denen die ausgegebene Gesamtsumme gleich der Budgetbeschränkung ist, ergeben in der grafischen Darstellung zusammen die Budgetgerade.",
+      "merksatz": "Alle Güterkombinationen, die **genau das Budget ausschöpfen**."
     },
     {
       "id": "K3-budgetmenge",
       "begriff": "Budgetmenge",
       "definition": "Die Menge aller Güterbündel, die der Budgetbeschränkung genügen, also unterhalb oder auf der Budgetgeraden liegen.",
+      "merksatz": "Alle **bezahlbaren** Bündel: **unter oder auf der Budgetgeraden**.",
       "fett": [
         "Menge aller Güterbündel",
         "unterhalb oder auf der Budgetgeraden"
@@ -430,22 +440,26 @@ VWL.lektion({
     {
       "id": "K3-haushaltsoptimum",
       "begriff": "Haushaltsoptimum",
-      "definition": "Konsumentscheidung eines Individuums, die dessen Nutzen im Rahmen des beschränkten Budgets maximiert."
+      "definition": "Konsumentscheidung eines Individuums, die dessen Nutzen im Rahmen des beschränkten Budgets maximiert.",
+      "merksatz": "**Nutzenmaximum** bei **gegebenem Budget**."
     },
     {
       "id": "K3-einkommenseffekt",
       "begriff": "Einkommenseffekt",
-      "definition": "Veränderung der Konsummenge infolge eines preisbedingt veränderten Realeinkommens des Konsumenten."
+      "definition": "Veränderung der Konsummenge infolge eines preisbedingt veränderten Realeinkommens des Konsumenten.",
+      "merksatz": "Mengenänderung, weil der Preis das **Realeinkommen ändert**."
     },
     {
       "id": "K3-substitutionseffekt",
       "begriff": "Substitutionseffekt",
-      "definition": "Veränderung der Konsummenge, die sich infolge einer Änderung der relativen Preise ergibt (im Skript „Substitutionsmenge“ genannt)."
+      "definition": "Veränderung der Konsummenge, die sich infolge einer Änderung der relativen Preise ergibt (im Skript „Substitutionsmenge“ genannt).",
+      "merksatz": "Mengenänderung wegen **geänderter relativer Preise**."
     },
     {
       "id": "K3-preis-konsum-kurve",
       "begriff": "Preis-Konsum-Kurve",
       "definition": "Grafische Darstellung der jeweils nutzenmaximierenden Kombinationen von zwei Gütern bei Änderung des Preises eines Gutes.",
+      "merksatz": "**Nutzenmaximierende Kombinationen** zweier Güter, wenn sich **ein Preis ändert**.",
       "fett": [
         "nutzenmaximierenden Kombinationen",
         "Änderung des Preises"
@@ -455,18 +469,21 @@ VWL.lektion({
       "id": "K3-vollstaendigkeit",
       "begriff": "Vollständigkeit",
       "definition": "Der Konsument kann die Güterbündel vergleichen und in eine Rangfolge bringen: A besser als B, B besser als A oder indifferent (Nutzen von A und B gleich hoch).",
+      "merksatz": "Bündel lassen sich **vergleichen und ordnen**: besser, schlechter oder **indifferent**.",
       "fliesstext": true
     },
     {
       "id": "K3-transitivitaet",
       "begriff": "Transitivität",
       "definition": "Bevorzugt ein Konsument das Güterbündel A gegenüber B und gleichzeitig B gegenüber einem dritten Bündel C, so zieht er auch A dem Bündel C vor.",
+      "merksatz": "**A vor B** und **B vor C** → **A vor C**.",
       "fliesstext": true
     },
     {
       "id": "K3-nichtsaettigung",
       "begriff": "Nichtsättigung",
       "definition": "Der Konsument zieht eine größere Menge an Gütern stets einer kleineren vor, auch wenn der Unterschied geringfügig ist.",
+      "merksatz": "**Mehr ist immer besser** als weniger.",
       "fliesstext": true
     }
   ],
@@ -891,7 +908,7 @@ VWL.lektion({
         "Die Preise beider Güter sind gleich hoch wie das Einkommen"
       ],
       "richtig": 0,
-      "erklaerung": "Im Optimum entspricht der Grenznutzen jedes ausgegebenen Euros bei beiden Gütern dem anderen. Sonst könnte der Konsument durch Umschichtung seinen Nutzen erhöhen.",
+      "erklaerung": "Im Tangentialpunkt sind die Steigungen gleich: Steigung der Indifferenzkurve (GRS) = Steigung der Budgetgeraden (Preisverhältnis). In jedem anderen Punkt könnte der Konsument durch Umschichtung seinen Nutzen erhöhen.",
       "afb": 2
     },
     {
@@ -1035,7 +1052,7 @@ VWL.lektion({
         "Eine Verschiebung der Indifferenzkurven (Präferenzänderung)"
       ],
       "richtig": 0,
-      "erklaerung": "Die Entlastung erhöht das Nettoeinkommen. Bei normalem Gut Benzin steigt der Verbrauch wieder etwas, bleibt aber bei Geringverdienern meist unter dem Ausgangsniveau.",
+      "erklaerung": "Die Entlastung erhöht das Nettoeinkommen. Ist Benzin ein normales Gut, steigt der Verbrauch wieder etwas. Bei geringen und mittleren Einkommen bleibt er unter dem Ausgangsniveau, bei hohen Einkommen kann er sogar darüber steigen.",
       "afb": 3
     },
     {

@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K7-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -277,6 +277,7 @@ VWL.lektion({
       "id": "K7-vollstaendige-informationen",
       "begriff": "Vollständige Informationen",
       "definition": "Die theoretische Annahme, dass Wirtschaftssubjekte über alle vergangenen, gegenwärtigen und zukünftigen Tatbestände und Ereignisse, die das Handeln beeinflussen, Bescheid wissen.",
+      "merksatz": "Annahme: Alle wissen über **alles Vergangene, Gegenwärtige und Zukünftige** Bescheid.",
       "fett": [
         "alle vergangenen, gegenwärtigen und zukünftigen",
         "Bescheid wissen"
@@ -286,6 +287,7 @@ VWL.lektion({
       "id": "K7-unvollstaendige-informationen",
       "begriff": "Unvollständige Informationen",
       "definition": "Situation, in der die Annahme vollständiger Informationen verletzt wird.",
+      "merksatz": "Die Annahme **vollständiger Informationen** ist **verletzt**.",
       "fett": [
         "Annahme vollständiger Informationen verletzt"
       ]
@@ -294,6 +296,7 @@ VWL.lektion({
       "id": "K7-asymmetrische-informationen",
       "begriff": "Asymmetrische Informationen",
       "definition": "Situation, in der ökonomische Akteure unterschiedlichen Zugang zu Informationen haben.",
+      "merksatz": "Akteure haben **unterschiedlichen Zugang zu Informationen**.",
       "fett": [
         "unterschiedlichen Zugang zu Informationen"
       ]
@@ -302,6 +305,7 @@ VWL.lektion({
       "id": "K7-prinzipal-agenten-verhaeltnis",
       "begriff": "Prinzipal-Agenten-Verhältnis",
       "definition": "Ökonomisches Modell, wonach der Prinzipal einen Agenten beauftragt und Letzterer etwas weiß oder tut, was der Prinzipal nicht beobachten kann.",
+      "merksatz": "**Prinzipal beauftragt Agenten**, der etwas weiß oder tut, das der Prinzipal **nicht beobachten** kann.",
       "fett": [
         "Prinzipal einen Agenten beauftragt",
         "nicht beobachten kann"
@@ -310,37 +314,44 @@ VWL.lektion({
     {
       "id": "K7-verborgene-eigenschaft",
       "begriff": "Verborgene Eigenschaft",
-      "definition": "Typ von Informationsasymmetrie, der vor Vertragsabschluss auftritt, wenn der Prinzipal die Eigenschaften des Agenten oder der von ihm angebotenen Güter und Dienstleistungen nicht kennt."
+      "definition": "Typ von Informationsasymmetrie, der vor Vertragsabschluss auftritt, wenn der Prinzipal die Eigenschaften des Agenten oder der von ihm angebotenen Güter und Dienstleistungen nicht kennt.",
+      "merksatz": "**Vor Vertragsabschluss**: Der Prinzipal **kennt die Eigenschaften** des Agenten (oder seiner Güter) **nicht**."
     },
     {
       "id": "K7-verborgene-handlung",
       "begriff": "Verborgene Handlung",
-      "definition": "Typ von Informationsasymmetrie, der nach Vertragsabschluss auftritt, wenn der Prinzipal die Handlungen des Agenten nicht vollständig beobachten kann."
+      "definition": "Typ von Informationsasymmetrie, der nach Vertragsabschluss auftritt, wenn der Prinzipal die Handlungen des Agenten nicht vollständig beobachten kann.",
+      "merksatz": "**Nach Vertragsabschluss**: Der Prinzipal kann die **Handlungen** des Agenten **nicht beobachten**."
     },
     {
       "id": "K7-adverse-selektion",
       "begriff": "Adverse Selektion (Negativauslese)",
-      "definition": "Negativauslese, die bei verborgenen Eigenschaften auf einem Markt auftreten kann, sodass einige Marktteilnehmer auf einen Vertragsabschluss verzichten."
+      "definition": "Negativauslese, die bei verborgenen Eigenschaften auf einem Markt auftreten kann, sodass einige Marktteilnehmer auf einen Vertragsabschluss verzichten.",
+      "merksatz": "**Negativauslese** bei **verborgenen Eigenschaften**: Manche **verzichten auf den Vertrag**."
     },
     {
       "id": "K7-moral-hazard",
       "begriff": "Moral Hazard",
-      "definition": "Die Neigung einer Person, deren Verhalten unzulänglich beobachtbar ist, sich unehrlich oder auf andere Weise unerwünscht zu verhalten."
+      "definition": "Die Neigung einer Person, deren Verhalten unzulänglich beobachtbar ist, sich unehrlich oder auf andere Weise unerwünscht zu verhalten.",
+      "merksatz": "Wer **nicht beobachtet** wird, verhält sich **unerwünscht**."
     },
     {
       "id": "K7-signalling",
       "begriff": "Signalling",
-      "definition": "Handlungen, die von einer informierten Partei unternommen werden, um Informationsasymmetrien gegenüber Dritten glaubhaft zu verringern."
+      "definition": "Handlungen, die von einer informierten Partei unternommen werden, um Informationsasymmetrien gegenüber Dritten glaubhaft zu verringern.",
+      "merksatz": "Die **informierte Partei** verringert die Informationsasymmetrie **glaubhaft**."
     },
     {
       "id": "K7-screening",
       "begriff": "Screening",
-      "definition": "Aktionen einer uninformierten Partei mit dem Ziel, die informierte Partei zur Preisgabe von privaten Informationen zu bewegen."
+      "definition": "Aktionen einer uninformierten Partei mit dem Ziel, die informierte Partei zur Preisgabe von privaten Informationen zu bewegen.",
+      "merksatz": "Die **uninformierte Partei** bringt die andere dazu, **private Informationen preiszugeben**."
     },
     {
       "id": "K7-homo-oeconomicus",
       "begriff": "Homo oeconomicus",
       "definition": "In den Wirtschaftswissenschaften das Modell eines rationalen, stets nutzenmaximierenden Akteurs.",
+      "merksatz": "Modell eines **rationalen, stets nutzenmaximierenden** Akteurs.",
       "fett": [
         "rationalen, stets nutzenmaximierenden Akteurs"
       ]
@@ -348,17 +359,20 @@ VWL.lektion({
     {
       "id": "K7-begrenzte-rationalitaet",
       "begriff": "Begrenzte Rationalität",
-      "definition": "Modell der Entscheidungsfindung eines Individuums unter der Annahme begrenzter kognitiver Ressourcen."
+      "definition": "Modell der Entscheidungsfindung eines Individuums unter der Annahme begrenzter kognitiver Ressourcen.",
+      "merksatz": "Entscheiden mit **begrenzten kognitiven Ressourcen**."
     },
     {
       "id": "K7-satisfizierer",
       "begriff": "Satisfizierer",
-      "definition": "Annahme, dass Menschen, die Entscheidungen treffen, lediglich ein befriedigendes Ergebnis sichern, statt das optimale Ergebnis anzustreben."
+      "definition": "Annahme, dass Menschen, die Entscheidungen treffen, lediglich ein befriedigendes Ergebnis sichern, statt das optimale Ergebnis anzustreben.",
+      "merksatz": "Gibt sich mit einem **befriedigenden** statt dem **optimalen** Ergebnis zufrieden."
     },
     {
       "id": "K7-neurooekonomie",
       "begriff": "Neuroökonomie",
       "definition": "Interdisziplinäre Verknüpfung der Methoden der Neurowissenschaften mit inhaltlichen Fragestellungen der Wirtschaftswissenschaften.",
+      "merksatz": "**Neurowissenschaftliche Methoden** für **wirtschaftliche Fragen**.",
       "fett": [
         "Neurowissenschaften",
         "Wirtschaftswissenschaften"
@@ -368,6 +382,7 @@ VWL.lektion({
       "id": "K7-referenzpunkt",
       "begriff": "Referenzpunkt",
       "definition": "Ausgangspunkt, von dem aus ein Individuum eine Verbrauchsentscheidung trifft.",
+      "merksatz": "**Ausgangspunkt** einer **Verbrauchsentscheidung**.",
       "fett": [
         "Ausgangspunkt",
         "Verbrauchsentscheidung"
@@ -376,17 +391,20 @@ VWL.lektion({
     {
       "id": "K7-besitztumseffekt",
       "begriff": "Besitztumseffekt (Endowment-Effekt)",
-      "definition": "Der Wert eines Gutes wird durch den Besitzer höher bemessen als durch jemanden, der das Gut nicht in seinem Besitz hat."
+      "definition": "Der Wert eines Gutes wird durch den Besitzer höher bemessen als durch jemanden, der das Gut nicht in seinem Besitz hat.",
+      "merksatz": "Der **Besitzer** bewertet ein Gut **höher** als ein Nicht-Besitzer."
     },
     {
       "id": "K7-verlustaversion",
       "begriff": "Verlustaversion",
-      "definition": "Tendenz von Individuen, sich mehr auf das Vermeiden von Verlusten als auf das Erzielen von Gewinnen zu konzentrieren."
+      "definition": "Tendenz von Individuen, sich mehr auf das Vermeiden von Verlusten als auf das Erzielen von Gewinnen zu konzentrieren.",
+      "merksatz": "**Verluste vermeiden** zählt **mehr als Gewinne erzielen**."
     },
     {
       "id": "K7-framing",
       "begriff": "Framing",
       "definition": "Tendenz von Menschen, sich bei Entscheidungssituationen auf den Kontext zu verlassen, in dem die zur Auswahl stehenden Alternativen beschrieben werden.",
+      "merksatz": "Entscheidungen hängen davon ab, **wie die Alternativen beschrieben** werden.",
       "fett": [
         "auf den Kontext zu verlassen",
         "beschrieben werden"
@@ -396,6 +414,7 @@ VWL.lektion({
       "id": "K7-ultimatumspiel",
       "begriff": "Ultimatumspiel",
       "definition": "Verhaltenswissenschaftliches Experiment zur Erforschung von Altruismus und Egoismus von Individuen.",
+      "merksatz": "**Experiment** zu **Altruismus und Egoismus**.",
       "fett": [
         "Experiment",
         "Altruismus und Egoismus"
@@ -405,6 +424,7 @@ VWL.lektion({
       "id": "K7-ex-ante-ex-post-moral-hazard",
       "begriff": "Ex ante / ex post Moral Hazard",
       "definition": "Verhaltensänderungen vor einem Schadenseintritt bezeichnet man als ex ante Moral Hazard, entsprechende Änderungen nach dem Eintritt eines Schadens als ex post Moral Hazard.",
+      "merksatz": "**Ex ante**: Verhaltensänderung **vor** dem Schaden. **Ex post**: **nach** dem Schaden.",
       "fliesstext": true,
       "fett": [
         "vor einem Schadenseintritt",
