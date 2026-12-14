@@ -475,3 +475,12 @@ textarea.code{font:.82rem/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monosp
 @media (max-width:420px){.rweg li{grid-template-columns:1fr;gap:0}}
 .rweg .nw{white-space:nowrap;font-weight:inherit;color:inherit}
 .vertiefen{margin-top:4px}.vertiefen summary{font-weight:700;color:var(--blau);padding:6px 0}.vertiefen .modes{margin-top:8px}
+
+/* ---------- Geführtes Lernen ---------- */
+.stufe.fertig .sn{background:var(--gut);color:#fff}
+.stufe.jetzt .sn{box-shadow:0 0 0 4px var(--blau-zart)}
+.jetzttag{display:inline-block;vertical-align:middle;font:700 .78rem var(--text);background:var(--orange-zart);color:var(--orange);border-radius:999px;padding:2px 10px;margin-left:6px}
+.fortschritt{height:8px;border-radius:4px;background:var(--linie);overflow:hidden;margin:10px 0 6px}
+.fortschritt i{display:block;height:100%;background:var(--blau);border-radius:4px}
+.geschafft{background:var(--gut-zart);border:0;border-radius:var(--r-mittel);padding:14px 16px;display:flex;flex-direction:column;gap:10px;margin-bottom:12px;line-height:1.5}
+.zielinfo{font-size:.9rem;color:var(--leise);margin:0 0 8px}

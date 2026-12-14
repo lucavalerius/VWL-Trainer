@@ -107,7 +107,7 @@ function summaryView(){
   return topbar("Runde beendet",w?"weg":"examhome",w?"Lernweg":"Prüfungstraining")+`<div class="card"><span class="eyebrow">${T.spec&&T.spec.art==="sit"?"Situationen erkennen":T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen „Einfach erklären“":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"}</span>
   <div class="big" style="margin:8px 0">${T.done?pct(T.ok/T.done):"–"}</div><p>${T.ok} von ${T.done} Fragen richtig.</p>
   ${m.length?`<p class="small muted" style="margin-top:10px">Meiste Fehler: ${m.map(([t,n])=>esc(t)+" ("+n+")").join(", ")}</p>`:""}
-  <div class="row" style="margin-top:16px">${w?`<button class="btn primary" data-a="wnochmal">Noch eine Runde</button><button class="btn" data-a="go" data-v="weg">Zurück zum Lernweg</button>`:`<button class="btn primary" data-a="train" data-m="${T.mode}">Noch eine Runde</button><button class="btn" data-a="go" data-v="examhome">Zum Prüfungstraining</button>`}</div></div>`;
+  <div class="row" style="margin-top:16px">${w?`${T.spec.art==="sit"&&stufeFertig(T.spec.l,"a")?weiterKnopf():""}<button class="btn${T.spec.art==="sit"&&stufeFertig(T.spec.l,"a")?"":" primary"}" data-a="wnochmal">Noch eine Runde</button><button class="btn" data-a="go" data-v="weg">Zurück zum Lernweg</button>`:`<button class="btn primary" data-a="train" data-m="${T.mode}">Noch eine Runde</button><button class="btn" data-a="go" data-v="examhome">Zum Prüfungstraining</button>`}</div></div>`;
 }
 
 /* Probeklausur */

@@ -138,7 +138,7 @@ function cardsView(){
     const m=Object.keys(C.miss);
     return topbar("Karteikarten",C.from,C.from==="simple"?"Lektion":C.from==="weg"?"Lernweg":"Karteikarten")+`<div class="card"><span class="eyebrow">Runde beendet</span><div class="big" style="margin:8px 0">${C.done?pct(C.ok/C.done):"–"}</div><p>${C.ok} von ${C.done} Karten auf Anhieb gewusst.</p>
     ${m.length?`<p class="small muted" style="margin-top:10px">Noch unsicher: ${m.map(id=>esc(CARDS.find(c=>c.id===id).t)).join(", ")}</p>`:""}
-    <div class="row" style="margin-top:16px"><button class="btn primary" data-a="go" data-v="${C.from}">Fertig</button></div></div>`;
+    <div class="row" style="margin-top:16px">${C.gefuehrt?weiterKnopf():""}<button class="btn${C.gefuehrt?"":" primary"}" data-a="go" data-v="${C.from}">${C.gefuehrt?"Zum Lernweg":"Fertig"}</button></div></div>`;
   }
   const c=CARDS.find(x=>x.id===C.deck[C.i]), tot=C.deck.length;
   return `<div class="top"><button class="btn ghost sm" data-a="go" data-v="${C.from}">‹ Beenden</button><span class="ttl">Karte ${C.i+1} von ${tot} · ${C.ok} gewusst</span></div>

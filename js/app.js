@@ -14,6 +14,7 @@ function render(){
   else if(view==="weg")h=wegView();
   else if(view==="rechnen")h=rechnenView();
   else h=homeView();
+  if(view==="train"&&T&&!T.end)h=h.replace('<div class="card',zielBanner()+'<div class="card');
   $("#app").innerHTML=h;
   // Leiste unten: aktiven Bereich markieren; beim Lernen selbst ausblenden (Fokus)
   const tab={home:"home",settings:"home",cardshome:"cards",lesson:"cards",cards:"cards",examhome:"exam",train:"exam",exam:"exam",simplehome:"simple",simple:"simple",weg:"home",rechnen:"exam"}[view]||"home";
@@ -42,6 +43,10 @@ document.addEventListener("click",ev=>{
     case"rechnen":startRechnen(b.dataset.v||(view==="weg"?"weg":"examhome"));window.scrollTo(0,0);break;
     case"rnext":R.a=neueRechnung();R.ein="";R.fertig=false;R.ok=null;render();{const f=$("#rein");if(f)f.focus()}break;
     case"rzeigen":R.ein="";R.fertig=true;R.ok=false;R.n++;{const re=S.re||(S.re={}),z=re[R.a.typ]||(re[R.a.typ]={n:0,ok:0});z.n++;save()}render();break;
+    case"weiter":weiter();break;
+    case"ugelesen":wgOf(+b.dataset.l).u=true;save();weiter();break;
+    case"vskip":wgOf(+b.dataset.l).v=true;save();weiter();break;
+    case"vgelesen":S.rd[+b.dataset.l]=true;save();weiter();break;
     case"read":S.rd[curL]=!S.rd[curL];save();render();break;
     case"jump":ev.preventDefault();{const el=document.getElementById("s"+b.dataset.i);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}break;
     case"cards":startCards(b.dataset.m,+b.dataset.l);window.scrollTo(0,0);break;

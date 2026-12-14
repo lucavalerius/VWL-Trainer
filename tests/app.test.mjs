@@ -154,3 +154,34 @@ test("Rechenübung: richtige Lösung wird erkannt, Rechenweg erscheint", async (
   assert.deepEqual(fehler, []);
   await page.close();
 });
+
+test("Geführtes Lernen: von der Startseite durch alle Schritte von Lektion 1 bis zu Lektion 2", async () => {
+  const { page, fehler } = await neueSeite();
+  assert.match(await page.textContent(".heute"), /Lektion 1, Überblick lesen/);
+  await page.click('.heute [data-a="weiter"]');
+  // 1 Überblick
+  await page.click('[data-a="ugelesen"]');
+  // 2 Einfach erklärt
+  assert.equal(await page.locator(".simp").count() > 0, true, "Einfach erklärt sollte offen sein");
+  await page.click('[data-a="vgelesen"]');
+  // 3 die 10 wichtigsten Karten, alle gewusst
+  for (let i = 0; i < 30 && await page.locator(".flash").count(); i++) {
+    await page.click(".flash");
+    await page.click('[data-a="know"][data-k="1"]');
+  }
+  await page.click('[data-a="weiter"]');
+  // 4 Situationen erkennen: immer richtig antworten, bis das Ziel erreicht ist
+  for (let i = 0; i < 40 && !(await page.locator(".geschafft").count()); i++) {
+    const richtig = await page.evaluate(() => T.opts.findIndex(o => o.c));
+    await page.click(`[data-a="opt"][data-i="${richtig}"]`);
+    await page.click('[data-a="next"]');
+  }
+  assert.match(await page.textContent(".geschafft"), /Ziel erreicht/);
+  await page.click('.geschafft [data-a="weiter"]');
+  assert.match(await page.textContent("h1"), /Die unsichtbare Hand des Marktes/);
+  await page.click('[data-a="home"], .tab[data-tab="home"]');
+  assert.match(await page.textContent(".heute"), /Lektion 2, Überblick lesen/);
+  assert.match(await page.textContent(".heute"), /4 von 28 Schritten/);
+  assert.deepEqual(fehler, []);
+  await page.close();
+});
