@@ -15,7 +15,7 @@ function simpleView(){
   e.teile.forEach((t,i)=>{
     h+=`<section class="card simp" id="s${i}"><span class="eyebrow">Schritt ${i+1} von ${e.teile.length}</span><h2>${esc(t.t)}</h2>`+t.b.map(b=>{
       if(b[0]==="x")return `<p>${b[1]}</p>`;
-      if(b[0]==="d"){const cf=CARDS.find(c=>c.l===curL&&c.t===b[1]);return `<div class="dbox"><span class="dk">Definition laut Skript</span>${cf&&cf.f?fml(esc(b[1]),[cf.f]):""}<p class="dd">${cf&&cf.f?"":`<b>${esc(b[1])}:</b> `}${esc(DEF(curL,b[1]))}</p>${b[2]?`<p class="eg"><span>Einfach gesagt:</span> ${b[2]}</p>`:""}</div>`}
+      if(b[0]==="d"){const cf=CARDS.find(c=>c.l===curL&&c.t===b[1]);return `<div class="dbox"><span class="dk">Definition laut Skript</span>${cf&&cf.f?fml(esc(b[1]),[cf.f]):""}<p class="dd">${cf&&cf.f?"":`<b>${esc(b[1])}:</b> `}${esc(DEF(curL,b[1]))}</p>${cf&&cf.m?`<p class="eg"><span>Merksatz:</span> ${merkHtml(cf)}</p>`:""}${b[2]?`<p class="eg"><span>Einfach gesagt:</span> ${b[2]}</p>`:""}</div>`}
       if(b[0]==="svg")return figHtml(b[1]);
       if(b[0]==="f")return fml(b[1],b[2]);
       if(b[0]==="tab"){const tb=b[1];return `<div class="mtx"><table><thead><tr>${tb.kopf.map(k=>`<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>${tb.zeilen.map(r=>`<tr>${r.map((c,j)=>j?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join("")}</tr>`).join("")}</tbody></table>${tb.cap?`<p class="small muted" style="margin-top:4px">${esc(tb.cap)}</p>`:""}</div>`}
@@ -27,7 +27,7 @@ function simpleView(){
   ${e.check.map(c=>`<details class="term"><summary>${esc(c.f)}</summary><p>${esc(c.a)}</p></details>`).join("")}</div>
   <div class="card merke"><h3>Die wichtigsten Merksätze</h3><ul>${x.merke.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>
   <div class="card"><h2>Die Begriffe dieser Lektion</h2><p class="small muted" style="margin:4px 0 8px">Gleicher Wortlaut wie auf den Karteikarten.</p>
-  ${cs.map(c=>`<details class="term"><summary>${esc(c.t)}</summary>${c.f?fml(esc(c.t),[c.f]):""}<p>${esc(c.d)}</p></details>`).join("")}</div>
+  ${cs.map(c=>`<details class="term"><summary>${esc(c.t)}</summary>${c.f?fml(esc(c.t),[c.f]):""}<p>${merkHtml(c)}</p>${c.m?`<p class="small muted">Skript: ${esc(c.d)}</p>`:""}</details>`).join("")}</div>
   <div class="card"><div class="row"><button class="btn ${S.rd[curL]?"":"primary"}" data-a="read">${S.rd[curL]?"✓ Als gelesen markiert":"Als gelesen markieren"}</button>
   <button class="btn" data-a="cards" data-m="lesson" data-l="${curL}">Karteikarten dazu</button></div>
   <div class="row" style="margin-top:12px;justify-content:space-between">${curL>1?`<button class="lnk" data-a="simple" data-l="${curL-1}">‹ Lektion ${curL-1}</button>`:"<span></span>"}${curL<7?`<button class="lnk" data-a="simple" data-l="${curL+1}">Lektion ${curL+1} ›</button>`:""}</div></div>`;

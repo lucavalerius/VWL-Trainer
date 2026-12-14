@@ -77,3 +77,14 @@ test("der Service Worker kennt alle Dateien der App (sonst fehlen sie offline)",
   for (const s of skripte) assert.ok(liste.includes(s), `${s} fehlt in sw.js`);
   for (const f of liste) if (f !== "./") assert.ok(fs.existsSync(path.join(ROOT, f)), `${f} steht in sw.js, existiert aber nicht`);
 });
+
+test("Merksätze sind kurz und sauber fett markiert", () => {
+  for (const c of D.CARDS.filter(c => c.m !== undefined)) {
+    assert.equal(typeof c.m, "string", `${c.id}: Merksatz ist kein Text`);
+    assert.ok(c.m.trim().length > 0, `${c.id}: Merksatz ist leer`);
+    assert.equal((c.m.match(/\*\*/g) || []).length % 2, 0, `${c.id}: ** nicht paarweise`);
+    assert.ok(c.m.includes("**"), `${c.id}: kein Fachwort fett markiert`);
+    const ohne = c.m.replace(/\*\*/g, "");
+    assert.ok(ohne.length <= c.d.length + 10, `${c.id}: Merksatz ist länger als die Skript-Definition`);
+  }
+});

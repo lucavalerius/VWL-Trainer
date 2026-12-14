@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K1-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -27,7 +27,7 @@ VWL.lektion({
         "Mit Beobachtungsdaten gibt es zwei typische Probleme: <b>umgekehrte Kausalität</b> (macht Geld glücklich, oder werden Glückliche reicher?) und <b>ausgelassene Variablen</b> (ein gut bezahlter Beruf erklärt Vermögen und Zufriedenheit zugleich). <b>Laborexperimente</b> bieten Kontrolle und Wiederholbarkeit, gehen aber nur für Einzelne und Kleingruppen. Darum nutzen Volkswirte <b>natürliche Experimente</b>, etwa die deutsche Teilung 1949–1990.",
         "<b>Modelle</b> vereinfachen die Wirklichkeit durch Annahmen. Gefahr: Die Annahmen weichen zu stark von der Realität ab (Kritik nach der Finanzkrise 2008).",
         "<b>Positiv vs. normativ:</b> Positive Aussagen beschreiben, wie die Welt ist, und sind überprüfbar („Eine CO₂-Steuer belastet Pendler“). Normative Aussagen sagen, was sein sollte, und enthalten Werturteile („Deutschland sollte eine CO₂-Steuer einführen“). Als Wissenschaftler arbeiten Volkswirte meist positiv, als <b>Politikberater</b> (z. B. Sachverständigenrat mit Jahresgutachten) oft normativ.",
-        "<b>Als Manager</b> nutzen Volkswirte ihr Wissen etwa bei Uber (Kannibalisierungseffekt des Express Pool Service) oder in der Plattformökonomie. <b>Sie widersprechen sich</b>, weil sie über die Gültigkeit positiver Theorien uneins sind oder unterschiedliche normative Ansichten haben (Beispiel Industriepolitik)."
+        "<b>Als Manager</b> arbeiten Volkswirte in Unternehmen und in der Plattformökonomie. Beispiel Uber: Volkswirte konnten mit Experimenten ausschließen, dass der neue Express Pool Service andere Uber-Dienste kannibalisiert. <b>Sie widersprechen sich</b>, weil sie über die Gültigkeit positiver Theorien uneins sind oder unterschiedliche normative Ansichten haben (Beispiel Industriepolitik)."
       ]
     }
   ],
@@ -245,7 +245,7 @@ VWL.lektion({
           ],
           [
             "x",
-            "Als <b>Manager</b> arbeiten Volkswirte in Unternehmen, Beispiel Uber: Der neue Express Pool Service nahm anderen Diensten von Uber Kunden weg."
+            "Als <b>Manager</b> arbeiten Volkswirte in Unternehmen, Beispiel Uber: Vor dem Start des Express Pool Service prüften Volkswirte mit Experimenten, ob der neue Dienst anderen Uber-Diensten Kunden wegnimmt. Ergebnis: Das konnten sie ausschließen."
           ],
           [
             "d",
@@ -284,17 +284,20 @@ VWL.lektion({
     {
       "id": "K1-opportunitaetskosten",
       "begriff": "Opportunitätskosten",
-      "definition": "Etwas, das aufgegeben werden muss, um etwas anderes zu erlangen."
+      "definition": "Etwas, das aufgegeben werden muss, um etwas anderes zu erlangen.",
+      "merksatz": "Was du **aufgeben** musst, um etwas anderes zu **erlangen**."
     },
     {
       "id": "K1-produktionsfaktoren",
       "begriff": "Produktionsfaktoren",
-      "definition": "Ressourcen, die aus volkswirtschaftlicher Sicht für die Herstellung von Gütern benötigt werden."
+      "definition": "Ressourcen, die aus volkswirtschaftlicher Sicht für die Herstellung von Gütern benötigt werden.",
+      "merksatz": "**Ressourcen** für die **Herstellung von Gütern**: Boden, Arbeit, Kapital."
     },
     {
       "id": "K1-die-drei-grundfragen-jeder-gesellschaft",
       "begriff": "Die drei Grundfragen jeder Gesellschaft",
       "definition": "Welche Waren und Dienstleistungen sollen produziert werden? Wie viel von diesen Waren und Dienstleistungen soll produziert werden? Wer soll die produzierten Waren und Dienstleistungen erhalten?",
+      "merksatz": "**Was** wird produziert? **Wie viel** davon? **Wer** soll es erhalten?",
       "fliesstext": true,
       "fett": [
         "Welche Waren und Dienstleistungen",
@@ -305,17 +308,20 @@ VWL.lektion({
     {
       "id": "K1-markt",
       "begriff": "Markt",
-      "definition": "Ansammlung von Käufern und Verkäufern, die durch potenzielle oder tatsächliche Interaktionen den Preis einer Ware oder Dienstleistung bestimmen."
+      "definition": "Ansammlung von Käufern und Verkäufern, die durch potenzielle oder tatsächliche Interaktionen den Preis einer Ware oder Dienstleistung bestimmen.",
+      "merksatz": "**Käufer und Verkäufer**, deren **Interaktionen den Preis bestimmen**."
     },
     {
       "id": "K1-gueter",
       "begriff": "Güter",
-      "definition": "Oberbegriff für Waren (materielle Güter) und Dienstleistungen (immaterielle Güter)."
+      "definition": "Oberbegriff für Waren (materielle Güter) und Dienstleistungen (immaterielle Güter).",
+      "merksatz": "**Waren** (materiell) und **Dienstleistungen** (immateriell)."
     },
     {
       "id": "K1-wirtschaftlicher-kuchen",
       "begriff": "Wirtschaftlicher Kuchen",
       "definition": "Bild für die Summe der gesamten wirtschaftlichen Aktivitäten aller Personen einer Volkswirtschaft.",
+      "merksatz": "Bild für die **gesamte wirtschaftliche Aktivität** einer Volkswirtschaft.",
       "fett": [
         "Summe der gesamten wirtschaftlichen Aktivitäten",
         "Volkswirtschaft"
@@ -324,32 +330,38 @@ VWL.lektion({
     {
       "id": "K1-mikrooekonomie",
       "begriff": "Mikroökonomie",
-      "definition": "Fachgebiet der Volkswirtschaftslehre, das sich mit dem Entscheidungsverhalten einzelner Wirtschaftssubjekte und deren Interaktion auf Märkten befasst."
+      "definition": "Fachgebiet der Volkswirtschaftslehre, das sich mit dem Entscheidungsverhalten einzelner Wirtschaftssubjekte und deren Interaktion auf Märkten befasst.",
+      "merksatz": "**Einzelne Wirtschaftssubjekte**: ihre Entscheidungen und ihr **Zusammenspiel auf Märkten**."
     },
     {
       "id": "K1-makrooekonomie",
       "begriff": "Makroökonomie",
-      "definition": "Fachgebiet der Volkswirtschaftslehre, das sich mit gesamtwirtschaftlichen Variablen wie der Arbeitslosenquote, dem Zinsniveau oder der Preissteigerung befasst."
+      "definition": "Fachgebiet der Volkswirtschaftslehre, das sich mit gesamtwirtschaftlichen Variablen wie der Arbeitslosenquote, dem Zinsniveau oder der Preissteigerung befasst.",
+      "merksatz": "**Gesamtwirtschaftliche Variablen**: Arbeitslosenquote, Zinsniveau, Preissteigerung."
     },
     {
       "id": "K1-sparparadoxon",
       "begriff": "Sparparadoxon",
-      "definition": "Situation, in der die einzelwirtschaftliche Erhöhung der Sparneigung zu einer gesamtwirtschaftlichen Vermögensreduktion führt."
+      "definition": "Situation, in der die einzelwirtschaftliche Erhöhung der Sparneigung zu einer gesamtwirtschaftlichen Vermögensreduktion führt.",
+      "merksatz": "**Einzelne sparen mehr**, aber **gesamtwirtschaftlich sinkt das Vermögen**."
     },
     {
       "id": "K1-induktives-verfahren",
       "begriff": "Induktives Verfahren",
-      "definition": "Wissenschaftlicher Erkenntnisgewinn, indem von empirischen Einzelbeobachtungen auf das Allgemeine geschlossen wird."
+      "definition": "Wissenschaftlicher Erkenntnisgewinn, indem von empirischen Einzelbeobachtungen auf das Allgemeine geschlossen wird.",
+      "merksatz": "Von **Einzelbeobachtungen** aufs **Allgemeine** schließen."
     },
     {
       "id": "K1-deduktives-verfahren",
       "begriff": "Deduktives Verfahren",
-      "definition": "Wissenschaftlicher Erkenntnisgewinn, bei dem vom Allgemeinen auf das Besondere geschlussfolgert wird."
+      "definition": "Wissenschaftlicher Erkenntnisgewinn, bei dem vom Allgemeinen auf das Besondere geschlussfolgert wird.",
+      "merksatz": "Vom **Allgemeinen** aufs **Besondere** schließen."
     },
     {
       "id": "K1-falsifikation",
       "begriff": "Falsifikation",
       "definition": "Widerlegung einer wissenschaftlichen Theorie oder Hypothese durch ein Gegenbeispiel.",
+      "merksatz": "**Widerlegung** einer Theorie durch **ein Gegenbeispiel**.",
       "fett": [
         "Widerlegung",
         "Gegenbeispiel"
@@ -359,6 +371,7 @@ VWL.lektion({
       "id": "K1-ausgelassene-variable",
       "begriff": "Ausgelassene Variable",
       "definition": "Nicht beachteter Faktor, der statt der betrachteten Variablen die Untersuchungsergebnisse erklären kann.",
+      "merksatz": "**Übersehener Faktor**, der das Ergebnis **statt der untersuchten Variable** erklärt.",
       "fett": [
         "Nicht beachteter Faktor",
         "Untersuchungsergebnisse erklären"
@@ -368,6 +381,7 @@ VWL.lektion({
       "id": "K1-natuerliches-experiment",
       "begriff": "Natürliches Experiment",
       "definition": "Empirische Untersuchungsmethode, bei der die Untersuchungseinheiten aufgrund von natürlichen, nicht durch den Forscher kontrollierbaren Ereignissen in eine Experimental- und Kontrollgruppe eingeteilt werden.",
+      "merksatz": "**Natürliche Ereignisse**, nicht der Forscher, teilen in **Experimental- und Kontrollgruppe** ein.",
       "fett": [
         "natürlichen, nicht durch den Forscher kontrollierbaren Ereignissen",
         "Experimental- und Kontrollgruppe"
@@ -377,6 +391,7 @@ VWL.lektion({
       "id": "K1-laborexperiment",
       "begriff": "Laborexperiment",
       "definition": "Vom Menschen geschaffene Versuchsanordnung, bei der der Wissenschaftler gezielt Kontrolle ausübt und Einfluss nehmen kann.",
+      "merksatz": "**Künstliche Versuchsanordnung**, in der der Wissenschaftler **gezielt kontrolliert**.",
       "fett": [
         "Vom Menschen geschaffene Versuchsanordnung",
         "gezielt Kontrolle"
@@ -386,6 +401,7 @@ VWL.lektion({
       "id": "K1-modell",
       "begriff": "Modell",
       "definition": "Abbild der realen Welt, wobei Details, die für die Untersuchung einer speziellen Fragestellung irrelevant sind, mithilfe von Annahmen ausgeschlossen werden.",
+      "merksatz": "**Vereinfachtes Abbild** der Realität: Unwichtiges wird per **Annahmen** weggelassen.",
       "fliesstext": true,
       "fett": [
         "Abbild der realen Welt",
@@ -397,6 +413,7 @@ VWL.lektion({
       "id": "K1-positive-analysen",
       "begriff": "Positive Analysen",
       "definition": "Treffen überprüfbare Aussagen zur Beschreibung der Beziehung von Ursache und Wirkung.",
+      "merksatz": "**Überprüfbare** Aussagen über **Ursache und Wirkung**: Was ist?",
       "fett": [
         "überprüfbare Aussagen",
         "Ursache und Wirkung"
@@ -405,12 +422,14 @@ VWL.lektion({
     {
       "id": "K1-normative-analysen",
       "begriff": "Normative Analysen",
-      "definition": "Im Rahmen von normativen Analysen befasst man sich mit der Untersuchung der Frage: „Was sollte sein?“"
+      "definition": "Im Rahmen von normativen Analysen befasst man sich mit der Untersuchung der Frage: „Was sollte sein?“",
+      "merksatz": "**„Was sollte sein?“** Enthalten **Werturteile**."
     },
     {
       "id": "K1-kannibalisierungseffekt",
       "begriff": "Kannibalisierungseffekt",
       "definition": "Konkurrenz und (partielle) Substitution eines bereits bestehenden Produkts aufgrund der Vermarktung eines neuen Produkts desselben Anbieters.",
+      "merksatz": "Ein **neues Produkt** verdrängt teilweise ein **bestehendes desselben Anbieters**.",
       "fett": [
         "Substitution eines bereits bestehenden Produkts",
         "neuen Produkts desselben Anbieters"
@@ -420,6 +439,7 @@ VWL.lektion({
       "id": "K1-plattformoekonomie",
       "begriff": "Plattformökonomie",
       "definition": "Übergeordneter Begriff für internetbasierte Geschäftsmodelle, die Anbieter mit Interessenten oder Kunden auf einem digitalen Marktplatz zusammenbringen.",
+      "merksatz": "**Internetbasierte Geschäftsmodelle**, die Anbieter und Kunden auf einem **digitalen Marktplatz** zusammenbringen.",
       "fett": [
         "internetbasierte Geschäftsmodelle",
         "digitalen Marktplatz"
@@ -429,6 +449,7 @@ VWL.lektion({
       "id": "K1-boden",
       "begriff": "Boden",
       "definition": "Erdboden und alle natürlichen Ressourcen der Erde (Mineralvorkommen, Fischbestände, Nahrungsmittel, die das Land hervorbringt).",
+      "merksatz": "**Erdboden** und alle **natürlichen Ressourcen**.",
       "fliesstext": true,
       "fett": [
         "Erdboden",
@@ -439,6 +460,7 @@ VWL.lektion({
       "id": "K1-arbeit",
       "begriff": "Arbeit",
       "definition": "Körperliche und geistige Leistung von Menschen, die in die Produktion eingeht.",
+      "merksatz": "**Körperliche und geistige Leistung** von Menschen in der Produktion.",
       "fliesstext": true,
       "fett": [
         "Körperliche und geistige Leistung",
@@ -449,6 +471,7 @@ VWL.lektion({
       "id": "K1-kapital",
       "begriff": "Kapital",
       "definition": "Ausrüstung und Anlagen (Realkapital), die notwendig sind, um Waren und Dienstleistungen zu produzieren.",
+      "merksatz": "**Ausrüstung und Anlagen** (Realkapital), **nicht Geld**.",
       "fliesstext": true,
       "fett": [
         "Ausrüstung und Anlagen (Realkapital)",
@@ -515,7 +538,7 @@ VWL.lektion({
         "Die zusätzlichen Kosten für die Produktion einer weiteren Einheit"
       ],
       "richtig": 0,
-      "erklaerung": "Opportunitätskosten sind der Wert der besten Alternative, auf die man verzichtet. Sie entstehen, weil man sich im Regelfall zwischen Alternativen entscheiden muss.",
+      "erklaerung": "Opportunitätskosten sind das, was aufgegeben werden muss, um etwas anderes zu erlangen. Sie entstehen, weil man sich im Regelfall zwischen Alternativen entscheiden muss.",
       "afb": 1
     },
     {
@@ -979,7 +1002,7 @@ VWL.lektion({
         "Ein Unternehmen verzichtet bewusst auf Gewinn, um zusätzliche Marktanteile zu gewinnen"
       ],
       "richtig": 0,
-      "erklaerung": "Beispiel Uber: Der Express Pool Service verdrängte teilweise andere Dienstleistungen des Unternehmens.",
+      "erklaerung": "Ein neues Produkt nimmt einem bestehenden Produkt desselben Anbieters Kunden weg. Beispiel aus dem Skript: Uber ließ vor dem Start des Express Pool Service mit Experimenten prüfen, ob so ein Effekt auftritt. Ergebnis: Er konnte ausgeschlossen werden.",
       "afb": 1
     },
     {
@@ -1037,7 +1060,7 @@ VWL.lektion({
       "typ": "offen",
       "frage": "Erläutern Sie den Begriff Opportunitätskosten und geben Sie ein Beispiel.",
       "stichworte": [
-        "Verzicht auf die beste Alternative",
+        "aufgeben, um etwas anderes zu erlangen",
         "Ressourcen nur einmal verwendbar / knapp",
         "Entscheidung zwischen Alternativen",
         "Beispiel (z. B. Studium: entgangener Lohn, Freizeit)"
@@ -1241,7 +1264,7 @@ VWL.lektion({
         "Entscheidungen einer Gesellschaft und ihrer Mitglieder über knappe Ressourcen und deren Konsequenzen",
         "Teilbereiche Mikro- und Makroökonomie"
       ],
-      "musterantwort": "VWL: „Wissenschaft von der Bewirtschaftung der knappen gesellschaftlichen Ressourcen“, häufig auch „Wissenschaft von Märkten“. Sie befasst sich mit den Entscheidungen einer Gesellschaft und ihrer Mitglieder, wie mit knappen Ressourcen umzugehen ist, sowie mit den Konsequenzen dieser Entscheidungen. Teilbereiche: Mikro- und Makroökonomie.",
+      "musterantwort": "VWL: „Wissenschaft von der Bewirtschaftung der knappen gesellschaftlichen Ressourcen“, häufig auch „Wissenschaft von Märkten“. Sie befasst sich mit den Entscheidungen einer Gesellschaft und ihrer Mitglieder, wie mit knappen Ressourcen umzugehen ist, sowie mit den Konsequenzen dieser Entscheidungen. Teilbereiche: Mikro- und Makroökonomie. Die BWL (nicht im Skript) schaut dagegen auf das einzelne Unternehmen und seine Entscheidungen.",
       "afb": 2,
       "punkte": 4,
       "fett": [
