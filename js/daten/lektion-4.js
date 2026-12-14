@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K4-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -320,6 +320,7 @@ VWL.lektion({
       "id": "K4-produktionsfunktion",
       "begriff": "Produktionsfunktion",
       "definition": "Funktion, welche die maximale Produktionsmenge wiedergibt, die ein Unternehmen mit jeder angegebenen Kombination von Produktionsfaktoren herstellen kann.",
+      "merksatz": "**Maximale Produktionsmenge** für jede **Faktorkombination**.",
       "fett": [
         "maximale Produktionsmenge",
         "Kombination von Produktionsfaktoren"
@@ -328,12 +329,14 @@ VWL.lektion({
     {
       "id": "K4-isoquante",
       "begriff": "Isoquante",
-      "definition": "Grafische Darstellung aller möglichen Kombinationen der Produktionsfaktoren, mit denen die gleiche Menge an Output produziert werden kann."
+      "definition": "Grafische Darstellung aller möglichen Kombinationen der Produktionsfaktoren, mit denen die gleiche Menge an Output produziert werden kann.",
+      "merksatz": "Alle **Faktorkombinationen** mit **gleichem Output**."
     },
     {
       "id": "K4-grenzrate-der-technischen-substitution-grts",
       "begriff": "Grenzrate der technischen Substitution (GRTS)",
       "definition": "Betrag, um den bei gleichem Output die Menge des einen Produktionsfaktors verringert werden kann, wenn eine zusätzliche Einheit des anderen Produktionsfaktors eingesetzt wird.",
+      "merksatz": "Wie viel von **Faktor 1** man **einsparen** kann, wenn man **eine Einheit mehr von Faktor 2** einsetzt (gleicher Output).",
       "fett": [
         "bei gleichem Output",
         "verringert",
@@ -343,17 +346,20 @@ VWL.lektion({
     {
       "id": "K4-grenzertrag",
       "begriff": "Grenzertrag",
-      "definition": "Zusätzlich erzielter Output bei der Erhöhung eines Produktionsfaktors um eine zusätzliche Einheit („Grenzprodukt“ oder „Grenzertrag“)."
+      "definition": "Zusätzlich erzielter Output bei der Erhöhung eines Produktionsfaktors um eine zusätzliche Einheit („Grenzprodukt“ oder „Grenzertrag“).",
+      "merksatz": "**Zusätzlicher Output** durch **eine Einheit mehr** von **einem** Faktor."
     },
     {
       "id": "K4-skalenertrag",
       "begriff": "Skalenertrag",
-      "definition": "Rate, mit der sich der Output erhöht, wenn alle Produktionsfaktoren proportional erhöht werden."
+      "definition": "Rate, mit der sich der Output erhöht, wenn alle Produktionsfaktoren proportional erhöht werden.",
+      "merksatz": "Outputzuwachs, wenn **alle Faktoren proportional** erhöht werden."
     },
     {
       "id": "K4-abschreibung",
       "begriff": "Abschreibung",
       "definition": "Buchhalterisches Vorgehen, bei dem einmalige Anschaffungskosten einer Maschine als jährliche, über die Gesamtnutzungsdauer verteilte Kosten betrachtet werden.",
+      "merksatz": "**Anschaffungskosten** einer Maschine, **verteilt auf die Nutzungsdauer**.",
       "fett": [
         "einmalige Anschaffungskosten",
         "jährliche",
@@ -363,12 +369,14 @@ VWL.lektion({
     {
       "id": "K4-isokostengerade",
       "begriff": "Isokostengerade",
-      "definition": "Stellt alle möglichen Kombinationen der Produktionsfaktoren dar, die zu bestimmten Gesamtkosten gekauft werden können."
+      "definition": "Stellt alle möglichen Kombinationen der Produktionsfaktoren dar, die zu bestimmten Gesamtkosten gekauft werden können.",
+      "merksatz": "Alle **Faktorkombinationen** mit **gleichen Gesamtkosten**."
     },
     {
       "id": "K4-expansionspfad",
       "begriff": "Expansionspfad",
-      "definition": "Kurve, die durch die Tangentialpunkte der Isoquanten und Isokostengeraden eines Unternehmens verläuft."
+      "definition": "Kurve, die durch die Tangentialpunkte der Isoquanten und Isokostengeraden eines Unternehmens verläuft.",
+      "merksatz": "Verbindet die **Tangentialpunkte** von **Isoquanten und Isokostengeraden**."
     },
     {
       "id": "K4-durchschnittskosten",
@@ -387,17 +395,20 @@ VWL.lektion({
     {
       "id": "K4-grenzkosten",
       "begriff": "Grenzkosten",
-      "definition": "Aus der Produktion einer zusätzlichen Einheit des Outputs resultierender Anstieg der Kosten."
+      "definition": "Aus der Produktion einer zusätzlichen Einheit des Outputs resultierender Anstieg der Kosten.",
+      "merksatz": "**Kostenanstieg** durch **eine zusätzliche Einheit** Output."
     },
     {
       "id": "K4-groessenvorteile",
       "begriff": "Größenvorteile",
-      "definition": "Phänomen, dass die Kosten bei einer Erhöhung des Outputs um einen gewissen Faktor nur unterproportional ansteigen."
+      "definition": "Phänomen, dass die Kosten bei einer Erhöhung des Outputs um einen gewissen Faktor nur unterproportional ansteigen.",
+      "merksatz": "Output steigt, Kosten steigen nur **unterproportional**."
     },
     {
       "id": "K4-groessennachteile",
       "begriff": "Größennachteile",
       "definition": "Phänomen, dass die Kosten bei einer Erhöhung des Outputs um einen gewissen Faktor überproportional ansteigen.",
+      "merksatz": "Output steigt, Kosten steigen **überproportional**.",
       "fett": [
         "Erhöhung des Outputs",
         "überproportional ansteigen"
@@ -406,17 +417,20 @@ VWL.lektion({
     {
       "id": "K4-preisnehmer",
       "begriff": "Preisnehmer",
-      "definition": "Kann ein Anbieter auf einem Wettbewerbsmarkt den Marktpreis nicht beeinflussen, sondern nimmt ihn als gegeben hin und passt lediglich seine eigene Angebotsmenge daran an, so gilt er als Preisnehmer."
+      "definition": "Kann ein Anbieter auf einem Wettbewerbsmarkt den Marktpreis nicht beeinflussen, sondern nimmt ihn als gegeben hin und passt lediglich seine eigene Angebotsmenge daran an, so gilt er als Preisnehmer.",
+      "merksatz": "Nimmt den **Marktpreis als gegeben** hin und passt **nur die Menge** an."
     },
     {
       "id": "K4-grenzerloes",
       "begriff": "Grenzerlös",
-      "definition": "Veränderung des Gesamterlöses durch den Verkauf einer zusätzlichen Produkteinheit."
+      "definition": "Veränderung des Gesamterlöses durch den Verkauf einer zusätzlichen Produkteinheit.",
+      "merksatz": "**Erlösänderung** durch **eine zusätzlich verkaufte Einheit**."
     },
     {
       "id": "K4-marginalprinzip",
       "begriff": "Marginalprinzip",
       "definition": "Grundlegendes methodisches Prinzip des ökonomischen Verhaltens von Wirtschaftssubjekten, nach dem die zusätzlichen marginalen Erträge und Kosten infolge einer Verhaltensänderung entscheidungsrelevant sind.",
+      "merksatz": "Entscheidend sind die **zusätzlichen (marginalen) Erträge und Kosten**.",
       "fett": [
         "zusätzlichen marginalen Erträge und Kosten",
         "entscheidungsrelevant"
@@ -425,12 +439,14 @@ VWL.lektion({
     {
       "id": "K4-effiziente-produktionsmenge",
       "begriff": "Effiziente Produktionsmenge",
-      "definition": "Produktionsmenge, die zur Minimierung der Durchschnittskosten führt."
+      "definition": "Produktionsmenge, die zur Minimierung der Durchschnittskosten führt.",
+      "merksatz": "Menge mit den **niedrigsten Durchschnittskosten**."
     },
     {
       "id": "K4-square-cube-law",
       "begriff": "Square-Cube-Law",
       "definition": "Physikalische Gesetzmäßigkeit, derzufolge bei Vergrößerung eines Körpers dessen Oberfläche im Quadrat, sein Volumen aber kubisch wächst.",
+      "merksatz": "Wird ein Körper größer, wächst die **Oberfläche quadratisch**, das **Volumen kubisch**.",
       "fett": [
         "Oberfläche im Quadrat",
         "Volumen aber kubisch"

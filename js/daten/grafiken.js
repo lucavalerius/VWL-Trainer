@@ -149,22 +149,22 @@ const MTX={
   "duopol": {
     "kopf": [
       "",
-      "Regiobrunnen: 40 Tsd. Liter",
-      "Regiobrunnen: 30 Tsd. Liter"
+      "Regiobrunnen: 40 Mio. Liter",
+      "Regiobrunnen: 30 Mio. Liter"
     ],
     "zeilen": [
       [
-        "Bergsprudel: 40 Tsd. Liter",
+        "Bergsprudel: 40 Mio. Liter",
         "1.600 , 1.600",
         "2.000 , 1.500"
       ],
       [
-        "Bergsprudel: 30 Tsd. Liter",
+        "Bergsprudel: 30 Mio. Liter",
         "1.500 , 2.000",
         "1.800 , 1.800"
       ]
     ],
-    "cap": "Gefangenendilemma in der unternehmerischen Praxis aus dem Skript (Gewinn in Tsd. €; erste Zahl: Bergsprudel)"
+    "cap": "Gefangenendilemma in der unternehmerischen Praxis aus dem Skript (Gewinn in Tsd. €; erste Zahl: Bergsprudel). Das Skript schreibt hier „Tsd. Liter“, gemeint sind wie in Lektion 5 Mio. Liter."
   },
   "eintritt": {
     "kopf": [

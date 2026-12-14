@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K6-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -23,7 +23,7 @@ VWL.lektion({
       "p": [
         "Eine <b>dominante Strategie</b> ist immer die beste, egal was der andere tut. Im Werbespiel werben beide (Gleichgewicht in dominanten Strategien). Steigt A's Auszahlung bei (keine, keine) auf 20, hat A keine dominante Strategie mehr, B aber weiterhin. A wählt dann die beste Antwort auf B's Werbung.",
         "Das <b>Nash-Gleichgewicht</b> ist allgemeiner: Jeder wählt die beste Antwort auf das Verhalten der anderen, und keiner will einseitig abweichen. Das Gleichgewicht in dominanten Strategien ist ein Sonderfall. Es kann mehrere Nash-Gleichgewichte geben (Produktwahlspiel: (knusprig, süß) und (süß, knusprig)) oder keines.",
-        "<b>Gefangenendilemma:</b> Gestehen ist für jeden dominant, also gestehen beide (je 5 Jahre), obwohl gemeinsames Leugnen besser wäre (je 2 Jahre). Individuelle und kollektive Rationalität fallen auseinander, weil keine verbindliche Absprache möglich ist. Beispiele: das Wettrüsten im Kalten Krieg (Gleichgewicht des Schreckens) und das Duopol, in dem beide 40 statt 30 Tsd. Liter fördern."
+        "<b>Gefangenendilemma:</b> Gestehen ist für jeden dominant, also gestehen beide (je 5 Jahre), obwohl gemeinsames Leugnen besser wäre (je 2 Jahre). Individuelle und kollektive Rationalität fallen auseinander, weil keine verbindliche Absprache möglich ist. Beispiele: das Wettrüsten im Kalten Krieg (Gleichgewicht des Schreckens) und das Duopol, in dem beide 40 statt 30 Mio. Liter fördern."
       ]
     },
     {
@@ -276,29 +276,29 @@ VWL.lektion({
           ],
           [
             "x",
-            "Auch im Duopol aus Lektion 5: Beide fördern 40 statt 30 Tsd. Liter und verdienen 1.600 statt 1.800 Tsd. €."
+            "Auch im Duopol aus Lektion 5: Beide fördern 40 statt 30 Mio. Liter und verdienen 1.600 statt 1.800 Tsd. €."
           ],
           [
             "tab",
             {
               "kopf": [
                 "",
-                "Regiobrunnen: 40 Tsd. Liter",
-                "Regiobrunnen: 30 Tsd. Liter"
+                "Regiobrunnen: 40 Mio. Liter",
+                "Regiobrunnen: 30 Mio. Liter"
               ],
               "zeilen": [
                 [
-                  "Bergsprudel: 40 Tsd. Liter",
+                  "Bergsprudel: 40 Mio. Liter",
                   "1.600 , 1.600",
                   "2.000 , 1.500"
                 ],
                 [
-                  "Bergsprudel: 30 Tsd. Liter",
+                  "Bergsprudel: 30 Mio. Liter",
                   "1.500 , 2.000",
                   "1.800 , 1.800"
                 ]
               ],
-              "cap": "Gefangenendilemma in der unternehmerischen Praxis aus dem Skript (Gewinn in Tsd. €; erste Zahl: Bergsprudel)"
+              "cap": "Gefangenendilemma in der unternehmerischen Praxis aus dem Skript (Gewinn in Tsd. €; erste Zahl: Bergsprudel). Das Skript schreibt hier „Tsd. Liter“, gemeint sind wie in Lektion 5 Mio. Liter."
             }
           ]
         ],
@@ -409,6 +409,7 @@ VWL.lektion({
       "id": "K6-spiel",
       "begriff": "Spiel",
       "definition": "Situation, in der Akteure strategische Entscheidungen treffen, die die Handlungen und Reaktionen anderer Akteure mit einbeziehen.",
+      "merksatz": "**Strategische Entscheidungen**, die die **Reaktionen anderer** einbeziehen.",
       "fett": [
         "strategische Entscheidungen",
         "Reaktionen anderer Akteure"
@@ -442,12 +443,14 @@ VWL.lektion({
     {
       "id": "K6-gemeinsames-wissen",
       "begriff": "Gemeinsames Wissen",
-      "definition": "Spieltheoretisches Konzept, wonach das Wissen der Spieler nicht allein in der reinen Kenntnis eines Sachverhalts oder Ereignisses, sondern auch aus Kenntnissen der einzelnen Spieler über ihr Wissen untereinander besteht."
+      "definition": "Spieltheoretisches Konzept, wonach das Wissen der Spieler nicht allein in der reinen Kenntnis eines Sachverhalts oder Ereignisses, sondern auch aus Kenntnissen der einzelnen Spieler über ihr Wissen untereinander besteht.",
+      "merksatz": "Spieler kennen einen Sachverhalt **und wissen, dass die anderen ihn auch kennen**."
     },
     {
       "id": "K6-simultanes-spiel",
       "begriff": "Simultanes Spiel",
       "definition": "Entscheidungssituation, bei welcher keiner der Akteure die konkrete Entscheidung des anderen vorab kennt.",
+      "merksatz": "**Keiner kennt** die Entscheidung des anderen **vorab**.",
       "fett": [
         "keiner der Akteure",
         "vorab kennt"
@@ -456,12 +459,14 @@ VWL.lektion({
     {
       "id": "K6-sequenzielles-spiel",
       "begriff": "Sequenzielles Spiel",
-      "definition": "Entscheidungssituation, bei der die Akteure nacheinander handeln, also die Entscheidungen mancher Spieler schon bekannt sind."
+      "definition": "Entscheidungssituation, bei der die Akteure nacheinander handeln, also die Entscheidungen mancher Spieler schon bekannt sind.",
+      "merksatz": "Man handelt **nacheinander**: Frühere Entscheidungen sind **bekannt**."
     },
     {
       "id": "K6-auszahlungsmatrix",
       "begriff": "Auszahlungsmatrix",
       "definition": "Tabelle, die die Auszahlung eines jeden einzelnen Akteurs für verschiedene Entscheidungsmöglichkeiten der Akteure anzeigt.",
+      "merksatz": "**Tabelle** mit den **Auszahlungen** für jede **Entscheidungskombination**.",
       "fett": [
         "Tabelle",
         "Auszahlung eines jeden einzelnen Akteurs"
@@ -475,22 +480,26 @@ VWL.lektion({
     {
       "id": "K6-gleichgewicht-in-dominanten-strategien",
       "begriff": "Gleichgewicht in dominanten Strategien",
-      "definition": "Ergebnis eines Spiels, bei dem alle Akteure für sich die bestmögliche Strategie wählen, unabhängig von der Strategie der Konkurrenten."
+      "definition": "Ergebnis eines Spiels, bei dem alle Akteure für sich die bestmögliche Strategie wählen, unabhängig von der Strategie der Konkurrenten.",
+      "merksatz": "**Alle** wählen ihre beste Strategie, **egal was die anderen tun**."
     },
     {
       "id": "K6-nash-gleichgewicht",
       "begriff": "Nash-Gleichgewicht",
-      "definition": "Gleichgewicht, bei dem alle Akteure optimal handeln unter Berücksichtigung des Handelns der Konkurrenten."
+      "definition": "Gleichgewicht, bei dem alle Akteure optimal handeln unter Berücksichtigung des Handelns der Konkurrenten.",
+      "merksatz": "Jeder handelt **optimal, gegeben das Handeln der anderen**."
     },
     {
       "id": "K6-gefangenendilemma",
       "begriff": "Gefangenendilemma",
-      "definition": "Anschauliches Beispiel eines Spiels, das verdeutlicht, weshalb Kooperation zwischen den Akteuren selbst dann schwerfällt, wenn sie für alle Seiten Vorteile brächte."
+      "definition": "Anschauliches Beispiel eines Spiels, das verdeutlicht, weshalb Kooperation zwischen den Akteuren selbst dann schwerfällt, wenn sie für alle Seiten Vorteile brächte.",
+      "merksatz": "Zeigt, warum **Kooperation scheitert**, obwohl sie **allen nützen** würde."
     },
     {
       "id": "K6-extensivform",
       "begriff": "Extensivform",
       "definition": "Darstellung möglicher Handlungen in einem Spiel in Form eines Entscheidungsbaums.",
+      "merksatz": "Spiel als **Entscheidungsbaum**.",
       "fett": [
         "Entscheidungsbaums"
       ]
@@ -498,12 +507,14 @@ VWL.lektion({
     {
       "id": "K6-rueckwaertsinduktion",
       "begriff": "Rückwärtsinduktion",
-      "definition": "Methode zur Ermittlung des Nash-Gleichgewichts in sequenziellen Spielen."
+      "definition": "Methode zur Ermittlung des Nash-Gleichgewichts in sequenziellen Spielen.",
+      "merksatz": "Methode, um das **Nash-Gleichgewicht in sequenziellen Spielen** zu finden."
     },
     {
       "id": "K6-vorteil-des-ersten-zugs",
       "begriff": "Vorteil des ersten Zugs",
-      "definition": "Häufig anzutreffender Vorteil des Akteurs, der in einem sequenziellen Spiel zuerst handeln darf."
+      "definition": "Häufig anzutreffender Vorteil des Akteurs, der in einem sequenziellen Spiel zuerst handeln darf.",
+      "merksatz": "**Wer zuerst zieht**, ist im sequenziellen Spiel oft **im Vorteil**."
     },
     {
       "id": "K6-leere-drohung",
@@ -521,6 +532,7 @@ VWL.lektion({
       "id": "K6-gleichgewicht-des-schreckens",
       "begriff": "Gleichgewicht des Schreckens",
       "definition": "Im Kalten Krieg geprägter Begriff für den Zustand des atomaren Rüstungswettlaufs zwischen den USA und der Sowjetunion.",
+      "merksatz": "**Atomares Wettrüsten** zwischen **USA und Sowjetunion** im Kalten Krieg.",
       "fett": [
         "Kalten Krieg",
         "atomaren Rüstungswettlaufs"
@@ -847,10 +859,10 @@ VWL.lektion({
       "typ": "mc",
       "frage": "Duopol-Gefangenendilemma (Gewinn in Tsd. €): (40, 40) = 1.600, 1.600; (40 für A, 30 für B) = 2.000, 1.500; (30, 40) = 1.500, 2.000; (30, 30) = 1.800, 1.800. Wofür entscheiden sich beide?",
       "optionen": [
-        "Beide fördern 40 Tsd. Liter, jeder erzielt 1.600 Tsd. €",
-        "Beide fördern 30 Tsd. Liter, jeder erzielt 1.800 Tsd. €",
-        "A fördert 40, B 30 Tsd. Liter (2.000 und 1.500 Tsd. €)",
-        "A fördert 30, B 40 Tsd. Liter (1.500 und 2.000 Tsd. €)"
+        "Beide fördern 40 Mio. Liter, jeder erzielt 1.600 Tsd. €",
+        "Beide fördern 30 Mio. Liter, jeder erzielt 1.800 Tsd. €",
+        "A fördert 40, B 30 Mio. Liter (2.000 und 1.500 Tsd. €)",
+        "A fördert 30, B 40 Mio. Liter (1.500 und 2.000 Tsd. €)"
       ],
       "richtig": 0,
       "erklaerung": "40 ist dominante Strategie. Das kooperative Ergebnis (30, 30) mit je 1.800 wäre besser, ist aber nicht stabil, da jeder durch einseitiges Abweichen auf 2.000 käme.",
@@ -1348,7 +1360,7 @@ VWL.lektion({
         "Vorteile brächte"
       ],
       "erkl": "Für jeden ist Gestehen dominant, also gestehen beide und bekommen je 5 Jahre, obwohl gemeinsames Leugnen (je 2 Jahre) besser wäre. Sie können sich nicht verbindlich absprechen. Individuelle und kollektive Rationalität fallen auseinander.",
-      "bsp": "Weitere Skript-Beispiele: Gleichgewicht des Schreckens (Wettrüsten USA/Sowjetunion) und das Trinkwasser-Duopol (beide fördern 40 statt 30 Tsd. Liter).",
+      "bsp": "Weitere Skript-Beispiele: Gleichgewicht des Schreckens (Wettrüsten USA/Sowjetunion) und das Trinkwasser-Duopol (beide fördern 40 statt 30 Mio. Liter).",
       "eigen": "",
       "g": "m:gefangen",
       "cid": "K6-gefangenendilemma"

@@ -2,7 +2,7 @@
    Alle Inhalte dieser Lektion an einem Ort:
    - titel, worum, kapitel, merke: Überblick zur Lektion
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
-   - karten: Karteikarten (Begriff + Definition laut Skript; "fett" = Schlüsselwörter)
+   - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K5-")
    - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
@@ -23,7 +23,7 @@ VWL.lektion({
     {
       "t": "5.2 Monopolistische Konkurrenz",
       "p": [
-        "Viele Anbieter, <b>differenzierte</b> Produkte (ähnlich, aber nicht gleich) und freier Markteintritt. Jeder Anbieter hat eine fallende, aber flachere Nachfragekurve und maximiert wie ein Monopolist (Grenzerlös = Grenzkosten).",
+        "Viele Anbieter, <b>differenzierte</b> Produkte (ähnlich, aber nicht gleich) und freier Markteintritt. Jeder Anbieter hat eine fallende Nachfragekurve und maximiert wie ein Monopolist (Grenzerlös = Grenzkosten).",
         "Kurzfristig sind Gewinne möglich. Sie locken aber Konkurrenten an, die Nachfragekurve des Einzelnen wandert nach links, bis der <b>Gewinn null</b> ist. Langfristig gilt: Preis = Durchschnittskosten (wie im Wettbewerb), aber Preis > Grenzkosten (wie im Monopol). Die effiziente Produktionsmenge wird nicht erreicht."
       ]
     },
@@ -251,22 +251,26 @@ VWL.lektion({
     {
       "id": "K5-unvollstaendiger-wettbewerb",
       "begriff": "Unvollständiger Wettbewerb (unvollständige Konkurrenz)",
-      "definition": "Marktform, auf der einzelne Unternehmen ihr Produkt von den Produkten der Konkurrenz abheben und somit Einfluss auf den Angebotspreis nehmen können."
+      "definition": "Marktform, auf der einzelne Unternehmen ihr Produkt von den Produkten der Konkurrenz abheben und somit Einfluss auf den Angebotspreis nehmen können.",
+      "merksatz": "Unternehmen **heben ihr Produkt ab** und können so den **Preis beeinflussen**."
     },
     {
       "id": "K5-monopol",
       "begriff": "Monopol",
-      "definition": "Marktsituation, in der nur ein einziges Unternehmen als Anbieter eines Gutes auftritt."
+      "definition": "Marktsituation, in der nur ein einziges Unternehmen als Anbieter eines Gutes auftritt.",
+      "merksatz": "**Nur ein einziger Anbieter**."
     },
     {
       "id": "K5-markteintrittsbarriere",
       "begriff": "Markteintrittsbarriere",
-      "definition": "Verhinderungsgrund, weshalb ein Unternehmen nicht in einen Markt eintritt oder eintreten kann."
+      "definition": "Verhinderungsgrund, weshalb ein Unternehmen nicht in einen Markt eintritt oder eintreten kann.",
+      "merksatz": "**Grund**, warum ein Unternehmen **nicht in einen Markt eintreten** kann."
     },
     {
       "id": "K5-patent",
       "begriff": "Patent",
       "definition": "Staatlich garantiertes Recht, über einen definierten Zeitraum ein neuartiges Produkt allein herstellen und verkaufen zu dürfen.",
+      "merksatz": "**Staatliches Recht**, ein neues Produkt **eine Zeit lang allein** herzustellen und zu verkaufen.",
       "fett": [
         "Staatlich garantiertes Recht",
         "definierten Zeitraum",
@@ -276,12 +280,14 @@ VWL.lektion({
     {
       "id": "K5-natuerliches-monopol",
       "begriff": "Natürliches Monopol",
-      "definition": "Entsteht, wenn ein einzelnes Unternehmen ein Gut unabhängig von der Ausbringungsmenge stets günstiger bereitstellen kann als zwei oder mehr Unternehmen."
+      "definition": "Entsteht, wenn ein einzelnes Unternehmen ein Gut unabhängig von der Ausbringungsmenge stets günstiger bereitstellen kann als zwei oder mehr Unternehmen.",
+      "merksatz": "**Ein Anbieter** ist **immer günstiger** als mehrere."
     },
     {
       "id": "K5-unternehmenskonzentration",
       "begriff": "Unternehmenskonzentration",
       "definition": "Bezeichnet sowohl den Zustand mit wenigen Unternehmen auf einem Markt als auch den Prozess der Verringerung der Anzahl der Marktteilnehmer.",
+      "merksatz": "**Wenige Unternehmen** am Markt (Zustand) oder **ihre Zahl sinkt** (Prozess).",
       "fett": [
         "Zustand mit wenigen Unternehmen",
         "Prozess der Verringerung"
@@ -291,6 +297,7 @@ VWL.lektion({
       "id": "K5-bundeskartellamt",
       "begriff": "Bundeskartellamt",
       "definition": "Deutsche Wettbewerbsbehörde, deren Aufgabe der Schutz des Wettbewerbs ist und die u. a. auch für die Zusammenschlusskontrolle zuständig ist.",
+      "merksatz": "**Wettbewerbsbehörde**: **Schutz des Wettbewerbs**, u. a. **Zusammenschlusskontrolle**.",
       "fett": [
         "Deutsche Wettbewerbsbehörde",
         "Schutz des Wettbewerbs",
@@ -300,12 +307,14 @@ VWL.lektion({
     {
       "id": "K5-monopolrente",
       "begriff": "Monopolrente",
-      "definition": "Zusätzlicher Gewinn, den ein Monopolist im Vergleich zu einem Wettbewerbsmarkt mit vollständiger Konkurrenz erzielt, weil er einen Preis über den Grenzkosten festlegen kann."
+      "definition": "Zusätzlicher Gewinn, den ein Monopolist im Vergleich zu einem Wettbewerbsmarkt mit vollständiger Konkurrenz erzielt, weil er einen Preis über den Grenzkosten festlegen kann.",
+      "merksatz": "**Zusatzgewinn**, weil der Monopolist einen **Preis über den Grenzkosten** setzt."
     },
     {
       "id": "K5-bundesnetzagentur",
       "begriff": "Bundesnetzagentur",
       "definition": "Obere deutsche Bundesbehörde mit der Aufgabe der Förderung und Aufrechterhaltung des Wettbewerbs auf den fünf Netzmärkten Elektrizität, Gas, Telekommunikation, Post und Eisenbahnverkehr.",
+      "merksatz": "Behörde für **Wettbewerb auf den fünf Netzmärkten**: Strom, Gas, Telekommunikation, Post, Bahn.",
       "fett": [
         "Wettbewerbs auf den fünf Netzmärkten",
         "Elektrizität, Gas, Telekommunikation, Post und Eisenbahnverkehr"
@@ -314,32 +323,38 @@ VWL.lektion({
     {
       "id": "K5-monopolistische-konkurrenz",
       "begriff": "Monopolistische Konkurrenz",
-      "definition": "Marktform mit freiem Markteintritt und einer Vielzahl an Anbietern, die ähnliche, aber keine gleichen Güter anbieten."
+      "definition": "Marktform mit freiem Markteintritt und einer Vielzahl an Anbietern, die ähnliche, aber keine gleichen Güter anbieten.",
+      "merksatz": "**Viele Anbieter**, **ähnliche, aber nicht gleiche** Güter, **freier Markteintritt**."
     },
     {
       "id": "K5-oligopol",
       "begriff": "Oligopol",
-      "definition": "Wettbewerb einiger weniger, also eine Marktstruktur, in der nur wenige Anbieter ähnliche oder identische Güter anbieten und den Markt dominieren."
+      "definition": "Wettbewerb einiger weniger, also eine Marktstruktur, in der nur wenige Anbieter ähnliche oder identische Güter anbieten und den Markt dominieren.",
+      "merksatz": "**Wenige Anbieter** dominieren den Markt."
     },
     {
       "id": "K5-duopol",
       "begriff": "Duopol",
-      "definition": "Sonderform der oligopolistischen Marktform mit genau zwei beherrschenden Anbietern."
+      "definition": "Sonderform der oligopolistischen Marktform mit genau zwei beherrschenden Anbietern.",
+      "merksatz": "**Oligopol** mit **genau zwei** beherrschenden Anbietern."
     },
     {
       "id": "K5-kollusion",
       "begriff": "Kollusion",
-      "definition": "Findet eine Absprache von Unternehmen über Produktionsmengen und Preise statt, spricht man von einer Kollusion."
+      "definition": "Findet eine Absprache von Unternehmen über Produktionsmengen und Preise statt, spricht man von einer Kollusion.",
+      "merksatz": "**Absprache** über **Mengen und Preise**."
     },
     {
       "id": "K5-kartell",
       "begriff": "Kartell",
-      "definition": "Gruppe von Unternehmen, die einvernehmlich (per Kollusion) agieren."
+      "definition": "Gruppe von Unternehmen, die einvernehmlich (per Kollusion) agieren.",
+      "merksatz": "**Unternehmensgruppe**, die sich **abspricht** (Kollusion)."
     },
     {
       "id": "K5-spieltheorie",
       "begriff": "Spieltheorie",
       "definition": "Dient der Modellierung von Entscheidungssituationen, in denen mehrere Beteiligte miteinander interagieren.",
+      "merksatz": "Modelliert Entscheidungen, bei denen **mehrere Beteiligte interagieren**.",
       "fett": [
         "Modellierung von Entscheidungssituationen",
         "miteinander interagieren"
@@ -349,6 +364,7 @@ VWL.lektion({
       "id": "K5-postgesetz-postg",
       "begriff": "Postgesetz (PostG)",
       "definition": "Rechtlicher Rahmen, der bis heute die Erbringung von Postdienstleistungen in Deutschland gesetzlich regelt.",
+      "merksatz": "**Gesetz**, das die **Postdienstleistungen** in Deutschland regelt.",
       "fett": [
         "Rechtlicher Rahmen",
         "Postdienstleistungen"
