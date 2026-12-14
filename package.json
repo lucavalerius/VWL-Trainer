@@ -1,0 +1,13 @@
+{
+  "name": "vwl-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lerntrainer für Managerial Economics (VWL) als installierbare Web-App",
+  "scripts": {
+    "start": "node werkzeuge/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
