@@ -26,6 +26,9 @@ const nextPkAny=()=>{for(const x of LEKTIONEN){const p=nextPk(x.l);if(p)return p
 const newToday=()=>S.nd&&S.nd.day===today()?S.nd.n:0;
 const cardFett=id=>(KFETT[id]&&KFETT[id].f.length?KFETT[id].f:FETT2[id])||[];
 const defHtml=c=>boldMuster({musterantwort:c.d,fett:cardFett(c.id)});
+// Merksatz: gekürzte Definition, **…** wird fett. Ohne Merksatz bleibt es beim Skript-Wortlaut.
+const merkHtml=c=>c.m?esc(c.m).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>"):defHtml(c);
+const wortlaut=c=>c.m?`<details class="wortlaut"><summary>Skript-Wortlaut zeigen</summary><p>${defHtml(c)}</p></details>`:"";
 function maskTerm(h,t){
   const vs=[t,t.replace(/\s*\(.*?\)/g,"")].concat(t.split("/")).map(v=>v.trim()).filter(v=>v.length>3).sort((a,b)=>b.length-a.length);
   vs.forEach(v=>{h=h.split(esc(v)).join("___")});return h;

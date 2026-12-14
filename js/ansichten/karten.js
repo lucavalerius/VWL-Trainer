@@ -46,7 +46,7 @@ function pkView(){
   <div class="stepw"><div class="stepb">${[1,2,3].map(n=>`<span class="${n<=stg?"on":""}"></span>`).join("")}</div><span class="eyebrow">${STEPN[s.k]}</span></div>`;
   if(s.k==="view"){
     const kx=KFETT[c.id];
-    h+=`<div class="card pview"><span class="kterm">${esc(c.t)}</span>${c.f?fml(esc(c.t),[c.f]):""}<p class="dfb">${defHtml(c)}</p>
+    h+=`<div class="card pview"><span class="kterm">${esc(c.t)}</span>${c.f?fml(esc(c.t),[c.f]):""}<p class="dfb">${merkHtml(c)}</p>${wortlaut(c)}
     ${kx&&kx.eigen?`<div class="alltag"><span class="eyebrow">Alltagsbeispiel</span><p>${esc(kx.eigen)}</p></div>`:kx&&kx.bsp?`<div class="alltag"><span class="eyebrow">Beispiel aus dem Skript</span><p>${esc(kx.bsp)}</p></div>`:""}
     ${c.x?`<span class="small muted">Aus dem Fließtext des Skripts (nicht am Rand).</span>`:""}</div>
     <p class="small muted">Lies die Definition in Ruhe und präge dir vor allem die fett markierten Wörter ein.</p>
@@ -66,7 +66,7 @@ function pkView(){
     const r=fsOf(c.id).r||0;
     h+=`<button class="flash ${C.flip?"flipped":""}" data-a="flip" aria-label="Karte umdrehen">
     <span class="face front"><span class="eyebrow">Lektion ${c.l} · Definition</span><span class="ft">„${esc(c.t)}“</span><span class="small muted">Erst selbst aufsagen, dann tippen oder Leertaste</span></span>
-    <span class="face back"><span class="eyebrow">${esc(c.t)}</span>${c.f?fml(esc(c.t),[c.f]):""}<span class="bt dfb">${defHtml(c)}</span></span></button>
+    <span class="face back"><span class="eyebrow">${esc(c.t)}</span>${c.f?fml(esc(c.t),[c.f]):""}<span class="bt dfb">${merkHtml(c)}</span></span></button>${C.flip?wortlaut(c):""}
     <p class="small muted" style="text-align:center">${r>=1?"Einmal gewusst: noch 1-mal, dann sitzt die Karte für dieses Paket.":"Ziel: 2-mal hintereinander gewusst."}</p>
     ${C.flip?`<div class="row rate"><button class="btn no" data-a="pknow" data-k="0">Nicht gewusst <span class="kbd">1</span></button><button class="btn yes" data-a="pknow" data-k="1">Gewusst <span class="kbd">2</span></button></div>`:`<div class="row rate"><button class="btn primary" data-a="flip">Definition zeigen <span class="kbd">Leertaste</span></button></div>`}`;
   }
@@ -116,7 +116,7 @@ function lessonView(){
   x.kapitel.forEach((k,i)=>{h+=`<details class="card kap" ${i===0?"open":""}><summary><h2>${esc(k.t)}</h2></summary><div class="kb">${k.p.map(p=>`<p>${p}</p>`).join("")}</div></details>`});
   h+=`<div class="card merke"><h3>Merke</h3><ul>${x.merke.map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div>
   <div class="card"><h2>Begriffe dieser Lektion</h2><p class="small muted" style="margin:4px 0 8px">Erst selbst überlegen, dann aufklappen.</p>
-  ${cs.map(c=>`<details class="term"><summary>${esc(c.t)}</summary>${c.f?fml(esc(c.t),[c.f]):""}<p>${esc(c.d)}</p></details>`).join("")}</div>
+  ${cs.map(c=>`<details class="term"><summary>${esc(c.t)}</summary>${c.f?fml(esc(c.t),[c.f]):""}<p>${merkHtml(c)}</p>${c.m?`<p class="small muted">Skript: ${esc(c.d)}</p>`:""}</details>`).join("")}</div>
   <div class="row"><button class="btn primary" data-a="cards" data-m="lesson" data-l="${x.l}">Karten dieser Lektion lernen</button>
   <span class="small muted">${curL>1?`<button class="lnk" data-a="lesson" data-l="${curL-1}">‹ Lektion ${curL-1}</button>`:""}${curL<7?` <button class="lnk" data-a="lesson" data-l="${curL+1}">Lektion ${curL+1} ›</button>`:""}</span></div>`;
   return h;
@@ -145,8 +145,9 @@ function cardsView(){
   <div class="prog"><i style="width:${C.i/tot*100}%"></i></div>
   <button class="flash ${C.flip?"flipped":""}" data-a="flip" aria-label="Karte umdrehen">
     <span class="face front"><span class="eyebrow">Lektion ${c.l} · Definition</span><span class="ft">„${esc(c.t)}“</span><span class="small muted">Tippen oder Leertaste zum Umdrehen</span></span>
-    <span class="face back"><span class="eyebrow">${esc(c.t)}</span>${c.f?fml(esc(c.t),[c.f]):""}<span class="bt">${esc(c.d)}</span>${c.x?`<span class="small muted">Aus dem Fließtext des Skripts (nicht am Rand).</span>`:""}</span>
+    <span class="face back"><span class="eyebrow">${esc(c.t)}</span>${c.f?fml(esc(c.t),[c.f]):""}<span class="bt dfb">${merkHtml(c)}</span>${c.x?`<span class="small muted">Aus dem Fließtext des Skripts (nicht am Rand).</span>`:""}</span>
   </button>
+  ${C.flip?wortlaut(c):""}
   ${C.flip?`<div class="row rate"><button class="btn no" data-a="know" data-k="0">Nicht gewusst <span class="kbd">1</span></button><button class="btn yes" data-a="know" data-k="1">Gewusst <span class="kbd">2</span></button></div>`:`<div class="row rate"><button class="btn primary" data-a="flip">Definition zeigen</button></div>`}`;
 }
 function rateCard(k){

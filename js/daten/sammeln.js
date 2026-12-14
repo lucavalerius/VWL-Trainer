@@ -7,9 +7,9 @@ const KERN = VWL.lektionen.flatMap(x => x.kernbegriffe);
 const FRAGEN = VWL.lektionen.flatMap(x => x.fragen).concat(KERN);
 
 // Karteikarten in der Kurzform, die der Rest des Codes verwendet:
-// l = Lektion, t = Begriff, d = Definition, x = nur im Fließtext, f = Formel
+// l = Lektion, t = Begriff, d = Definition, m = Merksatz (gekürzt), x = nur im Fließtext, f = Formel
 const CARDS = VWL.lektionen.flatMap(x => x.karten.map(k => ({
-  id: k.id, l: x.nummer, t: k.begriff, d: k.definition, x: !!k.fliesstext, f: k.formel
+  id: k.id, l: x.nummer, t: k.begriff, d: k.definition, m: k.merksatz, x: !!k.fliesstext, f: k.formel
 })));
 
 // Fett markierte Schlüsselwörter je Karte

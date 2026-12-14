@@ -419,3 +419,8 @@ textarea.code{font:.82rem/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monosp
 /* Daten & Sicherung */
 .check{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
 .check input{width:20px;height:20px;margin-top:2px;accent-color:var(--blau);flex:none}
+
+/* Skript-Wortlaut unter dem Merksatz einer Karte */
+.wortlaut{margin:10px 0 4px;font-size:.92rem;color:var(--leise)}
+.wortlaut summary{font-weight:700;color:var(--blau);padding:6px 0}
+.wortlaut p{margin:4px 0 0;color:var(--tinte);line-height:1.5}
