@@ -9,7 +9,7 @@ function kopf(titel,text){
   return `<header class="seitenkopf"><h1>${titel}</h1>${text?`<p>${text}</p>`:""}</header>`;
 }
 function chipsFor(key){
-  return `<div class="chips" role="group" aria-label="Lektionen auswählen">${LEKTIONEN.map(x=>`<button class="chip" data-a="scope" data-k="${key}" data-l="${x.l}" aria-pressed="${S[key].includes(x.l)}" title="${esc(x.titel)}">L${x.l}</button>`).join("")}<button class="chip" data-a="scopeall" data-k="${key}">Alle</button></div>`;
+  return `<div class="chips" role="group" aria-label="Lektionen auswählen">${LEKTIONEN.map(x=>`<button class="chip" data-a="scope" data-k="${key}" data-l="${x.l}" aria-pressed="${S[key].includes(x.l)}" title="${esc(x.titel)}">L${x.l}</button>`).join("")}${key==="scope"?KAPITEL.map(k=>`<button class="chip" data-a="scope" data-k="${key}" data-l="${k.l}" aria-pressed="${S[key].includes(k.l)}" title="${esc(k.titel)}">${esc(k.kurz)}</button>`).join(""):""}<button class="chip" data-a="scopeall" data-k="${key}">Alle</button></div>`;
 }
 const ICON_EINSTELLUNGEN=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>`;
 
@@ -57,7 +57,7 @@ function heuteBlock(){
 function standDiagramm(){
   const W=340,H=230,x0=44,y0=186,yTop=24,x=l=>x0+18+(l-1)*((W-x0-72)/6),y=v=>y0-v*(y0-yTop);
   const werte=LEKTIONEN.map(lx=>{
-    const c=cardStats(CARDS.filter(k=>k.l===lx.l)), q=qStats(FRAGEN.filter(f=>f.lektion===lx.l));
+    const c=cardStats(CARDS.filter(k=>k.l===lx.l)), q=qStats(FRAGEN.filter(f=>f.lektion===lx.l&&!f.kapitel));
     return {l:lx.l,k:c.n?c.sure/c.n:0,p:q.rate==null?0:q.rate,pSeen:q.seen>0};
   });
   const leer=werte.every(w=>!w.k&&!w.pSeen);
@@ -102,7 +102,7 @@ function homeView(){
   ${standDiagramm()}
   <section class="card"><h2>Lektionen</h2><div class="lektionen" style="margin-top:8px">`;
   LEKTIONEN.forEach(x=>{
-    const c=cardStats(CARDS.filter(k=>k.l===x.l)), q=qStats(FRAGEN.filter(f=>f.lektion===x.l));
+    const c=cardStats(CARDS.filter(k=>k.l===x.l)), q=qStats(FRAGEN.filter(f=>f.lektion===x.l&&!f.kapitel));
     const kp=c.n?c.sure/c.n*100:0, qp=q.rate==null?0:q.rate*100;
     h+=`<button class="lekt" data-a="weg" data-l="${x.l}" aria-label="Lektion ${x.l}: ${esc(x.titel)}. ${c.sure} von ${c.n} Karten sicher, ${q.rate==null?"Prüfungsfragen noch nicht geübt":pct(q.rate)+" der Prüfungsfragen richtig"}.">
       <span class="nr">${x.l}</span><span class="lt">${esc(x.titel)}</span><span class="chev" aria-hidden="true">›</span>

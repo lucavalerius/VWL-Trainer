@@ -25,3 +25,17 @@ const LEKTIONEN = VWL.lektionen.map(x => ({ l: x.nummer, titel: x.titel, worum: 
 const LK = { 0: "Eigene Fragen" };
 LEKTIONEN.forEach(x => { LK[x.l] = x.titel; });
 const ALLE_LEKTIONEN = LEKTIONEN.map(x => x.l);
+
+// Eigene Kapitel: Fragen mit "kapitel" gehören nicht mehr zum Umfang ihrer Lektion,
+// sondern lassen sich im Prüfungstraining einzeln auswählen.
+const KAPITEL = [{ l: 2.3, lektion: 2, kurz: "L2 Rechnen", titel: "Elastizitäten rechnen (Lektion 2)" }];
+const ALLER_UMFANG = ALLE_LEKTIONEN.concat(KAPITEL.map(k => k.l));
+// Umfang einer Frage: ihr eigenes Kapitel oder ihre Lektion
+const umfangVon = q => q.kapitel || q.lektion;
+// Lesbarer Name eines gewählten Umfangs, z. B. „Lektion 2, Elastizitäten rechnen“
+function umfangText(ls) {
+  if (ALLER_UMFANG.every(l => ls.includes(l))) return "alle Lektionen";
+  const lek = ls.filter(l => ALLE_LEKTIONEN.includes(l)).sort((a, b) => a - b);
+  const kap = KAPITEL.filter(k => ls.includes(k.l)).map(k => k.titel.replace(/ \(.*\)$/, ""));
+  return [lek.length ? "Lektion " + lek.join(", ") : ""].concat(kap).filter(Boolean).join(", ");
+}

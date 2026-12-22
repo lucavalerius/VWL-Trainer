@@ -4,7 +4,8 @@
    - einfach: der Bereich „Einfach erklärt“ (Abschnitte, Kurz-Check)
    - karten: Karteikarten (Begriff + Definition laut Skript; "merksatz" = gekürzte Fassung mit **fett** markierten Fachwörtern; "fett" = Schlüsselwörter)
    - pakete: Reihenfolge der Kartenpakete (Karten-ids ohne das Präfix "K2-")
-   - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage)
+   - fragen: Prüfungsfragen (typ "mc" = Multiple Choice, "offen", "ee" = Folienfrage);
+     "kapitel": 2.3 = Rechenfrage zu Elastizitäten, wird als eigenes Kapitel gelernt (siehe KAPITEL in sammeln.js)
    - kernbegriffe: die 10 wichtigsten Begriffe mit Erklärung und Beispiel */
 VWL.lektion({
   "nummer": 2,
@@ -1006,7 +1007,8 @@ VWL.lektion({
     {
       "id": "L2-26",
       "lektion": 2,
-      "thema": "Elastizitäten",
+      "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Der Preis sinkt um 5 %, die nachgefragte Menge steigt um 10 %. Wie hoch ist die Preiselastizität der Nachfrage (Betrag), und wie ist die Nachfrage einzustufen?",
       "optionen": [
@@ -1022,7 +1024,8 @@ VWL.lektion({
     {
       "id": "L2-27",
       "lektion": 2,
-      "thema": "Elastizitäten",
+      "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Der Benzinpreis steigt um 10 %, die nachgefragte Menge sinkt von 100 auf 95 Liter. Wie hoch ist der Betrag der Preiselastizität, und wie ist die Nachfrage?",
       "optionen": [
@@ -1102,7 +1105,8 @@ VWL.lektion({
     {
       "id": "L2-32",
       "lektion": 2,
-      "thema": "Elastizitäten",
+      "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Bei einem Preisanstieg von 5 % nimmt die angebotene Menge um 10 % zu. Wie hoch ist die Preiselastizität des Angebots?",
       "optionen": [
@@ -1304,7 +1308,8 @@ VWL.lektion({
     {
       "id": "L2-O3",
       "lektion": 2,
-      "thema": "Elastizitäten",
+      "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "frage": "Der Preis eines Gutes steigt um 10 %, die nachgefragte Menge sinkt um 5 %. Berechnen Sie die Preiselastizität der Nachfrage und interpretieren Sie das Ergebnis.",
       "stichworte": [
         "Formel: %-Änderung Menge / %-Änderung Preis",
@@ -1572,7 +1577,8 @@ VWL.lektion({
     {
       "id": "L2-S11",
       "lektion": 2,
-      "thema": "Situationen erkennen",
+      "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Bustickets werden um 10 % teurer. Daraufhin werden 4 % mehr Leihfahrräder gebucht. Was lässt sich daraus schließen?",
       "optionen": [
@@ -1605,6 +1611,7 @@ VWL.lektion({
       "id": "L2-S13",
       "lektion": 2,
       "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Die Preiselastizität der Nachfrage nach Zigaretten beträgt −0,4. Der Staat will den Konsum um 12 % senken. Um wie viel Prozent muss der Preis steigen?",
       "optionen": [
@@ -1621,6 +1628,7 @@ VWL.lektion({
       "id": "L2-S14",
       "lektion": 2,
       "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Eine Stunde Parken in der Innenstadt kostet 2,00 €. Die Preiselastizität der Nachfrage beträgt −0,8. Die Stadt will 20 % weniger Autos in der Innenstadt. Welcher Preis ist nötig?",
       "optionen": [
@@ -1637,6 +1645,7 @@ VWL.lektion({
       "id": "L2-S15",
       "lektion": 2,
       "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "mc",
       "frage": "Kurzfristig beträgt die Preiselastizität des Angebots an Mietwohnungen 0,2. Die Mieten steigen um 10 %. Die Politik wünscht sich 5 % mehr Wohnungen. Reicht der Mietanstieg?",
       "optionen": [
@@ -1752,6 +1761,7 @@ VWL.lektion({
       "id": "L2-S21",
       "lektion": 2,
       "thema": "Elastizitäten rechnen",
+      "kapitel": 2.3,
       "typ": "offen",
       "frage": "Die Preiselastizität der Stromnachfrage beträgt −0,2. Eine Kilowattstunde kostet 0,40 €. Der Staat will den Stromverbrauch um 6 % senken. Berechnen Sie, um wie viel Prozent und auf welchen Preis der Strompreis steigen muss. Geben Sie den Rechenweg an.",
       "stichworte": [

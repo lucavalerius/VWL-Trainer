@@ -9,8 +9,8 @@ function wegDaten(l){
   return {kurz:w?w.kurz:[x.worum], top:top.map(id=>CARDS.find(c=>c.id===id)).filter(Boolean), fallen:w?w.fallen:[], rechnen:!!(w&&w.rechnen), voll:!!w};
 }
 function wegFragen(l,art){
-  const fs=FRAGEN.filter(q=>q.lektion===l);
-  if(art==="sit")return fs.filter(q=>q.thema===SIT||q.thema==="Elastizitäten rechnen");
+  const fs=FRAGEN.filter(q=>q.lektion===l&&!q.kapitel);  // Fragen eigener Kapitel nicht im Lernweg
+  if(art==="sit")return fs.filter(q=>q.thema===SIT);
   if(art==="offen")return fs.filter(q=>q.typ==="offen"||q.typ==="ee");
   return fs.filter(q=>q.typ==="mc");
 }

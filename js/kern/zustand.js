@@ -7,14 +7,14 @@ const pct=x=>Math.round(x*100)+" %";
 const LETTERS="ABCD";
 
 /* ---------- Zustand ---------- */
-let S={v:1,st:{},custom:[],answered:0,scope:[1,2,3,4,5,6,7],sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null,wg:{}};
+let S={v:1,st:{},custom:[],answered:0,scope:ALLER_UMFANG.slice(),sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null,wg:{}};
 let view="home", T=null, E=null, notice="";
 const allQ=()=>FRAGEN.concat(S.custom);
 const byId=()=>{const m={};allQ().forEach(q=>m[q.id]=q);return m};
-const tkey=q=>q.lektion+"|"+q.thema;
+const tkey=q=>umfangVon(q)+"|"+q.thema;
 
 function normalize(o){
-  const r={v:1,st:{},custom:[],answered:0,scope:[1,2,3,4,5,6,7],sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null,wg:{}};
+  const r={v:1,st:{},custom:[],answered:0,scope:ALLER_UMFANG.slice(),sort:"lektion",fc:{},kscope:[1,2,3,4,5,6,7],area:"lernen",rd:{},star:{},fs:{},pk:{},nd:null,wg:{}};
   if(!o||typeof o!=="object")return r;
   try{o=JSON.parse(JSON.stringify(o))}catch(e){return r}
   if(Number.isFinite(o.t))r.t=o.t;
