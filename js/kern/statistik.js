@@ -3,7 +3,7 @@
 function topicStats(qs){
   const m={};
   qs.forEach(q=>{
-    const k=tkey(q), x=S.st[q.id], t=m[k]||(m[k]={l:q.lektion,t:q.thema,n:0,seen:0,s:0,w:0,mastered:0});
+    const k=tkey(q), x=S.st[q.id], t=m[k]||(m[k]={l:q.lektion,u:umfangVon(q),t:q.thema,n:0,seen:0,s:0,w:0,mastered:0});
     t.n++;
     if(x&&x.s>0){t.seen++;t.s+=x.s;t.w+=x.w;if(x.b>=4)t.mastered++}
   });

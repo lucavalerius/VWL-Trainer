@@ -35,7 +35,7 @@ document.addEventListener("click",ev=>{
     case"install":if(installEvent){installEvent.prompt();installEvent.userChoice.finally(()=>{installEvent=null;render()})}break;
     case"installweg":try{localStorage.setItem("vwl-install-ausgeblendet","1")}catch(e){}render();break;
     case"scope":{const key=b.dataset.k,l=+b.dataset.l,arr=S[key],k=arr.indexOf(l);if(k>=0){if(arr.length>1)arr.splice(k,1)}else arr.push(l);notice="";save();render();break}
-    case"scopeall":S[b.dataset.k]=[1,2,3,4,5,6,7];notice="";save();render();break;
+    case"scopeall":S[b.dataset.k]=(b.dataset.k==="scope"?ALLER_UMFANG:ALLE_LEKTIONEN).slice();notice="";save();render();break;
     case"lesson":case"simple":curL=+b.dataset.l;view="simple";render();window.scrollTo(0,0);break;
     case"weg":curL=+b.dataset.l;leave("weg");break;
     case"wtop":startTopKarten(+b.dataset.l);break;
@@ -85,7 +85,7 @@ document.addEventListener("click",ev=>{
         arr.forEach(q=>{if(!q.typ)q.typ="mc";if(q.lektion==null)q.lektion=0;if(q.afb==null)q.afb=1;if(validQ(q)&&!ids.has(q.id)){S.custom.push(q);ids.add(q.id);n++}});
         save();render();say("m3",n+" von "+arr.length+" Fragen hinzugefügt."+(n<arr.length?" Die übrigen sind ungültig oder haben eine doppelte id.":""),n<arr.length&&!n);
       }catch(e){say("m3","Das ist keine gültige JSON-Liste.",1)}break}
-    case"rmq":S.custom=[];S.scope=S.scope.filter(l=>l>0);if(!S.scope.length)S.scope=[1,2,3,4,5,6,7];save();render();break;
+    case"rmq":S.custom=[];S.scope=S.scope.filter(l=>l>0);if(!S.scope.length)S.scope=ALLER_UMFANG.slice();save();render();break;
     case"reset1":$("#rs").innerHTML=`<span class="small">Wirklich alles löschen?</span><button class="btn sm primary" data-a="reset2">Ja, zurücksetzen</button><button class="btn sm" data-a="settings">Nein</button>`;break;
     case"reset2":S.st={};S.fc={};S.fs={};S.pk={};S.nd=null;S.answered=0;S.t=Date.now();flush();leave("home");break;
   }

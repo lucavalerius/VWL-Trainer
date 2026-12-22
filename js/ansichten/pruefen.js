@@ -7,10 +7,10 @@ function masteryBar(qs,title){
   <div class="mst-l"><span><i class="s"></i>Sitzt (3× oder öfter in Folge richtig): <b>${m.sitzt}</b></span><span><i class="l"></i>1–2× in Folge richtig: <b>${m.lern}</b></span><span><i class="f"></i>Zuletzt falsch: <b>${m.falsch}</b></span><span><i class="n"></i>Noch nicht beantwortet: <b>${m.neu}</b></span></div></div>`;
 }
 function examHomeView(){
-  const pool=allQ().filter(q=>S.scope.includes(q.lektion)), mc=pool.filter(q=>q.typ==="mc").length, op=pool.filter(q=>q.typ==="offen").length, ee=pool.filter(q=>q.typ==="ee").length, kb=pool.filter(q=>q.typ==="kern").length, sm=pool.filter(q=>q.typ==="mc"&&isStar(q)).length;
+  const pool=allQ().filter(q=>S.scope.includes(umfangVon(q))), mc=pool.filter(q=>q.typ==="mc").length, op=pool.filter(q=>q.typ==="offen").length, ee=pool.filter(q=>q.typ==="ee").length, kb=pool.filter(q=>q.typ==="kern").length, sm=pool.filter(q=>q.typ==="mc"&&isStar(q)).length;
   let h=kopf("Prüfungstraining","Aufgaben im Klausurstil. Wähle zuerst, aus welchen Lektionen sie kommen sollen.")+`<div class="card"><h2>Umfang</h2><p class="small muted" style="margin:4px 0 12px">Aus welchen Lektionen sollen die Aufgaben kommen?</p>${chipsFor("scope")}
   <p class="small muted" style="margin-top:10px">${mc} Multiple-Choice-Fragen · ${op} offene Fragen · ${ee} Folienfragen${notice?` · <span style="color:var(--bad)">${esc(notice)}</span>`:""}</p>
-  ${masteryBar(pool.filter(q=>q.typ==="mc"),"Multiple Choice "+(S.scope.length===7?"(alle Lektionen)":"(Lektion "+S.scope.slice().sort((a,b)=>a-b).join(", ")+")"))}
+  ${masteryBar(pool.filter(q=>q.typ==="mc"),"Multiple Choice ("+umfangText(S.scope)+")")}
   ${sm?masteryBar(pool.filter(q=>q.typ==="mc"&&isStar(q)),"★ Markierte Fragen"):""}
   <details class="more" style="margin-top:10px"><summary>Auch für Kernbegriffe, offene Fragen und Folienfragen anzeigen</summary>${masteryBar(pool.filter(q=>q.typ==="kern"),"Kernbegriffe")}${masteryBar(pool.filter(q=>q.typ==="offen"),"Offene Fragen")}${masteryBar(pool.filter(q=>q.typ==="ee"),"Folienfragen")}</details></div>
   <div class="modes">
@@ -19,22 +19,22 @@ function examHomeView(){
    <button class="mode" data-a="train" data-m="offen" ${op?"":"disabled"}><h3>Offene Fragen</h3><span class="tp">Frei formulieren wie in der Klausur. Die App prüft, welche Schlagwörter der Idealantwort du triffst, schätzt die Punkte und zeigt die Musterlösung.</span><span class="go">Starten</span></button>
    <button class="mode empfohlen" data-a="train" data-m="ee" ${ee?"":"disabled"}><span class="eyebrow">Laut Professor besonders klausurrelevant</span><h3>Folienfragen „Einfach erklären“</h3><span class="tp">Die ${ee} Fragen von den Folien „Einfach erklären“, mit Musterantworten im Skript-Wortlaut aus deinen Lernblättern. Bewertung wie bei den offenen Fragen, mit Blick darauf, ob die Kernbegriffe der Definition stimmen.</span><span class="go">Starten</span></button>
    <button class="mode" data-a="train" data-m="kern" ${kb?"":"disabled"}><span class="eyebrow">Grundlage für alles andere</span><h3>Kernbegriffe: verstehen, dann definieren</h3><span class="tp">Die 10 wichtigsten Begriffe je Lektion (${kb} im gewählten Umfang). Erst Erklärung, Skript-Beispiel und Grafik, dann schreibst du die Definition aus dem Kopf. Bewertung gegen den Skript-Wortlaut. Begriffe, die schon sitzen, fragt der Trainer direkt ab.</span><span class="go">Starten</span></button>
-   <details class="card" style="margin:0"><summary><b>Welche Kernbegriffe?</b> <span class="small muted">grün = sitzt, orange = 1–2× richtig, rot = zuletzt falsch, grau = neu</span></summary>${kernList(S.scope.filter(l=>l>=1&&l<=7).sort((a,b)=>a-b))}</details>
+   <details class="card" style="margin:0"><summary><b>Welche Kernbegriffe?</b> <span class="small muted">grün = sitzt, orange = 1–2× richtig, rot = zuletzt falsch, grau = neu</span></summary>${kernList(S.scope.filter(l=>ALLE_LEKTIONEN.includes(l)).sort((a,b)=>a-b))}</details>
    <button class="mode" data-a="rechnen" data-v="examhome"><h3>Elastizitäten rechnen</h3><span class="tp">Rechenaufgaben mit immer neuen Zahlen: Elastizität ausrechnen, nötige Preisänderung, neuer Preis in Euro, Mengenänderung. Mit Rechenweg Schritt für Schritt.</span><span class="go">Starten</span></button>
    <button class="mode" data-a="exam" ${mc?"":"disabled"}><h3>Probeklausur</h3><span class="tp">${Math.min(20,mc)} Multiple-Choice-Fragen, ${Math.min(2,op)} offene Fragen und ${Math.min(2,ee)} Folienfragen am Stück, ohne Zwischenfeedback. Auswertung am Ende.</span><span class="go">Starten</span></button>
   </div>
   <details class="card"><summary><h2 style="display:inline">Fehlerquote je Thema</h2></summary>`;
-  const ts=topicStats(allQ()), tl=Object.values(ts).filter(t=>S.scope.includes(t.l));
+  const ts=topicStats(allQ()), tl=Object.values(ts).filter(t=>S.scope.includes(t.u));
   tl.sort((a,b)=>{const ea=a.s?(a.w+1)/(a.s+2):.5, eb=b.s?(b.w+1)/(b.s+2):.5;return eb-ea});
   h+=`<p class="small muted" style="margin:6px 0">Schwächste Themen oben.</p><div class="lk">`+tl.map(t=>{
     const er=t.s?t.w/t.s:null, col=er===null?"var(--muted)":er>.4?"var(--bad)":er>.2?"var(--warn)":"var(--good)";
-    return `<div class="topic"><span class="nm">L${t.l} · ${esc(t.t)}</span><span class="pc" style="color:${col}">${er===null?"–":pct(er)}</span>
+    return `<div class="topic"><span class="nm">L${t.l} · ${esc(t.t)}${t.u!==t.l?" (eigenes Kapitel)":""}</span><span class="pc" style="color:${col}">${er===null?"–":pct(er)}</span>
       <div class="bar">${t.s?`<i class="ok" style="width:${(t.s-t.w)/t.s*100}%"></i><i class="no" style="width:${t.w/t.s*100}%"></i>`:""}</div>
       <span class="meta">${t.seen}/${t.n} Fragen gesehen · ${t.s?(t.s-t.w)+" richtig, "+t.w+" falsch":"noch nicht geübt"}</span></div>`}).join("")+`</div></details>`;
   return h;
 }
 function startTraining(mode){
-  const pool=allQ().filter(q=>S.scope.includes(q.lektion)&&(mode==="star"?q.typ==="mc"&&isStar(q):q.typ===mode));
+  const pool=allQ().filter(q=>S.scope.includes(umfangVon(q))&&(mode==="star"?q.typ==="mc"&&isStar(q):q.typ===mode));
   if(!pool.length){notice="Im gewählten Umfang gibt es keine passenden Fragen.";render();return}
   notice="";
   T={mode,pool,n:0,queue:[],recent:[],cur:null,ok:0,done:0,missed:{},phase:"ask",sel:null,opts:null};
@@ -79,7 +79,7 @@ function trainView(){
   if(T.end)return summaryView();
   const q=T.cur;
   let h=`<div class="top"><button class="btn ghost sm" data-a="end">‹ Beenden</button><span class="ttl">${T.spec&&T.spec.art==="sit"?"Situationen erkennen":T.mode==="mc"?"Multiple Choice":T.mode==="star"?"★ Markierte Fragen":T.mode==="ee"?"Folienfragen":T.mode==="kern"?"Kernbegriffe":"Offene Fragen"} · Frage ${T.n} · ${T.ok}/${T.done} richtig · ${mastery(T.pool).sitzt}/${T.pool.length} sitzen</span></div>
-  <div class="card"><div class="row" style="justify-content:space-between"><span class="eyebrow">Lektion ${q.lektion} · ${esc(q.thema)}</span><span class="row" style="gap:8px">${q.typ==="mc"?starBtn(q):""}<span class="pill ${q.typ!=="mc"?"warn":""}">${q.typ!=="mc"?maxPts(q)+" Punkte":AFB[q.afb]||""}</span></span></div>
+  <div class="card"><div class="row" style="justify-content:space-between"><span class="eyebrow">Lektion ${q.lektion} · ${esc(q.thema)}${q.kapitel?" (eigenes Kapitel)":""}</span><span class="row" style="gap:8px">${q.typ==="mc"?starBtn(q):""}<span class="pill ${q.typ!=="mc"?"warn":""}">${q.typ!=="mc"?maxPts(q)+" Punkte":AFB[q.afb]||""}</span></span></div>
   <div class="qtext">${q.typ==="kern"?`<span class="kterm">${esc(q.begriff)}</span>`:esc(q.frage)}</div>`+(q.matrix&&MTX[q.matrix]?mtxHtml(MTX[q.matrix]):"");
   if(q.typ==="mc"){
     h+=`<div class="opts">`+T.opts.map((o,i)=>{let c="opt";if(T.phase==="fb"){if(o.c)c+=" right";else if(i===T.sel)c+=" wrong"}
@@ -112,10 +112,10 @@ function summaryView(){
 
 /* Probeklausur */
 function startExam(){
-  const pool=allQ().filter(q=>S.scope.includes(q.lektion));
+  const pool=allQ().filter(q=>S.scope.includes(umfangVon(q)));
   const mcs=shuffle(pool.filter(q=>q.typ==="mc")), ops0=shuffle(pool.filter(q=>q.typ==="offen")), ees=shuffle(pool.filter(q=>q.typ==="ee"));
   if(!mcs.length){notice="Für die Probeklausur braucht es Multiple-Choice-Fragen im gewählten Umfang.";render();return}
-  const pick=(arr,n)=>{const by={};arr.forEach(q=>(by[q.lektion]=by[q.lektion]||[]).push(q));const ks=Object.keys(by),out=[];
+  const pick=(arr,n)=>{const by={};arr.forEach(q=>(by[umfangVon(q)]=by[umfangVon(q)]||[]).push(q));const ks=Object.keys(by),out=[];
     while(out.length<n&&ks.some(k=>by[k].length)){ks.forEach(k=>{if(out.length<n&&by[k].length)out.push(by[k].pop())})}return out};
   const opsel=pick(ops0,2), eesel=pick(ees,2), fill=pick(ops0.filter(q=>!opsel.includes(q)),4-opsel.length-eesel.length);
   const qs=shuffle(pick(mcs,20)).concat(opsel,eesel,fill).map(q=>q.typ==="mc"?{q,opts:shuffle(q.optionen.map((t,i)=>({t,c:i===q.richtig}))),a:null}:{q,a:"",g:null,ov:null});

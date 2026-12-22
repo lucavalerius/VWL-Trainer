@@ -80,6 +80,22 @@ test("offene Frage wird per Schlagwort-Abgleich bewertet", async () => {
   await page.close();
 });
 
+test("Elastizitäts-Rechenfragen sind ein eigenes Kapitel im Umfang", async () => {
+  const { page, fehler } = await neueSeite();
+  await page.evaluate(() => { S.scope = [2]; leave("examhome"); });
+  const nurL2 = await page.evaluate(() => allQ().filter(q => S.scope.includes(umfangVon(q))).map(q => q.id));
+  assert.ok(nurL2.length > 0);
+  assert.ok(!nurL2.includes("L2-S13"), "Rechenfrage darf nicht mehr im Umfang von Lektion 2 sein");
+  await page.click('[data-a="scope"][data-l="2.3"]');
+  await page.click('[data-a="scope"][data-l="2"]');
+  assert.deepEqual(await page.evaluate(() => S.scope), [2.3]);
+  await page.click('[data-a="train"][data-m="mc"]');
+  const thema = await page.evaluate(() => T.pool.every(q => q.kapitel === 2.3 && q.thema === "Elastizitäten rechnen"));
+  assert.ok(thema);
+  assert.deepEqual(fehler, []);
+  await page.close();
+});
+
 test("Probeklausur lässt sich abgeben und auswerten", async () => {
   const { page, fehler } = await neueSeite();
   await page.evaluate(() => { leave("examhome"); startExam(); });
