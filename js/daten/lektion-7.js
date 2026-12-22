@@ -899,22 +899,6 @@ VWL.lektion({
       "afb": 2
     },
     {
-      "id": "L7-27",
-      "lektion": 7,
-      "thema": "Fairness & Ultimatumspiel",
-      "typ": "mc",
-      "frage": "Nach einem Schneesturm erhöht ein Baumarkt den Preis für Schneeschaufeln von 15 auf 20 Dollar. Wie bewerteten Befragte das, und was bedeutet das für Unternehmen?",
-      "optionen": [
-        "Über 82 % fanden es unfair; Unternehmen sollten Fairnessvorstellungen beachten",
-        "Die meisten fanden es fair, da die Nachfrage nach dem Sturm gestiegen war",
-        "Kaum jemand reagierte; Unternehmen können Preise bei Nachfrage frei anpassen",
-        "Viele forderten einen noch höheren Preis, um die Schaufeln gerecht zu verteilen"
-      ],
-      "richtig": 0,
-      "erklaerung": "Nach der Standardtheorie wäre ein höherer Gleichgewichtspreis zu erwarten. Unternehmen erhöhen Preise eher bei höheren Kosten als bei Nachfrageerhöhungen.",
-      "afb": 3
-    },
-    {
       "id": "L7-28",
       "lektion": 7,
       "thema": "Fairness & Ultimatumspiel",
