@@ -1056,7 +1056,7 @@ VWL.lektion({
       "lektion": 2,
       "thema": "Elastizitäten",
       "typ": "mc",
-      "frage": "Wie verläuft die Nachfragekurve bei einer völlig unelastischen Nachfrage (Elastizität = 0)?",
+      "frage": "Wie verläuft die Nachfragekurve bei einer völlig unelastischen Nachfrage (Elastizität = 0)? Die Menge steht wie üblich auf der waagerechten, der Preis auf der senkrechten Achse.",
       "optionen": [
         "Senkrecht (vertikal)",
         "Waagerecht (horizontal)",
@@ -1590,7 +1590,7 @@ VWL.lektion({
       "lektion": 2,
       "thema": "Situationen erkennen",
       "typ": "mc",
-      "frage": "Für ein lebenswichtiges Medikament gibt es keinen Ersatz. Wie reagiert die Nachfrage auf Preisänderungen?",
+      "frage": "Für ein lebenswichtiges Medikament gibt es keinen Ersatz. Wie reagiert die Nachfrage auf Preisänderungen? Die Menge steht wie üblich auf der waagerechten, der Preis auf der senkrechten Achse.",
       "optionen": [
         "Sehr unelastisch: Der Betrag der Preiselastizität ist kleiner als 1, die Kurve ist steil",
         "Sehr elastisch: Der Betrag der Preiselastizität ist größer als 1, die Kurve ist flach",
