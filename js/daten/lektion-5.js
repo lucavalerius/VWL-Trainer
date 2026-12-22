@@ -538,7 +538,7 @@ VWL.lektion({
       "lektion": 5,
       "thema": "Monopol: Preis- & Mengenentscheidung",
       "typ": "mc",
-      "frage": "Wie verläuft die Nachfragekurve aus Sicht eines einzelnen Unternehmens bei vollständiger Konkurrenz im Vergleich zum Monopol?",
+      "frage": "Wie verläuft die Nachfragekurve aus Sicht eines einzelnen Unternehmens bei vollständiger Konkurrenz im Vergleich zum Monopol? Die Menge steht wie üblich auf der waagerechten, der Preis auf der senkrechten Achse.",
       "optionen": [
         "Bei vollständiger Konkurrenz waagerecht, im Monopol fallend (Marktnachfrage)",
         "Bei vollständiger Konkurrenz fallend (Marktnachfrage), im Monopol waagerecht",
@@ -682,7 +682,7 @@ VWL.lektion({
       "lektion": 5,
       "thema": "Monopolistische Konkurrenz",
       "typ": "mc",
-      "frage": "Wie sieht die Nachfragekurve eines Unternehmens bei monopolistischer Konkurrenz aus?",
+      "frage": "Wie sieht die Nachfragekurve eines Unternehmens bei monopolistischer Konkurrenz aus? Die Menge steht wie üblich auf der waagerechten, der Preis auf der senkrechten Achse.",
       "optionen": [
         "Fallend: Wegen der Produktdifferenzierung ist das Unternehmen kein Preisnehmer",
         "Waagerecht wie bei vollständiger Konkurrenz, also vollkommen elastisch",

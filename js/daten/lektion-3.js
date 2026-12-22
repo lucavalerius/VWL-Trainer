@@ -836,7 +836,7 @@ VWL.lektion({
       "lektion": 3,
       "thema": "Budgetgerade",
       "typ": "mc",
-      "frage": "Der Preis für Bekleidung steigt von 2 € auf 4 €, Lebensmittel kosten 1 €, das Budget ist 80 €. Wie verändert sich die Budgetgerade?",
+      "frage": "Der Preis für Bekleidung steigt von 2 € auf 4 €, Lebensmittel kosten 1 €, das Budget ist 80 €. Lebensmittel stehen auf der waagerechten, Bekleidung auf der senkrechten Achse. Wie verändert sich die Budgetgerade?",
       "optionen": [
         "Sie dreht sich nach innen und wird flacher (Steigung −1/4)",
         "Sie dreht sich nach innen und wird steiler (Steigung −4)",
